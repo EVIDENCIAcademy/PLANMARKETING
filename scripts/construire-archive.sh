@@ -14,7 +14,7 @@ git ls-files -z --cached --others --exclude-standard \
   | tar --null -T - -cf - | tar -xf - -C "$TMP"
 cp -r public/build "$TMP/public/"
 cd "$TMP"
-rm -rf tests node_modules .github phpunit.xml vite.config.js tailwind.config.js postcss.config.js package*.json resources/js resources/css scripts .env .env.backup database/database.sqlite
+rm -rf tests node_modules .github phpunit.xml vite.config.js vitest.config.js tailwind.config.js postcss.config.js package*.json resources/js resources/css scripts .env .env.backup database/database.sqlite
 composer install --prefer-dist --no-dev --optimize-autoloader --no-interaction --no-progress --quiet
 mkdir -p storage/app/private storage/framework/{cache/data,sessions,views} storage/logs bootstrap/cache
 find storage bootstrap/cache -type d -exec chmod 775 {} +
