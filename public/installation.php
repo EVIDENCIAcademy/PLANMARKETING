@@ -69,9 +69,19 @@ $v = [
 ];
 $erreurs = [];
 
+// Base préparée à l'avance (fichier hors de la racine web, supprimé après installation).
+$fichierBase = $base.'/storage/installation.base.json';
+$basePreparee = is_file($fichierBase) ? json_decode((string) file_get_contents($fichierBase), true) : null;
+$basePreparee = is_array($basePreparee) && ! empty($basePreparee['db_name']) ? $basePreparee : null;
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     foreach ($v as $k => $defaut) {
         $v[$k] = trim((string) ($_POST[$k] ?? ($k === 'demo' ? '0' : '')));
+    }
+    if ($basePreparee) {
+        foreach (['db_host', 'db_port', 'db_name', 'db_user', 'db_pass'] as $k) {
+            $v[$k] = (string) ($basePreparee[$k] ?? $v[$k]);
+        }
     }
     $jeton = is_file($fichierJeton) ? trim((string) file_get_contents($fichierJeton)) : '';
     if ($jeton === '' || ! hash_equals($jeton, (string) ($_POST['jeton'] ?? ''))) {
@@ -168,6 +178,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if (! $erreurs) {
             file_put_contents($verrou, date('c'));
             @unlink($fichierJeton);
+            @unlink($fichierBase);
             $demoTexte = $mdpDemo
                 ? '<h2>Comptes de démonstration</h2><p>4 managers fictifs, chacun avec un plan complet de son secteur. Mot de passe commun : <code>'.h($mdpDemo).'</code> (notez-le, il n\'est affiché qu\'une fois).</p><ul><li><code>demo.industrie</code> · Laiterie des Hauts Plateaux</li><li><code>demo.services-entreprises</code> · TransOran Logistique</li><li><code>demo.services-particuliers</code> · Clinique Ennour</li><li><code>demo.commerce</code> · ElectroDar Distribution</li></ul><p class="aide">Vous pouvez désactiver ces comptes à tout moment dans Administration › Comptes.</p>'
                 : '';
@@ -188,8 +199,9 @@ page('Installation', '<div class="carte"><h1>Installer Plan Marketing EVIDENCIA<
     .'<div class="carte"><h2>1. Prérequis du serveur</h2>'.$listePrerequis.($bloquant ? '<p class="ko">Un prérequis manque : dans cPanel › « MultiPHP Manager », choisissez PHP 8.2 ou plus ; dans « Sélectionner une version de PHP », cochez les extensions manquantes.</p>' : '').'</div>'
     .'<form method="post" autocomplete="off"><input type="hidden" name="jeton" value="'.$jeton.'">'
     .'<div class="carte"><h2>2. Adresse du site</h2>'.$champ('url', 'Adresse publique (HTTPS)', 'url', 'Le certificat AutoSSL doit être actif sur ce sous-domaine.').'</div>'
+    .($basePreparee ? '<div class="carte"><h2>3. Base de données MySQL</h2><p class="ok">✓ Base préparée : <code>'.h($basePreparee['db_name']).'</code> (utilisateur <code>'.h($basePreparee['db_user']).'</code>).</p></div>' : ''
     .'<div class="carte"><h2>3. Base de données MySQL</h2><p class="aide">Créée dans cPanel › « Bases de données MySQL » : une base, un utilisateur, puis « Ajouter l\'utilisateur à la base » avec tous les privilèges.</p><div class="grille"><div>'.$champ('db_host', 'Serveur').'</div><div>'.$champ('db_port', 'Port', 'number').'</div></div>'
-    .$champ('db_name', 'Nom de la base (ex. compte_plan)').$champ('db_user', 'Utilisateur').'<label for="db_pass">Mot de passe de l\'utilisateur</label><input id="db_pass" name="db_pass" type="password" autocomplete="off"></div>'
+    .$champ('db_name', 'Nom de la base (ex. compte_plan)').$champ('db_user', 'Utilisateur').'<label for="db_pass">Mot de passe de l\'utilisateur</label><input id="db_pass" name="db_pass" type="password" autocomplete="off"></div>')
     .'<div class="carte"><h2>4. Compte administrateur EVIDENCIA</h2>'.$champ('admin_id', 'Identifiant').'<div class="grille"><div>'.$champ('admin_mdp', 'Mot de passe', 'password', '10 caractères minimum, lettres et chiffres.').'</div><div>'.$champ('admin_mdp2', 'Confirmation', 'password').'</div></div></div>'
     .'<div class="carte"><h2>5. Options</h2><label><input type="checkbox" name="demo" value="1" style="width:auto"'.($v['demo'] === '1' ? ' checked' : '').'> Précharger les 4 cas d\'entreprises fictives (industrie, services aux entreprises, services aux particuliers, commerce)</label>'
     .'<label for="conservation">Durée de conservation des données (mois)</label><input id="conservation" name="conservation" type="number" min="1" max="120" value="'.h($v['conservation']).'"><div class="aide">Les projets des comptes désactivés ou expirés, non modifiés depuis cette durée, sont supprimés automatiquement.</div>'
