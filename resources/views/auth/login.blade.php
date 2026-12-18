@@ -4,13 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Connexion · Plan Marketing EVIDENCIA</title>
-    <link rel="icon" href="/img/evidencia-logo.svg" type="image/svg+xml">
+    <link rel="icon" href="{{ asset('img/evidencia-logo.svg') }}" type="image/svg+xml">
     @vite(['resources/css/app.css'])
+    @include('partials.polices')
 </head>
 <body class="flex min-h-screen items-center justify-center bg-gradient-to-br from-nuit to-nuit-700 px-4 font-sans text-nuit antialiased">
     <div class="w-full max-w-md">
         <div class="mb-6 flex flex-col items-center text-center text-white">
-            <img src="/img/evidencia-logo.svg" alt="EVIDENCIA" class="h-20 w-20">
+            <img src="{{ asset('img/evidencia-logo.svg') }}" alt="EVIDENCIA" class="h-20 w-20">
             <h1 class="mt-3 text-2xl font-extrabold tracking-wide">EVIDENCIA</h1>
             <p class="text-ciel">Plan Marketing</p>
         </div>

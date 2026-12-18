@@ -27,7 +27,7 @@ export async function exporterPptx(url, partie = null) {
     const pptx = new PptxGenJS();
     construireDeck(pptx, donnees, {
         logoEntreprise: await versPng(donnees.logo),
-        logoEvidencia: await versPng('/img/evidencia-logo.svg', 300),
+        logoEvidencia: await versPng(document.querySelector('link[rel=icon]')?.href || 'img/evidencia-logo.svg', 300),
     });
     const nom = nomFichier(donnees);
     await pptx.writeFile({ fileName: nom, compression: true });

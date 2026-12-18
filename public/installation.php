@@ -9,7 +9,8 @@
 
 declare(strict_types=1);
 
-$base = dirname(__DIR__);
+$base = is_file(__DIR__.'/chemin-application.txt') ? trim((string) file_get_contents(__DIR__.'/chemin-application.txt')) : dirname(__DIR__);
+$dossierWeb = rtrim(dirname($_SERVER['SCRIPT_NAME'] ?? '/'), '/');
 $verrou = $base.'/storage/installation.verrou';
 $fichierJeton = $base.'/storage/installation.jeton';
 
@@ -24,7 +25,7 @@ function page(string $titre, string $corps): never
 {
     echo '<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">'
         .'<title>'.h($titre).' · Plan Marketing EVIDENCIA</title><style>'
-        .'@font-face{font-family:Nunito;src:url(/fonts/Nunito-Regular.ttf)}@font-face{font-family:Nunito;font-weight:800;src:url(/fonts/Nunito-ExtraBold.ttf)}'
+        .'@font-face{font-family:Nunito;src:url(fonts/Nunito-Regular.ttf)}@font-face{font-family:Nunito;font-weight:800;src:url(fonts/Nunito-ExtraBold.ttf)}'
         .'body{font-family:Nunito,system-ui,sans-serif;background:#F2FAFD;color:#0B1F3A;margin:0}main{max-width:760px;margin:32px auto;padding:0 16px}'
         .'.carte{background:#fff;border:1px solid #E1F3FA;border-radius:16px;padding:24px;margin-bottom:16px;box-shadow:0 1px 3px rgba(11,31,58,.06)}'
         .'h1{font-weight:800;margin:0 0 4px}h2{font-size:18px;font-weight:800;margin:0 0 12px}label{display:block;font-weight:700;font-size:14px;margin:12px 0 4px}'
@@ -38,7 +39,7 @@ function page(string $titre, string $corps): never
 
 if (is_file($verrou) || is_file($base.'/.env')) {
     http_response_code(403);
-    page('Déjà installée', '<div class="carte"><h1>Application déjà installée</h1><p>Cet assistant est verrouillé. Pour la sécurité, supprimez le fichier <code>public/installation.php</code> dans le gestionnaire de fichiers de cPanel.</p><p><a href="/">Aller à la page de connexion</a></p></div>');
+    page('Déjà installée', '<div class="carte"><h1>Application déjà installée</h1><p>Cet assistant est verrouillé. Pour la sécurité, supprimez le fichier <code>public/installation.php</code> dans le gestionnaire de fichiers de cPanel.</p><p><a href="'.h($dossierWeb).'/">Aller à la page de connexion</a></p></div>');
 }
 
 // ---------- Prérequis ----------
@@ -64,7 +65,7 @@ $listePrerequis .= '</ul>';
 
 $hote = $_SERVER['HTTP_HOST'] ?? 'plan.evidencia.dz';
 $v = [
-    'url' => 'https://'.$hote, 'db_host' => 'localhost', 'db_port' => '3306', 'db_name' => '', 'db_user' => '', 'db_pass' => '',
+    'url' => 'https://'.$hote.$dossierWeb, 'db_host' => 'localhost', 'db_port' => '3306', 'db_name' => '', 'db_user' => '', 'db_pass' => '',
     'admin_id' => 'admin', 'admin_mdp' => '', 'admin_mdp2' => '', 'demo' => '1', 'conservation' => '12',
 ];
 $erreurs = [];
@@ -90,8 +91,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($bloquant) {
         $erreurs[] = 'Corrigez d\'abord les prérequis en rouge.';
     }
-    if (! preg_match('#^https://[a-z0-9.-]+(:\d+)?$#i', $v['url'])) {
-        $erreurs[] = 'L\'adresse du site doit commencer par https:// (ex. https://plan.evidencia.dz), sans barre finale.';
+    if (! preg_match('#^https://[a-z0-9.-]+(:\d+)?(/[a-z0-9._-]+)*$#i', $v['url'])) {
+        $erreurs[] = 'L\'adresse du site doit commencer par https:// (ex. https://plan.evidencia.dz ou https://evidencia.dz/plan), sans barre finale.';
     }
     if (! preg_match('/^[a-z0-9._-]{3,40}$/', $v['admin_id'])) {
         $erreurs[] = 'Identifiant administrateur : 3 à 40 caractères (lettres minuscules, chiffres, point, tiret).';
@@ -142,6 +143,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             'SESSION_SECURE_COOKIE=true',
             'SESSION_SAME_SITE=lax',
             'SESSION_HTTP_ONLY=true',
+            'SESSION_PATH='.(parse_url($v['url'], PHP_URL_PATH) ?: '/'),
             '',
             'CACHE_STORE=database',
             'QUEUE_CONNECTION=sync',
@@ -183,7 +185,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ? '<h2>Comptes de démonstration</h2><p>4 managers fictifs, chacun avec un plan complet de son secteur. Mot de passe commun : <code>'.h($mdpDemo).'</code> (notez-le, il n\'est affiché qu\'une fois).</p><ul><li><code>demo.industrie</code> · Laiterie des Hauts Plateaux</li><li><code>demo.services-entreprises</code> · TransOran Logistique</li><li><code>demo.services-particuliers</code> · Clinique Ennour</li><li><code>demo.commerce</code> · ElectroDar Distribution</li></ul><p class="aide">Vous pouvez désactiver ces comptes à tout moment dans Administration › Comptes.</p>'
                 : '';
             page('Installation terminée', '<div class="carte"><h1 class="ok">Installation terminée</h1><p>Connectez-vous avec l\'identifiant <code>'.h($v['admin_id']).'</code> et le mot de passe que vous venez de choisir.</p>'.$demoTexte
-                .'<h2>Deux dernières actions dans cPanel</h2><ol><li>Supprimez le fichier <code>public/installation.php</code> (il est déjà verrouillé, mais autant l\'enlever).</li><li>Ajoutez la tâche Cron décrite dans le guide (sauvegarde quotidienne et purge).</li></ol><p><a href="/connexion"><button type="button">Aller à la connexion</button></a></p></div>');
+                .'<h2>Deux dernières actions dans cPanel</h2><ol><li>Supprimez le fichier <code>public/installation.php</code> (il est déjà verrouillé, mais autant l\'enlever).</li><li>Ajoutez la tâche Cron décrite dans le guide (sauvegarde quotidienne et purge).</li></ol><p><a href="'.h($dossierWeb).'/connexion"><button type="button">Aller à la connexion</button></a></p></div>');
         }
     }
 }

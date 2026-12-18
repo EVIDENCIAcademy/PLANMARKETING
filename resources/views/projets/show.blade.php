@@ -47,7 +47,7 @@
             </div>
             <p class="mt-2 text-xs text-slate-500">P1 à P5 : exporter une seule partie.</p>
             <p class="mt-2 text-sm font-bold" x-show="message" x-text="message" role="status"></p>
-            <p class="mt-3 text-xs text-slate-500">Le document utilise la police Nunito. Google Slides l'affiche directement ; pour PowerPoint, <a href="/fonts/Nunito.zip" class="lien">installez Nunito</a> (gratuit) sur votre ordinateur.</p>
+            <p class="mt-3 text-xs text-slate-500">Le document utilise la police Nunito. Google Slides l'affiche directement ; pour PowerPoint, <a href="{{ asset('fonts/Nunito.zip') }}" class="lien">installez Nunito</a> (gratuit) sur votre ordinateur.</p>
         </section>
 
         <section class="carte">

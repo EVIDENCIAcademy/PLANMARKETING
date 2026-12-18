@@ -11,7 +11,7 @@ class ForcerHttps
     public function handle(Request $request, Closure $next)
     {
         if (app()->isProduction() && ! $request->secure() && ! env('AUTORISER_HTTP', false)) {
-            return redirect()->secure($request->getRequestUri(), 301);
+            return redirect()->away('https://'.$request->getHttpHost().$request->getRequestUri(), 301);
         }
         return $next($request);
     }

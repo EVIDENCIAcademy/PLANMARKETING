@@ -5,14 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>{{ isset($titre) ? $titre.' · ' : '' }}Plan Marketing EVIDENCIA</title>
-    <link rel="icon" href="/img/evidencia-logo.svg" type="image/svg+xml">
+    <link rel="icon" href="{{ asset('img/evidencia-logo.svg') }}" type="image/svg+xml">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @include('partials.polices')
 </head>
 <body class="min-h-screen bg-slate-50 font-sans text-nuit antialiased">
     <header class="bg-nuit text-white">
         <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
             <a href="{{ route('accueil') }}" class="flex items-center gap-2">
-                <img src="/img/evidencia-logo.svg" alt="" class="h-9 w-9">
+                <img src="{{ asset('img/evidencia-logo.svg') }}" alt="" class="h-9 w-9">
                 <span class="font-extrabold tracking-wide">EVIDENCIA</span>
                 <span class="font-semibold text-ciel">· Plan Marketing</span>
             </a>
