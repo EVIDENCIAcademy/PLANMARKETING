@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="EVIDENCIA">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#132D56"/><stop offset="1" stop-color="#0B1F3A"/></linearGradient></defs>
+  <rect x="100" y="100" width="824" height="824" rx="190" fill="url(#g)"/>
+  <path d="M410 314h170a35 35 0 0 1 0 70H426v88h146a35 35 0 0 1 0 70H426v98h154a35 35 0 0 1 0 70H410a68 68 0 0 1-68-68V382a68 68 0 0 1 68-68z" fill="#fff"/>
+  <rect x="640" y="550" width="47" height="150" rx="18" fill="#2C6FB7"/>
+  <rect x="710" y="450" width="47" height="250" rx="18" fill="#2C6FB7"/>
+  <rect x="780" y="350" width="47" height="350" rx="18" fill="#87CEEB"/>
+  <rect x="300" y="760" width="425" height="30" rx="15" fill="#87CEEB"/>
+</svg>

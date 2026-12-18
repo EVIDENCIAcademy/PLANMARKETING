@@ -1,0 +1,31 @@
+name: Tests et archive de déploiement
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: pdo_sqlite, mbstring, fileinfo, gd, zip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: composer install --no-interaction --no-progress
+      - run: cp .env.example .env && php artisan key:generate
+      - run: php artisan test
+      - run: npm ci && npm run build
+      - name: Archive prête à déposer sur cPanel (sans dépendances de développement)
+        run: |
+          composer install --no-dev --optimize-autoloader --no-interaction --no-progress
+          zip -qr plan-marketing.zip . -x '.git/*' 'node_modules/*' 'tests/*' '.env' 'database/database.sqlite' 'storage/logs/*'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plan-marketing-cpanel
+          path: plan-marketing.zip
+          retention-days: 30

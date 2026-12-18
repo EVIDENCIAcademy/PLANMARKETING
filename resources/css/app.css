@@ -1,0 +1,22 @@
+[x-cloak] { display: none !important; }
+@font-face { font-family: 'Nunito'; src: url('/fonts/Nunito-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Nunito'; src: url('/fonts/Nunito-Bold.ttf') format('truetype'); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: 'Nunito'; src: url('/fonts/Nunito-ExtraBold.ttf') format('truetype'); font-weight: 800; font-display: swap; }
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-bold transition focus:outline-none focus:ring-2 focus:ring-gauloise focus:ring-offset-2 disabled:opacity-50; }
+    .btn-primaire { @apply btn bg-gauloise text-white hover:bg-gauloise-600; }
+    .btn-secondaire { @apply btn border border-gauloise/40 bg-white text-gauloise hover:bg-gauloise-50; }
+    .btn-danger { @apply btn border border-red-200 bg-white text-red-700 hover:bg-red-50; }
+    .champ { @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-nuit placeholder:text-slate-400 focus:border-gauloise focus:outline-none focus:ring-2 focus:ring-gauloise/30; }
+    .etiquette { @apply mb-1 block text-sm font-bold text-nuit; }
+    .carte { @apply rounded-xl border border-slate-200 bg-white p-6 shadow-sm; }
+    .lien { @apply font-bold text-gauloise hover:underline; }
+    .tableau { @apply w-full text-left text-sm; }
+    .tableau th { @apply border-b border-slate-200 bg-ciel-50 px-3 py-2 font-bold text-nuit; }
+    .tableau td { @apply border-b border-slate-100 px-3 py-2 align-top; }
+}

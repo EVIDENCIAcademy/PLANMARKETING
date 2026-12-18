@@ -1,0 +1,17 @@
+{
+  "_aide": "Liste des secteurs proposés à la création d'un projet. 'famille' choisit l'entreprise fictive d'exemple : industrie, services-entreprises, services-particuliers ou commerce.",
+  "secteurs": [
+    { "code": "industrie", "libelle": "Industrie et production", "famille": "industrie" },
+    { "code": "agroalimentaire", "libelle": "Agroalimentaire", "famille": "industrie" },
+    { "code": "btp", "libelle": "BTP et matériaux", "famille": "industrie" },
+    { "code": "artisanat", "libelle": "Artisanat", "famille": "industrie" },
+    { "code": "conseil", "libelle": "Conseil et services aux entreprises", "famille": "services-entreprises" },
+    { "code": "transport", "libelle": "Transport et logistique", "famille": "services-entreprises" },
+    { "code": "banque", "libelle": "Banque et assurance", "famille": "services-entreprises" },
+    { "code": "tic", "libelle": "TIC et numérique", "famille": "services-entreprises" },
+    { "code": "sante", "libelle": "Santé", "famille": "services-particuliers" },
+    { "code": "tourisme", "libelle": "Tourisme et hôtellerie", "famille": "services-particuliers" },
+    { "code": "education", "libelle": "Éducation et formation", "famille": "services-particuliers" },
+    { "code": "commerce", "libelle": "Commerce et distribution", "famille": "commerce" }
+  ]
+}
