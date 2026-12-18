@@ -97,6 +97,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (! preg_match('/^[a-z0-9._-]{3,40}$/', $v['admin_id'])) {
         $erreurs[] = 'Identifiant administrateur : 3 à 40 caractères (lettres minuscules, chiffres, point, tiret).';
     }
+    $mdpGenere = $v['admin_mdp'] === '' && $v['admin_mdp2'] === '';
+    if ($mdpGenere) {
+        $v['admin_mdp'] = $v['admin_mdp2'] = substr(str_replace(['+', '/', '=', 'l', 'I', 'O', '0'], '', base64_encode(random_bytes(24))), 0, 10).random_int(10, 99);
+    }
     if (strlen($v['admin_mdp']) < 10 || ! preg_match('/[A-Za-z]/', $v['admin_mdp']) || ! preg_match('/\d/', $v['admin_mdp'])) {
         $erreurs[] = 'Mot de passe administrateur : au moins 10 caractères, avec des lettres et des chiffres.';
     } elseif ($v['admin_mdp'] !== $v['admin_mdp2']) {
@@ -171,7 +175,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $kernel->call('migrate', ['--force' => true]);
             $kernel->call('db:seed', ['--force' => true]);
             // L'administrateur vient de choisir son mot de passe : pas de changement imposé.
-            App\Models\User::where('identifiant', $v['admin_id'])->update(['doit_changer_mdp' => false]);
+            if (! $mdpGenere) {
+                App\Models\User::where('identifiant', $v['admin_id'])->update(['doit_changer_mdp' => false]);
+            }
         } catch (Throwable $e) {
             @unlink($base.'/.env');
             $erreurs[] = 'L\'installation a échoué pendant la création des tables : '.$e->getMessage();
@@ -184,7 +190,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $demoTexte = $mdpDemo
                 ? '<h2>Comptes de démonstration</h2><p>4 managers fictifs, chacun avec un plan complet de son secteur. Mot de passe commun : <code>'.h($mdpDemo).'</code> (notez-le, il n\'est affiché qu\'une fois).</p><ul><li><code>demo.industrie</code> · Laiterie des Hauts Plateaux</li><li><code>demo.services-entreprises</code> · TransOran Logistique</li><li><code>demo.services-particuliers</code> · Clinique Ennour</li><li><code>demo.commerce</code> · ElectroDar Distribution</li></ul><p class="aide">Vous pouvez désactiver ces comptes à tout moment dans Administration › Comptes.</p>'
                 : '';
-            page('Installation terminée', '<div class="carte"><h1 class="ok">Installation terminée</h1><p>Connectez-vous avec l\'identifiant <code>'.h($v['admin_id']).'</code> et le mot de passe que vous venez de choisir.</p>'.$demoTexte
+            page('Installation terminée', '<div class="carte"><h1 class="ok">Installation terminée</h1><p>Connectez-vous avec l\'identifiant <code>'.h($v['admin_id']).'</code> et '.($mdpGenere ? 'le mot de passe provisoire <code>'.h($v['admin_mdp']).'</code> (notez-le : il ne sera plus affiché ; vous choisirez le vôtre à la première connexion).' : 'le mot de passe que vous venez de choisir.').'</p>'.$demoTexte
                 .'<h2>Deux dernières actions dans cPanel</h2><ol><li>Supprimez le fichier <code>public/installation.php</code> (il est déjà verrouillé, mais autant l\'enlever).</li><li>Ajoutez la tâche Cron décrite dans le guide (sauvegarde quotidienne et purge).</li></ol><p><a href="'.h($dossierWeb).'/connexion"><button type="button">Aller à la connexion</button></a></p></div>');
         }
     }
@@ -194,7 +200,7 @@ $jeton = bin2hex(random_bytes(24));
 @file_put_contents($fichierJeton, $jeton);
 
 $messages = $erreurs ? '<div class="erreur"><ul>'.implode('', array_map(fn ($e) => '<li>'.h($e).'</li>', $erreurs)).'</ul></div>' : '';
-$champ = fn (string $nom, string $libelle, string $type = 'text', string $aide = '') => '<label for="'.$nom.'">'.h($libelle).'</label><input id="'.$nom.'" name="'.$nom.'" type="'.$type.'" value="'.($type === 'password' ? '' : h($v[$nom])).'" required autocomplete="off">'.($aide ? '<div class="aide">'.$aide.'</div>' : '');
+$champ = fn (string $nom, string $libelle, string $type = 'text', string $aide = '') => '<label for="'.$nom.'">'.h($libelle).'</label><input id="'.$nom.'" name="'.$nom.'" type="'.$type.'" value="'.($type === 'password' ? '' : h($v[$nom])).'"'.($type === 'password' ? '' : ' required').' autocomplete="off">'.($aide ? '<div class="aide">'.$aide.'</div>' : '');
 
 page('Installation', '<div class="carte"><h1>Installer Plan Marketing EVIDENCIA</h1><p>Trois minutes : vérifiez les prérequis, renseignez la base de données créée dans cPanel, choisissez le mot de passe administrateur.</p></div>'
     .$messages
@@ -204,7 +210,7 @@ page('Installation', '<div class="carte"><h1>Installer Plan Marketing EVIDENCIA<
     .($basePreparee ? '<div class="carte"><h2>3. Base de données MySQL</h2><p class="ok">✓ Base préparée : <code>'.h($basePreparee['db_name']).'</code> (utilisateur <code>'.h($basePreparee['db_user']).'</code>).</p></div>' : ''
     .'<div class="carte"><h2>3. Base de données MySQL</h2><p class="aide">Créée dans cPanel › « Bases de données MySQL » : une base, un utilisateur, puis « Ajouter l\'utilisateur à la base » avec tous les privilèges.</p><div class="grille"><div>'.$champ('db_host', 'Serveur').'</div><div>'.$champ('db_port', 'Port', 'number').'</div></div>'
     .$champ('db_name', 'Nom de la base (ex. compte_plan)').$champ('db_user', 'Utilisateur').'<label for="db_pass">Mot de passe de l\'utilisateur</label><input id="db_pass" name="db_pass" type="password" autocomplete="off"></div>')
-    .'<div class="carte"><h2>4. Compte administrateur EVIDENCIA</h2>'.$champ('admin_id', 'Identifiant').'<div class="grille"><div>'.$champ('admin_mdp', 'Mot de passe', 'password', '10 caractères minimum, lettres et chiffres.').'</div><div>'.$champ('admin_mdp2', 'Confirmation', 'password').'</div></div></div>'
+    .'<div class="carte"><h2>4. Compte administrateur EVIDENCIA</h2>'.$champ('admin_id', 'Identifiant').'<div class="grille"><div>'.$champ('admin_mdp', 'Mot de passe', 'password', '10 caractères minimum, lettres et chiffres. Laissez vide pour recevoir un mot de passe provisoire.').'</div><div>'.$champ('admin_mdp2', 'Confirmation', 'password').'</div></div></div>'
     .'<div class="carte"><h2>5. Options</h2><label><input type="checkbox" name="demo" value="1" style="width:auto"'.($v['demo'] === '1' ? ' checked' : '').'> Précharger les 4 cas d\'entreprises fictives (industrie, services aux entreprises, services aux particuliers, commerce)</label>'
     .'<label for="conservation">Durée de conservation des données (mois)</label><input id="conservation" name="conservation" type="number" min="1" max="120" value="'.h($v['conservation']).'"><div class="aide">Les projets des comptes désactivés ou expirés, non modifiés depuis cette durée, sont supprimés automatiquement.</div>'
     .'<button type="submit"'.($bloquant ? ' disabled' : '').'>Installer</button></div></form>');
