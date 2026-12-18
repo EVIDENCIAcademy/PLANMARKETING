@@ -9,6 +9,12 @@ if (file_exists($maintenance = __DIR__.'/../storage/framework/maintenance.php'))
     require $maintenance;
 }
 
+// Première mise en ligne : pas encore de configuration, on lance l'assistant d'installation.
+if (! file_exists(__DIR__.'/../.env') && file_exists(__DIR__.'/installation.php')) {
+    header('Location: /installation.php', true, 302);
+    exit;
+}
+
 // Register the Composer autoloader...
 require __DIR__.'/../vendor/autoload.php';
 

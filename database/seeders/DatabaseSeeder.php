@@ -11,8 +11,11 @@ class DatabaseSeeder extends Seeder
     /** Crée le premier compte administrateur s'il n'existe aucun administrateur. */
     public function run(): void
     {
+        if (filter_var(env('DONNEES_DEMO', true), FILTER_VALIDATE_BOOL)) {
+            $this->call(DemoSeeder::class);
+        }
         if (User::where('role', User::ROLE_ADMIN)->exists()) {
-            $this->command?->info('Un administrateur existe déjà : rien à faire.');
+            $this->command?->info('Un administrateur existe déjà.');
             return;
         }
         $identifiant = env('ADMIN_IDENTIFIANT', 'admin');

@@ -1,0 +1,274 @@
+{
+  "_aide": "Structure des formulaires. Types de champ : texte, zone (texte long), nombre, choix, liste (liste de points), tableau (lignes et colonnes ; 'cartes' pour un affichage en fiches). 'si' affiche le champ selon la clientèle. Les mots entre accolades sont remplacés par le vocabulaire (vocabulaire.json).",
+  "sections": {
+    "p1_identification": {
+      "titre": "Identification de l'entreprise",
+      "champs": [
+        { "cle": "raison_sociale", "type": "texte", "libelle": "Raison sociale", "placeholder": "Nom officiel de l'entreprise ou de l'unité" },
+        { "cle": "forme_juridique", "type": "choix", "libelle": "Forme juridique", "options": ["SARL", "EURL", "SPA", "SNC", "Entreprise individuelle", "EPIC", "EPE / filiale de groupe public", "Établissement public", "Association", "Autre"] },
+        { "cle": "statut", "type": "choix", "libelle": "Statut", "options": ["Privé", "Public", "Mixte"] },
+        { "cle": "annee_creation", "type": "nombre", "libelle": "Année de création", "min": 1900, "max": 2100 },
+        { "cle": "wilaya", "type": "texte", "libelle": "Wilaya", "placeholder": "Ex. Sétif" },
+        { "cle": "ville", "type": "texte", "libelle": "Ville", "placeholder": "Ex. El Eulma" },
+        { "cle": "site_web", "type": "texte", "libelle": "Site web", "requis": false, "placeholder": "https://…" },
+        { "cle": "reseaux", "type": "texte", "libelle": "Réseaux sociaux", "requis": false, "placeholder": "Facebook, Instagram, LinkedIn…" },
+        { "cle": "effectif_tranche", "type": "choix", "libelle": "Nombre de salariés", "options": ["1 à 9", "10 à 49", "50 à 249", "250 à 999", "1 000 et plus"] },
+        { "cle": "effectif_exact", "type": "nombre", "libelle": "Effectif exact", "requis": false, "min": 0 },
+        { "cle": "chiffre_affaires", "type": "nombre", "libelle": "Chiffre d'affaires annuel en DZD", "requis": false, "min": 0, "monnaie": true },
+        { "cle": "offres", "type": "tableau", "libelle": "Vos {produits}", "min": 1, "max": 12, "affichage": "cartes",
+          "colonnes": [
+            { "cle": "nom", "type": "texte", "libelle": "Nom", "placeholder": "Ex. {offre_ex}" },
+            { "cle": "description", "type": "zone", "libelle": "Description" },
+            { "cle": "prix", "type": "texte", "libelle": "Prix indicatif", "placeholder": "Ex. 120 DZD l'unité" },
+            { "cle": "cible", "type": "texte", "libelle": "Clientèle visée", "placeholder": "Ex. {clients_ex}" }
+          ] },
+        { "cle": "vision", "type": "zone", "libelle": "Vision", "placeholder": "Où voulez-vous que l'entreprise soit dans 5 à 10 ans ?" },
+        { "cle": "mission", "type": "zone", "libelle": "Mission", "placeholder": "Pourquoi l'entreprise existe-t-elle, pour qui, et que leur apporte-t-elle chaque jour ?" },
+        { "cle": "valeurs", "type": "liste", "libelle": "Valeurs (3 à 6)", "min": 3, "max": 6, "placeholder": "Ex. Fiabilité" }
+      ]
+    },
+    "p2_swot": {
+      "titre": "Matrice SWOT",
+      "champs": [
+        { "cle": "forces", "type": "liste", "libelle": "Forces (internes, positives)", "min": 3, "max": 6, "placeholder": "Qu'est-ce que vous faites mieux que vos concurrents ?" },
+        { "cle": "faiblesses", "type": "liste", "libelle": "Faiblesses (internes, négatives)", "min": 3, "max": 6, "placeholder": "Qu'est-ce qui vous freine en interne ?" },
+        { "cle": "opportunites", "type": "liste", "libelle": "Opportunités (externes, positives)", "min": 3, "max": 6, "placeholder": "Quelle évolution du marché pouvez-vous saisir ?" },
+        { "cle": "menaces", "type": "liste", "libelle": "Menaces (externes, négatives)", "min": 3, "max": 6, "placeholder": "Quelle évolution extérieure peut vous nuire ?" }
+      ]
+    },
+    "p2_cycle_vie": {
+      "titre": "Cycle de vie des {produits}",
+      "champs": [
+        { "cle": "offres", "type": "tableau", "libelle": "Position de chaque {produit}", "min": 1, "max": 12, "reprise": "offres",
+          "colonnes": [
+            { "cle": "offre", "type": "texte", "libelle": "{Produit}" },
+            { "cle": "phase", "type": "choix", "libelle": "Phase", "options": ["Lancement", "Croissance", "Maturité", "Déclin"] },
+            { "cle": "justification", "type": "zone", "libelle": "Pourquoi cette phase ?", "placeholder": "Évolution des ventes, nombre de concurrents, notoriété…" },
+            { "cle": "implications", "type": "zone", "libelle": "Implications marketing", "placeholder": "Que faut-il faire maintenant : faire connaître, fidéliser, relancer, arrêter ?" }
+          ] }
+      ]
+    },
+    "p2_porter": {
+      "titre": "Les 5 forces de Porter",
+      "champs": [
+        { "cle": "forces", "type": "tableau", "libelle": "Intensité de chaque force", "min": 5, "max": 5,
+          "lignes_fixes": ["Rivalité entre concurrents actuels", "Menace de nouveaux entrants", "Menace des produits ou services de substitution", "Pouvoir de négociation des clients", "Pouvoir de négociation des fournisseurs"],
+          "colonnes": [
+            { "cle": "force", "type": "fixe", "libelle": "Force" },
+            { "cle": "intensite", "type": "choix", "libelle": "Intensité", "options": ["Faible", "Moyenne", "Forte"] },
+            { "cle": "commentaire", "type": "zone", "libelle": "Commentaire", "placeholder": "Sur quels faits vous appuyez-vous ? Pensez à {concurrents_ex}." }
+          ] }
+      ]
+    },
+    "p2_pestel": {
+      "titre": "Analyse PESTEL",
+      "champs": [
+        { "cle": "facteurs", "type": "tableau", "libelle": "Facteurs de l'environnement", "min": 6, "max": 30,
+          "colonnes": [
+            { "cle": "dimension", "type": "choix", "libelle": "Dimension", "options": ["Politique", "Économique", "Socioculturel", "Technologique", "Écologique", "Légal"] },
+            { "cle": "facteur", "type": "zone", "libelle": "Facteur", "placeholder": "Un fait précis et daté, par exemple une loi, un prix, une habitude de consommation" },
+            { "cle": "impact", "type": "choix", "libelle": "Impact", "options": ["+", "−"] },
+            { "cle": "importance", "type": "choix", "libelle": "Importance", "options": ["Faible", "Moyenne", "Forte"] }
+          ] }
+      ]
+    },
+    "p3_personas": {
+      "titre": "Personas",
+      "champs": [
+        { "cle": "personas_b2c", "type": "tableau", "libelle": "Clients particuliers types (1 à 4)", "min": 1, "max": 4, "affichage": "cartes", "si": ["b2c", "les_deux"],
+          "colonnes": [
+            { "cle": "prenom", "type": "texte", "libelle": "Prénom" },
+            { "cle": "age", "type": "nombre", "libelle": "Âge", "min": 0, "max": 120 },
+            { "cle": "profession", "type": "texte", "libelle": "Profession" },
+            { "cle": "situation", "type": "texte", "libelle": "Situation familiale et lieu de vie" },
+            { "cle": "objectifs", "type": "zone", "libelle": "Objectifs et attentes" },
+            { "cle": "freins", "type": "zone", "libelle": "Freins à l'achat" },
+            { "cle": "canaux", "type": "texte", "libelle": "Canaux préférés", "placeholder": "Facebook, radio, bouche-à-oreille…" },
+            { "cle": "citation", "type": "texte", "libelle": "Citation type", "placeholder": "Une phrase qu'il ou elle pourrait dire" }
+          ] },
+        { "cle": "personas_b2b", "type": "tableau", "libelle": "Acheteurs professionnels types (1 à 4)", "min": 1, "max": 4, "affichage": "cartes", "si": ["b2b", "les_deux"],
+          "colonnes": [
+            { "cle": "prenom", "type": "texte", "libelle": "Prénom (fictif)" },
+            { "cle": "fonction", "type": "texte", "libelle": "Fonction", "placeholder": "Ex. Directeur des achats" },
+            { "cle": "taille_entreprise", "type": "texte", "libelle": "Type et taille de son entreprise" },
+            { "cle": "role", "type": "choix", "libelle": "Rôle dans la décision d'achat", "options": ["Décideur", "Prescripteur", "Acheteur", "Utilisateur", "Influenceur"] },
+            { "cle": "enjeux", "type": "zone", "libelle": "Enjeux et objectifs" },
+            { "cle": "criteres", "type": "zone", "libelle": "Critères de choix" },
+            { "cle": "objections", "type": "zone", "libelle": "Objections fréquentes" },
+            { "cle": "citation", "type": "texte", "libelle": "Citation type" }
+          ] }
+      ]
+    },
+    "p3_segmentation": {
+      "titre": "Segmentation",
+      "champs": [
+        { "cle": "criteres", "type": "liste", "libelle": "Critères de segmentation retenus", "min": 2, "max": 6,
+          "suggestions": { "b2c": ["Âge", "Revenu du foyer", "Lieu de résidence (wilaya, urbain ou rural)", "Taille du foyer", "Style de vie", "Fréquence d'achat", "Sensibilité au prix"], "b2b": ["Secteur d'activité du client", "Taille de l'entreprise (effectif, chiffre d'affaires)", "Statut public ou privé", "Localisation", "Volume d'achat", "Processus d'achat (appel d'offres, achat direct)"] } },
+        { "cle": "segments", "type": "tableau", "libelle": "Segments obtenus", "min": 2, "max": 8,
+          "colonnes": [
+            { "cle": "nom", "type": "texte", "libelle": "Nom du segment" },
+            { "cle": "description", "type": "zone", "libelle": "Description" },
+            { "cle": "taille", "type": "texte", "libelle": "Taille estimée", "placeholder": "Nombre de clients ou part du chiffre d'affaires" },
+            { "cle": "attractivite", "type": "choix", "libelle": "Attractivité", "options": ["Faible", "Moyenne", "Forte"] }
+          ] }
+      ]
+    },
+    "p3_ciblage": {
+      "titre": "Ciblage",
+      "champs": [
+        { "cle": "segments_retenus", "type": "liste", "libelle": "Segments retenus", "min": 1, "max": 4, "placeholder": "Reprenez le nom d'un segment" },
+        { "cle": "strategie", "type": "choix", "libelle": "Stratégie de ciblage", "options": ["Indifférenciée (une seule offre pour tous)", "Différenciée (une offre adaptée à chaque segment)", "Concentrée (un seul segment, en profondeur)"] },
+        { "cle": "justification", "type": "zone", "libelle": "Justification", "placeholder": "Pourquoi ces segments et pas les autres ? Taille, rentabilité, adéquation avec vos forces…" }
+      ]
+    },
+    "p3_positionnement": {
+      "titre": "Positionnement",
+      "champs": [
+        { "cle": "cible", "type": "texte", "libelle": "Pour [cible]", "placeholder": "Ex. {clients_ex}" },
+        { "cle": "marque", "type": "texte", "libelle": "[marque]", "placeholder": "Votre marque ou votre {produit}" },
+        { "cle": "categorie", "type": "texte", "libelle": "est [catégorie]", "placeholder": "Ex. la marque de…" },
+        { "cle": "benefice", "type": "texte", "libelle": "qui [bénéfice]", "placeholder": "Le bénéfice principal pour le client" },
+        { "cle": "preuve", "type": "texte", "libelle": "car [preuve]", "placeholder": "Ce qui rend le bénéfice crédible" },
+        { "cle": "axe_x", "type": "texte", "libelle": "Axe horizontal de la carte", "placeholder": "Ex. Prix (bas → élevé)" },
+        { "cle": "axe_y", "type": "texte", "libelle": "Axe vertical de la carte", "placeholder": "Ex. Qualité perçue (faible → forte)" },
+        { "cle": "marques", "type": "tableau", "libelle": "Votre marque et vos concurrents sur la carte (notes de 1 à 10)", "min": 3, "max": 8, "carte": true,
+          "colonnes": [
+            { "cle": "nom", "type": "texte", "libelle": "Marque" },
+            { "cle": "x", "type": "nombre", "libelle": "Axe horizontal (1-10)", "min": 1, "max": 10 },
+            { "cle": "y", "type": "nombre", "libelle": "Axe vertical (1-10)", "min": 1, "max": 10 },
+            { "cle": "nous", "type": "choix", "libelle": "C'est nous ?", "options": ["Non", "Oui"] }
+          ] }
+      ]
+    },
+    "p4_produit": {
+      "titre": "{Produit}",
+      "champs": [
+        { "cle": "gamme", "type": "zone", "libelle": "{Gamme}", "placeholder": "Quelles lignes et quelles références proposez-vous ? Lesquelles développer ou arrêter ?" },
+        { "cle": "caracteristiques", "type": "zone", "libelle": "Caractéristiques clés", "placeholder": "Ce qui distingue {offre_ex} aux yeux du client" },
+        { "cle": "marque", "type": "zone", "libelle": "Marque", "placeholder": "Nom, logo, promesse, notoriété actuelle" },
+        { "cle": "packaging", "type": "zone", "libelle": "{Packaging}" },
+        { "cle": "services_associes", "type": "zone", "libelle": "Services associés", "placeholder": "Garantie, livraison, installation, conseil, {experience}…" }
+      ]
+    },
+    "p4_prix": {
+      "titre": "Prix",
+      "champs": [
+        { "cle": "objectifs", "type": "zone", "libelle": "Objectifs de prix", "placeholder": "Gagner des parts de marché, maximiser la marge, rester accessible…" },
+        { "cle": "methode", "type": "choix", "libelle": "Méthode de fixation", "options": ["À partir des coûts", "Par rapport à la concurrence", "Selon la valeur perçue par le client", "Combinaison des trois"] },
+        { "cle": "justification", "type": "zone", "libelle": "Justification de la méthode" },
+        { "cle": "prix", "type": "tableau", "libelle": "Prix pratiqués", "min": 1, "max": 15, "reprise": "offres",
+          "colonnes": [
+            { "cle": "offre", "type": "texte", "libelle": "{Produit}" },
+            { "cle": "prix", "type": "texte", "libelle": "Prix (DZD)" },
+            { "cle": "comparaison", "type": "texte", "libelle": "Par rapport aux concurrents", "placeholder": "Moins cher, aligné, plus cher" }
+          ] },
+        { "cle": "conditions", "type": "zone", "libelle": "Conditions de paiement", "placeholder": "Comptant, à 30 jours, par facilité, remises de volume, paiement électronique (CIB, Edahabia)…" }
+      ]
+    },
+    "p4_communication": {
+      "titre": "Communication",
+      "champs": [
+        { "cle": "objectifs", "type": "zone", "libelle": "Objectifs de communication", "placeholder": "Faire connaître, faire aimer, faire agir : quel est le vôtre, et auprès de qui ?" },
+        { "cle": "messages", "type": "liste", "libelle": "Messages clés", "min": 1, "max": 5 },
+        { "cle": "actions", "type": "tableau", "libelle": "Canaux et actions", "min": 2, "max": 20,
+          "colonnes": [
+            { "cle": "canal", "type": "choix", "libelle": "Canal", "options": ["Digital", "Médias (TV, radio, presse)", "Hors-média", "Salons et événements", "Force de vente", "Relations presse", "Autre"] },
+            { "cle": "action", "type": "zone", "libelle": "Action" },
+            { "cle": "periode", "type": "texte", "libelle": "Période", "placeholder": "Ex. Mars 2027, Ramadan" },
+            { "cle": "budget", "type": "nombre", "libelle": "Budget (DZD)", "min": 0, "monnaie": true }
+          ] }
+      ]
+    },
+    "p4_distribution": {
+      "titre": "Distribution",
+      "champs": [
+        { "cle": "canaux", "type": "zone", "libelle": "Canaux de distribution", "placeholder": "Ex. {canaux_ex}" },
+        { "cle": "intermediaires", "type": "zone", "libelle": "Intermédiaires", "placeholder": "Grossistes, agents, revendeurs, plateformes : qui, et à quelles conditions ?" },
+        { "cle": "couverture", "type": "zone", "libelle": "Couverture géographique", "placeholder": "Quelles wilayas couvrez-vous aujourd'hui ? Lesquelles demain ?" },
+        { "cle": "logistique", "type": "zone", "libelle": "Logistique et {stock}" }
+      ]
+    },
+    "p4_personnel": {
+      "titre": "Personnel",
+      "champs": [
+        { "cle": "competences", "type": "zone", "libelle": "Compétences clés du personnel en contact" },
+        { "cle": "accueil", "type": "zone", "libelle": "Accueil et relation client" },
+        { "cle": "formation", "type": "zone", "libelle": "Formation et motivation" }
+      ]
+    },
+    "p4_processus": {
+      "titre": "Processus",
+      "champs": [
+        { "cle": "parcours", "type": "zone", "libelle": "Parcours client, étape par étape" },
+        { "cle": "delais", "type": "zone", "libelle": "Délais promis et tenus" },
+        { "cle": "qualite", "type": "zone", "libelle": "Contrôle de la qualité" }
+      ]
+    },
+    "p4_preuve": {
+      "titre": "Preuve physique",
+      "champs": [
+        { "cle": "locaux", "type": "zone", "libelle": "Locaux et cadre", "placeholder": "Ce que le client voit dans {lieu_ex}" },
+        { "cle": "supports", "type": "zone", "libelle": "Supports remis au client", "placeholder": "Devis, rapports, cartes, tenues, site web…" },
+        { "cle": "signes", "type": "zone", "libelle": "Signes tangibles de qualité", "placeholder": "Certifications, témoignages, références, agréments" }
+      ]
+    },
+    "p5_smart": {
+      "titre": "Objectifs SMART",
+      "champs": [
+        { "cle": "objectifs", "type": "tableau", "libelle": "Objectifs", "min": 1, "max": 6,
+          "colonnes": [
+            { "cle": "objectif", "type": "zone", "libelle": "Objectif (spécifique)", "placeholder": "Ex. Porter la part de marché de 8 % à 12 % dans les wilayas de l'Est" },
+            { "cle": "mesure", "type": "texte", "libelle": "Comment le mesurer ?" },
+            { "cle": "realisme", "type": "texte", "libelle": "Pourquoi est-il atteignable ?" },
+            { "cle": "echeance", "type": "texte", "libelle": "Échéance", "placeholder": "Ex. 31 décembre 2027" }
+          ] }
+      ]
+    },
+    "p5_kpi": {
+      "titre": "Tableau de bord des KPI",
+      "champs": [
+        { "cle": "kpi", "type": "tableau", "libelle": "Indicateurs", "min": 3, "max": 15, "suggestions_kpi": true,
+          "colonnes": [
+            { "cle": "indicateur", "type": "texte", "libelle": "Indicateur" },
+            { "cle": "cible", "type": "texte", "libelle": "Valeur cible" },
+            { "cle": "frequence", "type": "choix", "libelle": "Fréquence", "options": ["Hebdomadaire", "Mensuelle", "Trimestrielle", "Semestrielle", "Annuelle"] },
+            { "cle": "responsable", "type": "texte", "libelle": "Responsable" }
+          ] }
+      ]
+    },
+    "p5_budget": {
+      "titre": "Budget marketing",
+      "champs": [
+        { "cle": "postes", "type": "tableau", "libelle": "Postes budgétaires (DZD)", "min": 2, "max": 20, "total": "montant",
+          "colonnes": [
+            { "cle": "poste", "type": "texte", "libelle": "Poste" },
+            { "cle": "montant", "type": "nombre", "libelle": "Montant (DZD)", "min": 0, "monnaie": true },
+            { "cle": "commentaire", "type": "texte", "libelle": "Commentaire", "requis": false }
+          ] }
+      ]
+    },
+    "p5_plan_action": {
+      "titre": "Plan d'action",
+      "champs": [
+        { "cle": "actions", "type": "tableau", "libelle": "Actions", "min": 3, "max": 30,
+          "colonnes": [
+            { "cle": "action", "type": "zone", "libelle": "Action" },
+            { "cle": "responsable", "type": "texte", "libelle": "Responsable" },
+            { "cle": "debut", "type": "texte", "libelle": "Début", "placeholder": "Ex. Janvier 2027" },
+            { "cle": "echeance", "type": "texte", "libelle": "Échéance" }
+          ] }
+      ]
+    },
+    "p5_correctifs": {
+      "titre": "Actions correctives",
+      "champs": [
+        { "cle": "correctifs", "type": "tableau", "libelle": "Si l'écart apparaît…", "min": 2, "max": 10,
+          "colonnes": [
+            { "cle": "ecart", "type": "zone", "libelle": "Écart constaté", "placeholder": "Ex. Ventes inférieures de 15 % à l'objectif à fin juin" },
+            { "cle": "seuil", "type": "texte", "libelle": "Seuil de déclenchement" },
+            { "cle": "action", "type": "zone", "libelle": "Action corrective prévue" }
+          ] }
+      ]
+    }
+  }
+}

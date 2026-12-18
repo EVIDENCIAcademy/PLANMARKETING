@@ -1,0 +1,161 @@
+{
+  "_aide": "Entreprise fictive d'exemple, famille Industrie. Toute ressemblance avec une entreprise existante serait fortuite.",
+  "entreprise": { "nom": "Laiterie des Hauts Plateaux", "secteur": "agroalimentaire", "type_offre": "produits", "clientele": "b2c", "options_7p": [] },
+  "sections": {
+    "p1_identification": {
+      "raison_sociale": "Laiterie des Hauts Plateaux SARL", "forme_juridique": "SARL", "statut": "Privé", "annee_creation": 2009,
+      "wilaya": "Sétif", "ville": "El Eulma", "site_web": "https://laiterie-hp.dz", "reseaux": "Facebook et Instagram « Rawda »",
+      "effectif_tranche": "50 à 249", "effectif_exact": 140, "chiffre_affaires": 1450000000,
+      "offres": [
+        { "nom": "Lait pasteurisé Rawda (sachet 1 L)", "description": "Lait de vache collecté auprès de 320 éleveurs de la région", "prix": "Prix réglementé", "cible": "Familles des wilayas de l'Est" },
+        { "nom": "Yaourts Rawda (nature et aromatisés)", "description": "Pots de 100 g, 6 parfums", "prix": "30 DZD le pot", "cible": "Familles, enfants" },
+        { "nom": "Lben et raïb Rawda", "description": "Bouteilles de 1 L, recette traditionnelle", "prix": "110 DZD", "cible": "Familles, forte demande pendant le Ramadan" },
+        { "nom": "Fromage frais Rawda", "description": "Lancé en 2026, pots de 500 g", "prix": "260 DZD", "cible": "Familles urbaines" }
+      ],
+      "vision": "Devenir d'ici 2032 la marque laitière de référence de l'Est algérien, reconnue pour la fraîcheur et l'origine locale de son lait.",
+      "mission": "Transformer chaque jour le lait des éleveurs des Hauts Plateaux en produits frais, sûrs et accessibles pour les familles algériennes.",
+      "valeurs": ["Fraîcheur garantie", "Partenariat durable avec les éleveurs", "Sécurité alimentaire sans compromis", "Prix accessibles"]
+    },
+    "p2_swot": {
+      "forces": ["Collecte de lait frais local auprès de 320 éleveurs fidélisés", "Laboratoire qualité interne, certification ISO 22000 obtenue en 2024", "Réseau de 45 grossistes dans 8 wilayas de l'Est", "Lben et raïb très appréciés, ventes multipliées par 2 pendant le Ramadan"],
+      "faiblesses": ["Marque peu connue hors de l'Est", "Flotte frigorifique insuffisante (12 camions) : ruptures en été", "Pas de service marketing structuré", "Dépendance à la poudre de lait importée pour 30 % des volumes"],
+      "opportunites": ["Politique publique de soutien à la filière lait cru local", "Croissance de la demande en yaourts et fromages frais en ville", "Développement des supérettes modernes dans l'Est", "Attente des consommateurs pour des produits « origine locale »"],
+      "menaces": ["Hausse du prix des aliments du bétail qui fragilise les éleveurs", "Promotions agressives des grandes marques nationales", "Fluctuations de l'approvisionnement en poudre de lait", "Exigences d'étiquetage plus strictes"]
+    },
+    "p2_cycle_vie": {
+      "offres": [
+        { "offre": "Lait pasteurisé Rawda", "phase": "Maturité", "justification": "Volumes stables depuis 4 ans, prix réglementé, nombreux concurrents.", "implications": "Sécuriser la collecte et la distribution, réduire les coûts, pas d'investissement publicitaire important." },
+        { "offre": "Yaourts Rawda", "phase": "Croissance", "justification": "+18 % par an depuis 2023, nouveaux points de vente chaque mois.", "implications": "Élargir la gamme de parfums, gagner des places en rayon, communiquer auprès des mères de famille." },
+        { "offre": "Lben et raïb Rawda", "phase": "Maturité", "justification": "Forte notoriété locale, ventes saisonnières stables.", "implications": "Fidéliser, valoriser la recette traditionnelle, préparer chaque Ramadan." },
+        { "offre": "Fromage frais Rawda", "phase": "Lancement", "justification": "Lancé en 2026, encore peu connu, ventes faibles mais en hausse.", "implications": "Faire goûter (dégustations), obtenir le référencement en supérettes, publicité sur Facebook." }
+      ]
+    },
+    "p2_porter": {
+      "forces": [
+        { "force": "Rivalité entre concurrents actuels", "intensite": "Forte", "commentaire": "Trois grandes marques nationales et une dizaine de laiteries régionales se disputent les rayons." },
+        { "force": "Menace de nouveaux entrants", "intensite": "Moyenne", "commentaire": "Investissement élevé (chaîne du froid, agréments), mais aides publiques à l'installation." },
+        { "force": "Menace des produits ou services de substitution", "intensite": "Moyenne", "commentaire": "Lait en poudre et produits UHT, plus faciles à stocker pour les ménages." },
+        { "force": "Pouvoir de négociation des clients", "intensite": "Moyenne", "commentaire": "Les grossistes comparent les marges ; les consommateurs restent fidèles à la fraîcheur." },
+        { "force": "Pouvoir de négociation des fournisseurs", "intensite": "Forte", "commentaire": "Éleveurs courtisés par plusieurs laiteries ; poudre importée soumise à quotas." }
+      ]
+    },
+    "p2_pestel": {
+      "facteurs": [
+        { "dimension": "Politique", "facteur": "Programme public de développement de la filière lait cru et de réduction des importations de poudre", "impact": "+", "importance": "Forte" },
+        { "dimension": "Économique", "facteur": "Hausse du coût des aliments du bétail en 2025-2026", "impact": "−", "importance": "Forte" },
+        { "dimension": "Socioculturel", "facteur": "Consommation de lben et raïb multipliée pendant le Ramadan", "impact": "+", "importance": "Forte" },
+        { "dimension": "Socioculturel", "facteur": "Urbanisation et goût des jeunes ménages pour les yaourts et desserts lactés", "impact": "+", "importance": "Moyenne" },
+        { "dimension": "Technologique", "facteur": "Emballages longue conservation accessibles aux PME", "impact": "+", "importance": "Moyenne" },
+        { "dimension": "Écologique", "facteur": "Sécheresses qui réduisent les fourrages", "impact": "−", "importance": "Moyenne" },
+        { "dimension": "Légal", "facteur": "Renforcement des règles d'étiquetage et de traçabilité des denrées", "impact": "−", "importance": "Moyenne" }
+      ]
+    },
+    "p3_personas": {
+      "personas_b2c": [
+        { "prenom": "Karima", "age": 38, "profession": "Enseignante", "situation": "Mariée, 3 enfants, Sétif", "objectifs": "Des produits frais et sains pour ses enfants, à prix raisonnable", "freins": "Doute sur la fraîcheur des petites marques ; ruptures dans sa supérette", "canaux": "Facebook, bouche-à-oreille, conseils du gérant de supérette", "citation": "Je veux savoir d'où vient le lait que boivent mes enfants." },
+        { "prenom": "Hocine", "age": 46, "profession": "Gérant de supérette", "situation": "Bordj Bou Arreridj, 2 magasins", "objectifs": "Des produits qui tournent vite, livrés à l'heure, avec une bonne marge", "freins": "Invendus et casse ; livraisons irrégulières en été", "canaux": "Visite du commercial, téléphone, WhatsApp", "citation": "Si le camion ne passe pas le matin, je perds la vente de la journée." }
+      ]
+    },
+    "p3_segmentation": {
+      "criteres": ["Lieu de résidence (wilaya, urbain ou rural)", "Taille du foyer", "Fréquence d'achat", "Sensibilité au prix"],
+      "segments": [
+        { "nom": "Familles urbaines de l'Est", "description": "Foyers de 4 à 6 personnes, achats quotidiens en supérette", "taille": "≈ 55 % des ventes", "attractivite": "Forte" },
+        { "nom": "Familles rurales", "description": "Achats chez l'épicier, forte sensibilité au prix", "taille": "≈ 25 % des ventes", "attractivite": "Moyenne" },
+        { "nom": "Jeunes actifs urbains", "description": "Petits formats, desserts et fromages frais", "taille": "≈ 10 % des ventes, en forte hausse", "attractivite": "Forte" },
+        { "nom": "Restauration collective", "description": "Cantines, cafétérias, hôtels", "taille": "≈ 10 % des ventes", "attractivite": "Faible" }
+      ]
+    },
+    "p3_ciblage": {
+      "segments_retenus": ["Familles urbaines de l'Est", "Jeunes actifs urbains"],
+      "strategie": "Différenciée (une offre adaptée à chaque segment)",
+      "justification": "Les familles urbaines assurent le volume et la rentabilité ; les jeunes actifs portent la croissance des yaourts et du fromage frais. Les deux sont accessibles via notre réseau de supérettes."
+    },
+    "p3_positionnement": {
+      "cible": "les familles de l'Est algérien", "marque": "Rawda", "categorie": "la marque laitière de la région", "benefice": "garantit des produits frais chaque matin", "preuve": "notre lait est collecté à moins de 80 km et livré en moins de 24 heures",
+      "axe_x": "Prix (bas → élevé)", "axe_y": "Fraîcheur et origine locale perçues (faible → forte)",
+      "marques": [
+        { "nom": "Rawda", "x": 5, "y": 9, "nous": "Oui" },
+        { "nom": "Grande marque nationale A", "x": 7, "y": 6, "nous": "Non" },
+        { "nom": "Grande marque nationale B", "x": 6, "y": 5, "nous": "Non" },
+        { "nom": "Laiteries artisanales", "x": 3, "y": 7, "nous": "Non" },
+        { "nom": "Produits importés", "x": 9, "y": 3, "nous": "Non" }
+      ]
+    },
+    "p4_produit": {
+      "gamme": "Quatre lignes : lait pasteurisé, yaourts (6 parfums), lben et raïb, fromage frais. Ajout prévu de 2 parfums de yaourt et d'un format familial de fromage frais en 2027.",
+      "caracteristiques": "Lait 100 % collecté dans la région, date limite affichée en gros caractères, goût traditionnel du lben.",
+      "marque": "Rawda : logo vert et bleu, promesse « Frais de nos Hauts Plateaux ». Notoriété forte à Sétif, faible au-delà de l'Est.",
+      "packaging": "Nouveau pot de yaourt avec carte de la région et nom de l'éleveur partenaire du mois ; bouteilles refermables pour le lben.",
+      "services_associes": "Livraison quotidienne avant 7 h aux supérettes, reprise des invendus en fin de date, numéro vert consommateurs."
+    },
+    "p4_prix": {
+      "objectifs": "Rester accessible aux familles tout en améliorant la marge sur les produits transformés (yaourts, fromage).",
+      "methode": "Combinaison des trois",
+      "justification": "Prix du lait réglementé ; prix des yaourts alignés sur la concurrence ; fromage frais vendu légèrement plus cher grâce à la promesse de fraîcheur.",
+      "prix": [
+        { "offre": "Lait pasteurisé 1 L", "prix": "Prix réglementé", "comparaison": "Aligné" },
+        { "offre": "Yaourt 100 g", "prix": "30", "comparaison": "Aligné" },
+        { "offre": "Lben 1 L", "prix": "110", "comparaison": "Moins cher de 5 %" },
+        { "offre": "Fromage frais 500 g", "prix": "260", "comparaison": "Plus cher de 8 %" }
+      ],
+      "conditions": "Grossistes : paiement à 15 jours, remise de 3 % au-delà de 500 000 DZD par mois. Supérettes livrées en direct : paiement comptant."
+    },
+    "p4_communication": {
+      "objectifs": "Faire connaître le fromage frais et renforcer la préférence pour Rawda auprès des familles urbaines de l'Est.",
+      "messages": ["Rawda, le frais de nos Hauts Plateaux", "Du lait d'ici, livré chaque matin"],
+      "actions": [
+        { "canal": "Digital", "action": "Campagne Facebook et Instagram ciblée sur 8 wilayas, vidéos d'éleveurs partenaires", "periode": "Toute l'année, temps fort au Ramadan", "budget": 3500000 },
+        { "canal": "Hors-média", "action": "Dégustations du fromage frais dans 60 supérettes", "periode": "Mars à mai 2027", "budget": 2400000 },
+        { "canal": "Médias (TV, radio, presse)", "action": "Spots sur les radios locales de Sétif, Constantine et Batna", "periode": "Ramadan 2027", "budget": 1800000 },
+        { "canal": "Force de vente", "action": "Kit de présentation et objectifs de référencement pour les 6 commerciaux", "periode": "Janvier 2027", "budget": 600000 }
+      ]
+    },
+    "p4_distribution": {
+      "canaux": "Grossistes (70 % des volumes), livraison directe aux supérettes de Sétif et El Eulma (25 %), cantines et hôtels (5 %).",
+      "intermediaires": "45 grossistes partenaires avec contrat annuel et objectifs de volume.",
+      "couverture": "8 wilayas de l'Est aujourd'hui ; Annaba et Tébessa visées en 2027.",
+      "logistique": "12 camions frigorifiques, 4 de plus prévus en 2027 pour supprimer les ruptures d'été ; stock tampon de 48 h."
+    },
+    "p5_smart": {
+      "objectifs": [
+        { "objectif": "Porter les ventes de fromage frais à 40 tonnes par mois", "mesure": "Volumes facturés", "realisme": "Rythme actuel de 15 t/mois en hausse de 10 % par mois", "echeance": "31 décembre 2027" },
+        { "objectif": "Passer de 8 à 10 wilayas couvertes", "mesure": "Nombre de wilayas avec au moins un grossiste actif", "realisme": "Deux grossistes déjà candidats à Annaba", "echeance": "30 septembre 2027" },
+        { "objectif": "Réduire le taux de rupture en supérette sous 3 % en été", "mesure": "Relevés des commerciaux", "realisme": "4 camions supplémentaires financés", "echeance": "Août 2027" }
+      ]
+    },
+    "p5_kpi": {
+      "kpi": [
+        { "indicateur": "Volume vendu par mois (tonnes ou unités)", "cible": "40 t de fromage frais", "frequence": "Mensuelle", "responsable": "Directeur commercial" },
+        { "indicateur": "Nombre de points de vente actifs", "cible": "1 200", "frequence": "Trimestrielle", "responsable": "Chef des ventes" },
+        { "indicateur": "Taux de rupture en magasin", "cible": "< 3 %", "frequence": "Hebdomadaire", "responsable": "Responsable logistique" },
+        { "indicateur": "Notoriété de la marque", "cible": "60 % dans l'Est", "frequence": "Annuelle", "responsable": "Responsable marketing" }
+      ]
+    },
+    "p5_budget": {
+      "postes": [
+        { "poste": "Digital (Facebook, Instagram)", "montant": 3500000, "commentaire": "" },
+        { "poste": "Dégustations en magasin", "montant": 2400000, "commentaire": "60 supérettes" },
+        { "poste": "Radio locale", "montant": 1800000, "commentaire": "Ramadan" },
+        { "poste": "Force de vente (outils, primes)", "montant": 600000, "commentaire": "" },
+        { "poste": "Nouveau packaging yaourt", "montant": 1200000, "commentaire": "Conception et clichés" },
+        { "poste": "Réserve pour imprévus", "montant": 500000, "commentaire": "" }
+      ]
+    },
+    "p5_plan_action": {
+      "actions": [
+        { "action": "Recruter un responsable marketing", "responsable": "Directeur général", "debut": "Janvier 2027", "echeance": "Février 2027" },
+        { "action": "Concevoir et imprimer le nouveau pot de yaourt", "responsable": "Responsable marketing", "debut": "Février 2027", "echeance": "Avril 2027" },
+        { "action": "Organiser les dégustations du fromage frais", "responsable": "Chef des ventes", "debut": "Mars 2027", "echeance": "Mai 2027" },
+        { "action": "Signer avec deux grossistes à Annaba et Tébessa", "responsable": "Directeur commercial", "debut": "Avril 2027", "echeance": "Septembre 2027" },
+        { "action": "Mettre en service 4 camions frigorifiques", "responsable": "Responsable logistique", "debut": "Mars 2027", "echeance": "Juin 2027" }
+      ]
+    },
+    "p5_correctifs": {
+      "correctifs": [
+        { "ecart": "Ventes de fromage frais inférieures de 20 % à l'objectif", "seuil": "Fin juin 2027", "action": "Prolonger les dégustations et proposer un format découverte de 250 g" },
+        { "ecart": "Hausse du prix du lait cru de plus de 10 %", "seuil": "Deux mois consécutifs", "action": "Renégocier les primes éleveurs et réduire la part de poudre importée" },
+        { "ecart": "Rupture en supérette supérieure à 5 %", "seuil": "Une semaine", "action": "Louer des camions frigorifiques en appoint" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Filet de sécurité si la racine du sous-domaine pointe sur ce dossier au lieu de « public ».
+# Recommandé : dans cPanel › Domaines, régler la racine de plan.evidencia.dz sur …/public.
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTPS} off
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+<FilesMatch "^\.|composer\.(json|lock)$|package(-lock)?\.json$|artisan$|\.(sql|gz|zip|log|md|sh|xml|yml)$">
+    Require all denied
+</FilesMatch>

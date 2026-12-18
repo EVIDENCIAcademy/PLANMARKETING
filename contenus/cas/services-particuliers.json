@@ -1,0 +1,172 @@
+{
+  "_aide": "Entreprise fictive d'exemple, famille Services aux particuliers. Toute ressemblance avec un établissement existant serait fortuite.",
+  "entreprise": { "nom": "Clinique Ennour", "secteur": "sante", "type_offre": "services", "clientele": "b2c", "options_7p": [] },
+  "sections": {
+    "p1_identification": {
+      "raison_sociale": "Clinique Ennour SARL", "forme_juridique": "SARL", "statut": "Privé", "annee_creation": 2015,
+      "wilaya": "Constantine", "ville": "Nouvelle ville Ali Mendjeli", "site_web": "https://clinique-ennour.dz", "reseaux": "Facebook, Instagram, Google Maps",
+      "effectif_tranche": "50 à 249", "effectif_exact": 95, "chiffre_affaires": 620000000,
+      "offres": [
+        { "nom": "Consultations spécialisées", "description": "Cardiologie, gynécologie, pédiatrie, ORL", "prix": "3 000 à 4 000 DZD", "cible": "Familles de Constantine et des wilayas voisines" },
+        { "nom": "Imagerie médicale", "description": "Échographie, radiologie, scanner", "prix": "4 000 à 18 000 DZD", "cible": "Patients orientés par leur médecin" },
+        { "nom": "Chirurgie ambulatoire", "description": "Interventions sans nuit d'hospitalisation", "prix": "Forfait selon l'acte", "cible": "Adultes actifs" },
+        { "nom": "Bilan de santé entreprise", "description": "Bilans annuels pour salariés, sur convention", "prix": "Forfait par salarié", "cible": "Entreprises de la région" }
+      ],
+      "vision": "Être en 2030 la clinique de proximité préférée des familles de l'Est, pour la qualité des soins et de l'accueil.",
+      "mission": "Offrir à chaque patient des soins spécialisés rapides et sûrs, dans un cadre humain et transparent sur les tarifs.",
+      "valeurs": ["Bienveillance", "Rigueur médicale", "Transparence des tarifs", "Rapidité de prise en charge"]
+    },
+    "p2_swot": {
+      "forces": ["Équipe de 18 médecins spécialistes reconnus", "Scanner récent, délai d'examen inférieur à 48 h", "Tarifs affichés et devis remis avant chaque acte", "Note moyenne de 4,6 sur 5 sur Google Maps"],
+      "faiblesses": ["Parking insuffisant", "Standard téléphonique saturé aux heures de pointe", "Pas de prise de rendez-vous en ligne", "Peu de conventions avec les entreprises et les mutuelles"],
+      "opportunites": ["Croissance démographique de la nouvelle ville", "Attente de rendez-vous rapides face à l'engorgement des hôpitaux", "Développement de la prise de rendez-vous en ligne", "Entreprises qui cherchent des bilans de santé pour leurs salariés"],
+      "menaces": ["Ouverture de deux nouvelles cliniques à moins de 10 km", "Départ de spécialistes vers d'autres structures ou l'étranger", "Hausse du coût des consommables médicaux importés", "Avis négatifs en ligne qui circulent vite"]
+    },
+    "p2_cycle_vie": {
+      "offres": [
+        { "offre": "Consultations spécialisées", "phase": "Maturité", "justification": "Fréquentation stable, forte concurrence des cabinets privés.", "implications": "Fidéliser, réduire l'attente, développer le suivi des patients chroniques." },
+        { "offre": "Imagerie médicale", "phase": "Croissance", "justification": "+25 % d'examens depuis l'arrivée du scanner.", "implications": "Faire connaître le délai court aux médecins prescripteurs." },
+        { "offre": "Chirurgie ambulatoire", "phase": "Croissance", "justification": "Demande en hausse, patients rassurés par le retour à domicile le jour même.", "implications": "Expliquer le parcours, publier des témoignages." },
+        { "offre": "Bilan de santé entreprise", "phase": "Lancement", "justification": "Deux conventions signées en 2026.", "implications": "Prospecter les entreprises de la zone industrielle, formules claires." }
+      ]
+    },
+    "p2_porter": {
+      "forces": [
+        { "force": "Rivalité entre concurrents actuels", "intensite": "Forte", "commentaire": "Cinq cliniques privées et de nombreux cabinets dans un rayon de 15 km." },
+        { "force": "Menace de nouveaux entrants", "intensite": "Moyenne", "commentaire": "Investissement et agréments lourds, mais deux ouvertures annoncées." },
+        { "force": "Menace des produits ou services de substitution", "intensite": "Moyenne", "commentaire": "Hôpital public gratuit mais saturé ; téléconsultation naissante." },
+        { "force": "Pouvoir de négociation des clients", "intensite": "Moyenne", "commentaire": "Les patients comparent les prix des examens, moins ceux des spécialistes." },
+        { "force": "Pouvoir de négociation des fournisseurs", "intensite": "Forte", "commentaire": "Spécialistes très sollicités ; consommables importés." }
+      ]
+    },
+    "p2_pestel": {
+      "facteurs": [
+        { "dimension": "Politique", "facteur": "Encouragement de l'offre de soins privée en complément du public", "impact": "+", "importance": "Moyenne" },
+        { "dimension": "Économique", "facteur": "Pouvoir d'achat des ménages sous pression", "impact": "−", "importance": "Forte" },
+        { "dimension": "Socioculturel", "facteur": "Les patients s'informent et choisissent sur les réseaux sociaux et Google Maps", "impact": "+", "importance": "Forte" },
+        { "dimension": "Technologique", "facteur": "Dossier médical informatisé et rendez-vous en ligne", "impact": "+", "importance": "Moyenne" },
+        { "dimension": "Écologique", "facteur": "Gestion réglementée des déchets d'activités de soins", "impact": "−", "importance": "Faible" },
+        { "dimension": "Légal", "facteur": "Encadrement de la publicité des établissements de santé", "impact": "−", "importance": "Forte" }
+      ]
+    },
+    "p3_personas": {
+      "personas_b2c": [
+        { "prenom": "Amina", "age": 34, "profession": "Comptable", "situation": "Mariée, 2 jeunes enfants, Ali Mendjeli", "objectifs": "Un pédiatre disponible rapidement, sans perdre une demi-journée", "freins": "Attente au téléphone, crainte des dépassements de prix", "canaux": "Facebook, groupes de mamans, Google Maps", "citation": "Je veux un rendez-vous dans la semaine et savoir combien je vais payer." },
+        { "prenom": "Rachid", "age": 61, "profession": "Retraité de l'enseignement", "situation": "Marié, El Khroub, diabétique", "objectifs": "Un suivi cardiologique régulier par le même médecin", "freins": "Difficulté à se garer, peu à l'aise avec Internet", "canaux": "Recommandation de son généraliste, téléphone, radio locale", "citation": "Ce qui compte, c'est que le docteur me connaisse." }
+      ]
+    },
+    "p3_segmentation": {
+      "criteres": ["Âge", "Lieu de résidence (wilaya, urbain ou rural)", "Revenu du foyer", "Fréquence d'achat"],
+      "segments": [
+        { "nom": "Jeunes familles de la nouvelle ville", "description": "Pédiatrie, gynécologie, urgences légères", "taille": "≈ 40 % des consultations", "attractivite": "Forte" },
+        { "nom": "Patients chroniques de plus de 55 ans", "description": "Suivi cardiologique et diabète, visites régulières", "taille": "≈ 30 % des consultations", "attractivite": "Forte" },
+        { "nom": "Patients des wilayas voisines", "description": "Viennent pour l'imagerie et la chirurgie", "taille": "≈ 20 % du chiffre d'affaires", "attractivite": "Moyenne" },
+        { "nom": "Salariés d'entreprises conventionnées", "description": "Bilans annuels", "taille": "≈ 300 salariés aujourd'hui", "attractivite": "Moyenne" }
+      ]
+    },
+    "p3_ciblage": {
+      "segments_retenus": ["Jeunes familles de la nouvelle ville", "Patients chroniques de plus de 55 ans"],
+      "strategie": "Différenciée (une offre adaptée à chaque segment)",
+      "justification": "Ce sont les patients les plus nombreux et les plus fidèles ; leurs attentes (rapidité pour les uns, suivi pour les autres) correspondent à nos forces."
+    },
+    "p3_positionnement": {
+      "cible": "les familles de Constantine", "marque": "Clinique Ennour", "categorie": "la clinique de proximité", "benefice": "vous soigne vite, avec des tarifs connus à l'avance", "preuve": "rendez-vous sous 48 h et devis remis avant chaque acte",
+      "axe_x": "Prix (bas → élevé)", "axe_y": "Rapidité de prise en charge (lente → rapide)",
+      "marques": [
+        { "nom": "Clinique Ennour", "x": 5, "y": 8, "nous": "Oui" },
+        { "nom": "Hôpital public", "x": 1, "y": 2, "nous": "Non" },
+        { "nom": "Clinique haut de gamme du centre-ville", "x": 9, "y": 7, "nous": "Non" },
+        { "nom": "Cabinets de quartier", "x": 4, "y": 5, "nous": "Non" }
+      ]
+    },
+    "p4_produit": {
+      "gamme": "Consultations dans 6 spécialités, imagerie, chirurgie ambulatoire, bilans entreprise. Ouverture d'une consultation de diabétologie en 2027.",
+      "caracteristiques": "Rendez-vous sous 48 h, résultats d'imagerie le jour même, compte rendu remis au patient.",
+      "marque": "Ennour (« la lumière ») : image rassurante, notoriété forte dans la nouvelle ville.",
+      "packaging": "Prestations présentées en parcours lisibles (« Bilan cardiaque complet », « Suivi grossesse ») avec prix forfaitaire.",
+      "services_associes": "Rappel de rendez-vous par SMS, résultats envoyés par messagerie sécurisée, accompagnement des patients âgés."
+    },
+    "p4_prix": {
+      "objectifs": "Rester accessible aux familles tout en finançant l'investissement dans l'imagerie.",
+      "methode": "Par rapport à la concurrence",
+      "justification": "Les patients comparent les tarifs d'examens : nous nous alignons sur la moyenne des cliniques et compensons par la rapidité.",
+      "prix": [
+        { "offre": "Consultation spécialisée", "prix": "3 500", "comparaison": "Aligné" },
+        { "offre": "Échographie", "prix": "4 000", "comparaison": "Moins cher de 10 %" },
+        { "offre": "Scanner", "prix": "15 000 à 18 000", "comparaison": "Aligné" }
+      ],
+      "conditions": "Paiement comptant ou par carte CIB et Edahabia ; conventions entreprises facturées mensuellement."
+    },
+    "p4_communication": {
+      "objectifs": "Faire connaître les rendez-vous rapides auprès des jeunes familles et des médecins généralistes prescripteurs.",
+      "messages": ["Un rendez-vous sous 48 heures", "Vos tarifs connus à l'avance"],
+      "actions": [
+        { "canal": "Digital", "action": "Prise de rendez-vous en ligne, fiche Google Maps soignée, contenus de prévention sur Facebook", "periode": "À partir de février 2027", "budget": 1600000 },
+        { "canal": "Force de vente", "action": "Visites de présentation aux 80 médecins généralistes de la zone", "periode": "Mars à juin 2027", "budget": 500000 },
+        { "canal": "Salons et événements", "action": "Journées de dépistage gratuit du diabète", "periode": "Novembre 2027", "budget": 700000 },
+        { "canal": "Médias (TV, radio, presse)", "action": "Émissions santé sur la radio locale", "periode": "Trimestrielle", "budget": 400000 }
+      ]
+    },
+    "p4_distribution": {
+      "canaux": "Accueil sur place, téléphone, futur module de rendez-vous en ligne.",
+      "intermediaires": "Médecins généralistes prescripteurs, entreprises conventionnées.",
+      "couverture": "Constantine, Mila, Oum El Bouaghi ; patients ponctuels de Jijel et Skikda.",
+      "logistique": "Capacité d'accueil : 120 consultations et 40 examens d'imagerie par jour ; ouverture de 8 h à 20 h, 6 jours sur 7."
+    },
+    "p4_personnel": {
+      "competences": "Spécialistes expérimentés, infirmiers formés à l'éducation thérapeutique, secrétaires médicales bilingues.",
+      "accueil": "Accueil par un agent dédié dès l'entrée, prise en charge prioritaire des personnes âgées.",
+      "formation": "Formation annuelle à l'accueil et à la gestion des patients inquiets ; entretien de satisfaction des équipes."
+    },
+    "p4_processus": {
+      "parcours": "Appel ou réservation en ligne → SMS de rappel → accueil et devis → consultation ou examen → résultats → rappel pour le suivi.",
+      "delais": "Rendez-vous sous 48 h, attente sur place inférieure à 20 minutes, résultats d'imagerie le jour même.",
+      "qualite": "Questionnaire de satisfaction remis à chaque patient, revue mensuelle des réclamations."
+    },
+    "p4_preuve": {
+      "locaux": "Salle d'attente lumineuse, espace enfants, signalétique claire, propreté contrôlée chaque heure.",
+      "supports": "Devis écrit, compte rendu imprimé, carnet de suivi pour les patients chroniques.",
+      "signes": "Diplômes des médecins affichés, équipement récent, avis Google à 4,6 sur 5."
+    },
+    "p5_smart": {
+      "objectifs": [
+        { "objectif": "Atteindre 30 % des rendez-vous pris en ligne", "mesure": "Part des rendez-vous du module en ligne", "realisme": "Patients jeunes et connectés", "echeance": "31 décembre 2027" },
+        { "objectif": "Augmenter de 20 % le nombre d'examens d'imagerie", "mesure": "Examens réalisés par mois", "realisme": "Capacité disponible, effet des visites aux généralistes", "echeance": "31 décembre 2027" },
+        { "objectif": "Signer 8 conventions de bilans avec des entreprises", "mesure": "Conventions signées", "realisme": "Deux déjà signées, zone industrielle proche", "echeance": "31 décembre 2027" }
+      ]
+    },
+    "p5_kpi": {
+      "kpi": [
+        { "indicateur": "Nombre de nouveaux clients par mois", "cible": "+15 %", "frequence": "Mensuelle", "responsable": "Directrice administrative" },
+        { "indicateur": "Temps d'attente moyen", "cible": "< 20 minutes", "frequence": "Hebdomadaire", "responsable": "Responsable accueil" },
+        { "indicateur": "Note moyenne de satisfaction", "cible": "≥ 4,6 / 5", "frequence": "Mensuelle", "responsable": "Directeur médical" },
+        { "indicateur": "Taux de retour des clients", "cible": "70 %", "frequence": "Trimestrielle", "responsable": "Directrice administrative" }
+      ]
+    },
+    "p5_budget": {
+      "postes": [
+        { "poste": "Rendez-vous en ligne et digital", "montant": 1600000, "commentaire": "Logiciel et contenus" },
+        { "poste": "Relations avec les médecins prescripteurs", "montant": 500000, "commentaire": "" },
+        { "poste": "Journées de dépistage", "montant": 700000, "commentaire": "" },
+        { "poste": "Radio locale", "montant": 400000, "commentaire": "" },
+        { "poste": "Formation accueil", "montant": 450000, "commentaire": "" }
+      ]
+    },
+    "p5_plan_action": {
+      "actions": [
+        { "action": "Choisir et installer le module de rendez-vous en ligne", "responsable": "Directrice administrative", "debut": "Janvier 2027", "echeance": "Février 2027" },
+        { "action": "Former les secrétaires et agents d'accueil", "responsable": "Responsable RH", "debut": "Février 2027", "echeance": "Mars 2027" },
+        { "action": "Visiter les médecins généralistes de la zone", "responsable": "Directeur médical", "debut": "Mars 2027", "echeance": "Juin 2027" },
+        { "action": "Prospecter les entreprises de la zone industrielle", "responsable": "Directrice administrative", "debut": "Avril 2027", "echeance": "Décembre 2027" },
+        { "action": "Organiser les journées de dépistage du diabète", "responsable": "Chef du service de médecine", "debut": "Septembre 2027", "echeance": "Novembre 2027" }
+      ]
+    },
+    "p5_correctifs": {
+      "correctifs": [
+        { "ecart": "Moins de 15 % de rendez-vous en ligne à fin juin", "seuil": "30 juin 2027", "action": "Affichage en salle d'attente et aide à l'inscription par l'accueil" },
+        { "ecart": "Note de satisfaction inférieure à 4,3", "seuil": "Un mois", "action": "Analyse des avis, entretien avec les équipes concernées, renfort à l'accueil" },
+        { "ecart": "Départ d'un spécialiste clé", "seuil": "Annonce du départ", "action": "Activation du réseau de remplaçants et information des patients suivis" }
+      ]
+    }
+  }
+}

@@ -35,7 +35,7 @@
             @endauth
         </div>
     </header>
-    <main class="mx-auto max-w-6xl px-4 py-8">
+    <main class="mx-auto {{ ($large ?? false) ? 'max-w-screen-2xl' : 'max-w-6xl' }} px-4 py-8">
         @if (session('succes'))
             <div class="mb-6 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-900" role="status">{{ session('succes') }}</div>
         @endif

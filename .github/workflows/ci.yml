@@ -19,13 +19,13 @@ jobs:
       - run: composer install --no-interaction --no-progress
       - run: cp .env.example .env && php artisan key:generate
       - run: php artisan test
-      - run: npm ci && npm run build
+      - run: npm ci
+      - name: Tests de l'export PowerPoint (24 fichiers)
+        run: npm test
       - name: Archive prête à déposer sur cPanel (sans dépendances de développement)
-        run: |
-          composer install --no-dev --optimize-autoloader --no-interaction --no-progress
-          zip -qr plan-marketing.zip . -x '.git/*' 'node_modules/*' 'tests/*' '.env' 'database/database.sqlite' 'storage/logs/*'
+        run: scripts/construire-archive.sh plan-marketing-cpanel.zip
       - uses: actions/upload-artifact@v4
         with:
           name: plan-marketing-cpanel
-          path: plan-marketing.zip
+          path: plan-marketing-cpanel.zip
           retention-days: 30

@@ -12,7 +12,7 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware) {
         $middleware->trustProxies(at: '*');
-        $middleware->web(append: [\App\Http\Middleware\EntetesSecurite::class]);
+        $middleware->web(prepend: [\App\Http\Middleware\ForcerHttps::class], append: [\App\Http\Middleware\EntetesSecurite::class]);
         $middleware->alias([
             'compte' => \App\Http\Middleware\CompteValide::class,
             'mdp' => \App\Http\Middleware\MotDePasseAChanger::class,

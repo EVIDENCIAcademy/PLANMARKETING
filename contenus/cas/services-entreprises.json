@@ -1,0 +1,172 @@
+{
+  "_aide": "Entreprise fictive d'exemple, famille Services aux entreprises. Toute ressemblance avec une entreprise existante serait fortuite.",
+  "entreprise": { "nom": "TransOran Logistique", "secteur": "transport", "type_offre": "services", "clientele": "b2b", "options_7p": [] },
+  "sections": {
+    "p1_identification": {
+      "raison_sociale": "TransOran Logistique SPA", "forme_juridique": "SPA", "statut": "Privé", "annee_creation": 2012,
+      "wilaya": "Oran", "ville": "Es Senia", "site_web": "https://transoran-logistique.dz", "reseaux": "LinkedIn « TransOran Logistique »",
+      "effectif_tranche": "50 à 249", "effectif_exact": 210, "chiffre_affaires": 980000000,
+      "offres": [
+        { "nom": "Transport routier de marchandises", "description": "Flotte de 85 camions, lots complets et groupage vers 30 wilayas", "prix": "Au trajet, selon tonnage et distance", "cible": "Industriels et distributeurs de l'Ouest" },
+        { "nom": "Entreposage et préparation de commandes", "description": "Entrepôt de 12 000 m² à Es Senia, gestion informatisée des stocks", "prix": "Au m² et à la palette par mois", "cible": "Importateurs, distributeurs" },
+        { "nom": "Logistique du dernier kilomètre", "description": "Livraison urbaine pour la vente en ligne, lancée en 2026", "prix": "Au colis", "cible": "Sites de vente en ligne, enseignes" },
+        { "nom": "Conseil en organisation logistique", "description": "Diagnostic et optimisation des flux", "prix": "Forfait par mission", "cible": "PME industrielles" }
+      ],
+      "vision": "Être en 2030 le partenaire logistique de référence des entreprises de l'Ouest algérien, du port jusqu'au client final.",
+      "mission": "Faire circuler les marchandises de nos clients à l'heure, en sécurité et à un coût maîtrisé, pour qu'ils se concentrent sur leur métier.",
+      "valeurs": ["Ponctualité", "Transparence sur les coûts", "Sécurité des personnes et des marchandises", "Esprit de service"]
+    },
+    "p2_swot": {
+      "forces": ["Entrepôt moderne de 12 000 m² à 15 minutes du port d'Oran", "Suivi GPS de toute la flotte et portail client en ligne", "Taux de livraison à l'heure de 94 %", "Clients industriels fidèles depuis plus de 5 ans"],
+      "faiblesses": ["Flotte vieillissante : âge moyen de 9 ans", "Dépendance à trois clients qui font 45 % du chiffre d'affaires", "Faible notoriété en dehors de l'Ouest", "Pas d'équipe commerciale dédiée"],
+      "opportunites": ["Essor de la vente en ligne et besoin de livraison urbaine", "Externalisation croissante de la logistique par les industriels", "Nouvelles zones industrielles dans l'Ouest", "Numérisation des procédures douanières"],
+      "menaces": ["Hausse du prix des pièces détachées et des pneumatiques", "Arrivée de transporteurs à bas prix souvent informels", "Pénurie de chauffeurs qualifiés", "Saturation routière autour d'Oran"]
+    },
+    "p2_cycle_vie": {
+      "offres": [
+        { "offre": "Transport routier", "phase": "Maturité", "justification": "Marché saturé, prix tirés vers le bas, volumes stables.", "implications": "Fidéliser par la qualité de service, optimiser les coûts, contrats annuels." },
+        { "offre": "Entreposage", "phase": "Croissance", "justification": "Taux d'occupation passé de 60 % à 85 % en deux ans.", "implications": "Étendre la capacité, vendre des services à valeur ajoutée (étiquetage, kitting)." },
+        { "offre": "Dernier kilomètre", "phase": "Lancement", "justification": "Lancé en 2026, 4 clients, marché naissant.", "implications": "Gagner des références, communiquer sur la fiabilité, ajuster les prix." },
+        { "offre": "Conseil logistique", "phase": "Lancement", "justification": "Offre récente, 3 missions réalisées.", "implications": "S'en servir comme porte d'entrée vers les contrats de transport et d'entreposage." }
+      ]
+    },
+    "p2_porter": {
+      "forces": [
+        { "force": "Rivalité entre concurrents actuels", "intensite": "Forte", "commentaire": "Nombreux transporteurs, guerre des prix sur les lots complets." },
+        { "force": "Menace de nouveaux entrants", "intensite": "Forte", "commentaire": "Il suffit de quelques camions pour faire du transport ; plus difficile pour l'entreposage." },
+        { "force": "Menace des produits ou services de substitution", "intensite": "Moyenne", "commentaire": "Flottes internes des grands industriels, transport ferroviaire sur certains axes." },
+        { "force": "Pouvoir de négociation des clients", "intensite": "Forte", "commentaire": "Appels d'offres annuels, comparaison systématique des prix." },
+        { "force": "Pouvoir de négociation des fournisseurs", "intensite": "Moyenne", "commentaire": "Pièces détachées et pneus importés, carburant à prix réglementé." }
+      ]
+    },
+    "p2_pestel": {
+      "facteurs": [
+        { "dimension": "Politique", "facteur": "Développement des ports secs et des zones logistiques", "impact": "+", "importance": "Moyenne" },
+        { "dimension": "Économique", "facteur": "Hausse des coûts de maintenance des véhicules", "impact": "−", "importance": "Forte" },
+        { "dimension": "Socioculturel", "facteur": "Les consommateurs achètent de plus en plus en ligne", "impact": "+", "importance": "Forte" },
+        { "dimension": "Technologique", "facteur": "Généralisation du suivi GPS et des portails clients", "impact": "+", "importance": "Moyenne" },
+        { "dimension": "Écologique", "facteur": "Attentes croissantes sur les émissions des flottes", "impact": "−", "importance": "Faible" },
+        { "dimension": "Légal", "facteur": "Numérisation des procédures douanières et de la facturation", "impact": "+", "importance": "Moyenne" }
+      ]
+    },
+    "p3_personas": {
+      "personas_b2b": [
+        { "prenom": "Samir", "fonction": "Directeur supply chain", "taille_entreprise": "Industriel agroalimentaire, 600 salariés", "role": "Décideur", "enjeux": "Réduire les ruptures chez les distributeurs, maîtriser le coût logistique", "criteres": "Fiabilité, suivi en temps réel, capacité d'entreposage", "objections": "« Vous êtes plus chers que les petits transporteurs. »", "citation": "Un camion en retard, c'est un rayon vide chez mon client." },
+        { "prenom": "Nadia", "fonction": "Responsable des achats", "taille_entreprise": "Distributeur de produits d'hygiène, 120 salariés", "role": "Acheteur", "enjeux": "Obtenir le meilleur prix sans risque de litige", "criteres": "Prix, conditions de paiement, assurance des marchandises", "objections": "« Votre délai de paiement est trop court. »", "citation": "Je dois justifier chaque dinar devant ma direction." }
+      ]
+    },
+    "p3_segmentation": {
+      "criteres": ["Secteur d'activité du client", "Taille de l'entreprise (effectif, chiffre d'affaires)", "Volume d'achat", "Processus d'achat (appel d'offres, achat direct)"],
+      "segments": [
+        { "nom": "Grands industriels de l'Ouest", "description": "Flux réguliers, contrats annuels, appels d'offres", "taille": "≈ 40 entreprises", "attractivite": "Forte" },
+        { "nom": "Importateurs et distributeurs", "description": "Besoin d'entreposage près du port", "taille": "≈ 150 entreprises", "attractivite": "Forte" },
+        { "nom": "Sites de vente en ligne", "description": "Petits colis, livraison urbaine rapide", "taille": "≈ 60 acteurs, en forte croissance", "attractivite": "Moyenne" },
+        { "nom": "PME occasionnelles", "description": "Transports ponctuels, prix avant tout", "taille": "Plusieurs centaines", "attractivite": "Faible" }
+      ]
+    },
+    "p3_ciblage": {
+      "segments_retenus": ["Grands industriels de l'Ouest", "Importateurs et distributeurs"],
+      "strategie": "Différenciée (une offre adaptée à chaque segment)",
+      "justification": "Ces deux segments valorisent notre entrepôt et notre fiabilité, acceptent des contrats pluriannuels et réduisent notre dépendance aux trois clients historiques."
+    },
+    "p3_positionnement": {
+      "cible": "les industriels et importateurs de l'Ouest algérien", "marque": "TransOran Logistique", "categorie": "le partenaire logistique intégré", "benefice": "livre à l'heure et rend chaque flux visible en temps réel", "preuve": "94 % de livraisons à l'heure et un portail de suivi ouvert à chaque client",
+      "axe_x": "Prix (bas → élevé)", "axe_y": "Étendue des services (transport seul → logistique intégrée)",
+      "marques": [
+        { "nom": "TransOran Logistique", "x": 6, "y": 8, "nous": "Oui" },
+        { "nom": "Transporteurs indépendants", "x": 2, "y": 2, "nous": "Non" },
+        { "nom": "Groupe logistique national", "x": 8, "y": 9, "nous": "Non" },
+        { "nom": "Transporteur régional X", "x": 4, "y": 4, "nous": "Non" }
+      ]
+    },
+    "p4_produit": {
+      "gamme": "Quatre prestations : transport routier, entreposage, dernier kilomètre, conseil. Création en 2027 de formules « Transport + Entrepôt » sur contrat annuel.",
+      "caracteristiques": "Suivi GPS en temps réel, entrepôt sécurisé sous vidéosurveillance, assurance des marchandises incluse.",
+      "marque": "TransOran Logistique : notoriété correcte chez les industriels d'Oran, faible ailleurs. Nouvelle signature : « Vos flux, en temps réel ».",
+      "packaging": "Offres présentées en trois formules (Essentiel, Pro, Intégrée) avec engagements de délai écrits.",
+      "services_associes": "Portail client, rapport mensuel de performance, interlocuteur unique par client."
+    },
+    "p4_prix": {
+      "objectifs": "Sortir de la guerre des prix en valorisant le service, tout en restant compétitif sur les lots complets.",
+      "methode": "Selon la valeur perçue par le client",
+      "justification": "Les clients cibles paient pour la fiabilité et la visibilité : le prix est fixé selon la valeur de ces engagements, au-dessus des transporteurs indépendants.",
+      "prix": [
+        { "offre": "Lot complet Oran – Alger", "prix": "95 000 par trajet", "comparaison": "Plus cher de 10 %" },
+        { "offre": "Entreposage", "prix": "1 800 par palette et par mois", "comparaison": "Aligné" },
+        { "offre": "Dernier kilomètre", "prix": "450 par colis", "comparaison": "Aligné" }
+      ],
+      "conditions": "Contrats annuels : paiement à 45 jours ; clients ponctuels : 50 % à la commande. Remise de 5 % sur la formule Intégrée."
+    },
+    "p4_communication": {
+      "objectifs": "Faire connaître l'offre intégrée auprès de 150 décideurs logistiques de l'Ouest et obtenir 30 rendez-vous qualifiés.",
+      "messages": ["Vos flux, en temps réel", "Du port à votre client, un seul interlocuteur"],
+      "actions": [
+        { "canal": "Digital", "action": "Page LinkedIn active et publications de cas clients", "periode": "Toute l'année", "budget": 900000 },
+        { "canal": "Salons et événements", "action": "Stand au salon régional de la logistique et petit-déjeuner clients à Oran", "periode": "Mai 2027", "budget": 2200000 },
+        { "canal": "Force de vente", "action": "Recrutement de deux chargés d'affaires et outil CRM", "periode": "Janvier 2027", "budget": 3600000 },
+        { "canal": "Hors-média", "action": "Brochure et vidéo de présentation de l'entrepôt", "periode": "Mars 2027", "budget": 700000 }
+      ]
+    },
+    "p4_distribution": {
+      "canaux": "Vente directe par la direction et les futurs chargés d'affaires ; réponses aux appels d'offres.",
+      "intermediaires": "Partenariat avec deux transitaires du port d'Oran qui recommandent nos services.",
+      "couverture": "Ouest algérien en priorité ; liaisons régulières vers Alger, Sétif et Hassi Messaoud.",
+      "logistique": "Entrepôt de 12 000 m², extension de 4 000 m² étudiée ; capacité d'accueil de 9 000 palettes."
+    },
+    "p4_personnel": {
+      "competences": "Chauffeurs formés à la conduite préventive, magasiniers certifiés cariste, exploitants maîtrisant l'outil de suivi.",
+      "accueil": "Interlocuteur unique joignable de 7 h à 19 h, réponse aux demandes de devis sous 24 h.",
+      "formation": "Plan de formation annuel, prime de ponctualité pour les chauffeurs, parcours d'intégration de 2 semaines."
+    },
+    "p4_processus": {
+      "parcours": "Demande de devis → visite du site client → proposition sous 48 h → contrat → démarrage → rapport mensuel → revue trimestrielle.",
+      "delais": "Devis sous 48 h, enlèvement sous 24 h, livraison Oran – Alger en 24 h.",
+      "qualite": "Indicateurs suivis chaque semaine : ponctualité, casse, litiges ; enquête de satisfaction semestrielle."
+    },
+    "p4_preuve": {
+      "locaux": "Entrepôt propre et sécurisé, ouvert aux visites des clients prospects.",
+      "supports": "Rapports mensuels de performance, portail en ligne, bons de livraison électroniques.",
+      "signes": "Références de grands industriels, taux de ponctualité affiché, assurance tous risques."
+    },
+    "p5_smart": {
+      "objectifs": [
+        { "objectif": "Signer 6 nouveaux contrats annuels avec des industriels ou importateurs", "mesure": "Contrats signés", "realisme": "30 rendez-vous visés, taux de transformation habituel de 20 %", "echeance": "31 décembre 2027" },
+        { "objectif": "Ramener la part des trois premiers clients sous 35 % du chiffre d'affaires", "mesure": "Répartition du chiffre d'affaires", "realisme": "Effet mécanique des nouveaux contrats", "echeance": "31 décembre 2027" },
+        { "objectif": "Atteindre 92 % d'occupation de l'entrepôt", "mesure": "Taux d'occupation mensuel", "realisme": "85 % aujourd'hui, demande soutenue", "echeance": "30 juin 2027" }
+      ]
+    },
+    "p5_kpi": {
+      "kpi": [
+        { "indicateur": "Nombre de nouveaux clients", "cible": "6 contrats annuels", "frequence": "Trimestrielle", "responsable": "Directeur commercial" },
+        { "indicateur": "Taux de transformation des devis", "cible": "25 %", "frequence": "Mensuelle", "responsable": "Chargés d'affaires" },
+        { "indicateur": "Taux de livraison à l'heure", "cible": "≥ 95 %", "frequence": "Hebdomadaire", "responsable": "Chef d'exploitation" },
+        { "indicateur": "Taux d'occupation de l'entrepôt", "cible": "92 %", "frequence": "Mensuelle", "responsable": "Responsable entrepôt" }
+      ]
+    },
+    "p5_budget": {
+      "postes": [
+        { "poste": "Force de vente (2 recrutements, CRM)", "montant": 3600000, "commentaire": "Coût sur 12 mois" },
+        { "poste": "Salon et petit-déjeuner clients", "montant": 2200000, "commentaire": "" },
+        { "poste": "LinkedIn et contenus", "montant": 900000, "commentaire": "" },
+        { "poste": "Brochure et vidéo", "montant": 700000, "commentaire": "" },
+        { "poste": "Réserve pour imprévus", "montant": 400000, "commentaire": "" }
+      ]
+    },
+    "p5_plan_action": {
+      "actions": [
+        { "action": "Recruter deux chargés d'affaires", "responsable": "Directeur général", "debut": "Janvier 2027", "echeance": "Mars 2027" },
+        { "action": "Mettre en place le CRM et la liste des 150 décideurs cibles", "responsable": "Directeur commercial", "debut": "Février 2027", "echeance": "Mars 2027" },
+        { "action": "Produire la brochure et la vidéo de l'entrepôt", "responsable": "Assistante marketing", "debut": "Février 2027", "echeance": "Avril 2027" },
+        { "action": "Participer au salon régional de la logistique", "responsable": "Directeur commercial", "debut": "Avril 2027", "echeance": "Mai 2027" },
+        { "action": "Lancer les formules Essentiel, Pro et Intégrée", "responsable": "Direction des opérations", "debut": "Mars 2027", "echeance": "Juin 2027" }
+      ]
+    },
+    "p5_correctifs": {
+      "correctifs": [
+        { "ecart": "Moins de 15 rendez-vous qualifiés à fin juin", "seuil": "30 juin 2027", "action": "Campagne d'appels ciblée et offre de diagnostic logistique gratuit" },
+        { "ecart": "Ponctualité inférieure à 92 %", "seuil": "Deux semaines consécutives", "action": "Revue des tournées et renfort ponctuel de chauffeurs" },
+        { "ecart": "Perte d'un des trois clients historiques", "seuil": "Préavis reçu", "action": "Plan de reconquête et accélération de la prospection importateurs" }
+      ]
+    }
+  }
+}

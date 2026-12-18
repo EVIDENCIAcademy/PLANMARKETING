@@ -1,0 +1,169 @@
+{
+  "_aide": "Entreprise fictive d'exemple, famille Commerce et distribution. Toute ressemblance avec une enseigne existante serait fortuite.",
+  "entreprise": { "nom": "ElectroDar", "secteur": "commerce", "type_offre": "mixte", "clientele": "b2c", "options_7p": ["p4_personnel", "p4_processus"] },
+  "sections": {
+    "p1_identification": {
+      "raison_sociale": "ElectroDar Distribution SARL", "forme_juridique": "SARL", "statut": "Privé", "annee_creation": 2011,
+      "wilaya": "Alger", "ville": "Bab Ezzouar", "site_web": "https://electrodar.dz", "reseaux": "Facebook, Instagram, TikTok",
+      "effectif_tranche": "50 à 249", "effectif_exact": 75, "chiffre_affaires": 2100000000,
+      "offres": [
+        { "nom": "Gros électroménager", "description": "Réfrigérateurs, cuisinières, machines à laver, climatiseurs", "prix": "45 000 à 180 000 DZD", "cible": "Familles, jeunes couples" },
+        { "nom": "Petit électroménager", "description": "Robots, fers, aspirateurs, cafetières", "prix": "3 000 à 25 000 DZD", "cible": "Tous foyers" },
+        { "nom": "Livraison et installation", "description": "Livraison sous 48 h et installation à domicile", "prix": "Gratuite au-delà de 60 000 DZD", "cible": "Acheteurs de gros électroménager" },
+        { "nom": "Vente par facilités", "description": "Paiement en 6 à 12 mois avec une banque partenaire", "prix": "Selon convention bancaire", "cible": "Salariés" }
+      ],
+      "vision": "Être en 2030 l'enseigne d'électroménager préférée des familles du Centre, en magasin comme en ligne.",
+      "mission": "Aider chaque foyer à bien s'équiper, avec des conseils honnêtes, des prix justes et un service qui suit après l'achat.",
+      "valeurs": ["Conseil honnête", "Service après-vente fiable", "Prix justes", "Proximité"]
+    },
+    "p2_swot": {
+      "forces": ["Trois magasins bien situés à Alger, Blida et Tizi Ouzou", "Service d'installation et de réparation intégré", "Partenariat bancaire pour la vente par facilités", "Vendeurs expérimentés, faible rotation du personnel"],
+      "faiblesses": ["Site web vitrine sans vente en ligne", "Stock mal réparti entre magasins", "Communication irrégulière sur les réseaux sociaux", "Marges faibles sur le gros électroménager"],
+      "opportunites": ["Croissance de l'achat en ligne avec paiement à la livraison", "Construction de nombreux logements neufs à équiper", "Montée en gamme vers les appareils économes en énergie", "Développement de la production nationale d'électroménager"],
+      "menaces": ["Concurrence de l'informel et des vendeurs sur les réseaux sociaux", "Instabilité des prix d'importation de certains composants", "Arrivée d'une grande enseigne nationale à Blida", "Baisse du pouvoir d'achat"]
+    },
+    "p2_cycle_vie": {
+      "offres": [
+        { "offre": "Gros électroménager", "phase": "Maturité", "justification": "Marché de renouvellement, prix très comparés.", "implications": "Se différencier par le service, développer l'offre « économe en énergie »." },
+        { "offre": "Petit électroménager", "phase": "Croissance", "justification": "+12 % par an, achats d'impulsion et cadeaux.", "implications": "Mise en avant en caisse, ventes en ligne, promotions saisonnières." },
+        { "offre": "Livraison et installation", "phase": "Croissance", "justification": "Demandée par 70 % des acheteurs de gros appareils.", "implications": "Mettre en avant la gratuité et la rapidité dans la communication." },
+        { "offre": "Vente par facilités", "phase": "Maturité", "justification": "Utilisée depuis 2018 par une clientèle stable.", "implications": "Simplifier le dossier, élargir aux employés du secteur public." }
+      ]
+    },
+    "p2_porter": {
+      "forces": [
+        { "force": "Rivalité entre concurrents actuels", "intensite": "Forte", "commentaire": "Enseignes nationales, magasins indépendants, vendeurs informels." },
+        { "force": "Menace de nouveaux entrants", "intensite": "Forte", "commentaire": "Vente sur Facebook et Instagram sans magasin, coûts d'entrée très faibles." },
+        { "force": "Menace des produits ou services de substitution", "intensite": "Faible", "commentaire": "Peu de substituts à l'équipement de la maison ; réparation plutôt que remplacement." },
+        { "force": "Pouvoir de négociation des clients", "intensite": "Forte", "commentaire": "Comparaison des prix en ligne en quelques minutes." },
+        { "force": "Pouvoir de négociation des fournisseurs", "intensite": "Moyenne", "commentaire": "Quelques fabricants et importateurs dominent ; volumes d'ElectroDar moyens." }
+      ]
+    },
+    "p2_pestel": {
+      "facteurs": [
+        { "dimension": "Politique", "facteur": "Soutien à la production nationale d'électroménager", "impact": "+", "importance": "Moyenne" },
+        { "dimension": "Économique", "facteur": "Pouvoir d'achat des ménages en recul", "impact": "−", "importance": "Forte" },
+        { "dimension": "Économique", "facteur": "Développement du crédit à la consommation pour les produits locaux", "impact": "+", "importance": "Forte" },
+        { "dimension": "Socioculturel", "facteur": "Programmes de logements neufs à équiper", "impact": "+", "importance": "Forte" },
+        { "dimension": "Technologique", "facteur": "Paiement électronique et vente en ligne en progression", "impact": "+", "importance": "Moyenne" },
+        { "dimension": "Écologique", "facteur": "Étiquetage énergétique et sensibilité aux économies d'électricité", "impact": "+", "importance": "Moyenne" },
+        { "dimension": "Légal", "facteur": "Obligations de garantie et de service après-vente", "impact": "+", "importance": "Faible" }
+      ]
+    },
+    "p3_personas": {
+      "personas_b2c": [
+        { "prenom": "Yacine et Lina", "age": 29, "profession": "Ingénieur et infirmière", "situation": "Jeunes mariés, nouveau logement à Blida", "objectifs": "Équiper tout le logement en une fois, avec facilités de paiement", "freins": "Budget serré, peur des pannes", "canaux": "Instagram, TikTok, recommandations de la famille", "citation": "On veut tout équiper sans s'endetter pour dix ans." },
+        { "prenom": "Fatiha", "age": 52, "profession": "Commerçante", "situation": "Mariée, 4 enfants, Tizi Ouzou", "objectifs": "Remplacer rapidement un appareil en panne, avec installation", "freins": "Délais de livraison, crainte de mauvais conseils", "canaux": "Bouche-à-oreille, passage en magasin, Facebook", "citation": "Quand le frigo tombe en panne en août, je n'ai pas le temps d'attendre." }
+      ]
+    },
+    "p3_segmentation": {
+      "criteres": ["Âge", "Revenu du foyer", "Lieu de résidence (wilaya, urbain ou rural)", "Sensibilité au prix"],
+      "segments": [
+        { "nom": "Jeunes ménages qui s'équipent", "description": "Achat de plusieurs appareils, recours aux facilités", "taille": "≈ 35 % du chiffre d'affaires", "attractivite": "Forte" },
+        { "nom": "Familles qui renouvellent", "description": "Remplacement urgent, besoin d'installation", "taille": "≈ 40 % du chiffre d'affaires", "attractivite": "Forte" },
+        { "nom": "Chasseurs de prix", "description": "Comparent en ligne, peu fidèles", "taille": "≈ 15 %", "attractivite": "Faible" },
+        { "nom": "Petites entreprises", "description": "Équipement de bureaux et de commerces", "taille": "≈ 10 %", "attractivite": "Moyenne" }
+      ]
+    },
+    "p3_ciblage": {
+      "segments_retenus": ["Jeunes ménages qui s'équipent", "Familles qui renouvellent"],
+      "strategie": "Différenciée (une offre adaptée à chaque segment)",
+      "justification": "Ces deux segments valorisent le conseil, la livraison et les facilités, là où nous battons l'informel ; ils représentent 75 % du chiffre d'affaires."
+    },
+    "p3_positionnement": {
+      "cible": "les familles du Centre", "marque": "ElectroDar", "categorie": "l'enseigne d'électroménager de proximité", "benefice": "vous équipe sans souci, de la vente à l'installation", "preuve": "livraison et installation sous 48 h et service après-vente dans nos propres ateliers",
+      "axe_x": "Prix (bas → élevé)", "axe_y": "Service et conseil (faible → fort)",
+      "marques": [
+        { "nom": "ElectroDar", "x": 5, "y": 8, "nous": "Oui" },
+        { "nom": "Vendeurs informels", "x": 2, "y": 2, "nous": "Non" },
+        { "nom": "Grande enseigne nationale", "x": 6, "y": 6, "nous": "Non" },
+        { "nom": "Boutiques de marques", "x": 9, "y": 7, "nous": "Non" }
+      ]
+    },
+    "p4_produit": {
+      "gamme": "Plus de 600 références de 15 marques ; développement de l'offre « économe en énergie » et des packs « Premier équipement ».",
+      "caracteristiques": "Produits garantis, marques nationales et importées, étiquette énergie mise en avant.",
+      "marque": "ElectroDar : connue dans les trois villes, image de sérieux. Signature « Équipé sans souci ».",
+      "packaging": "Packs « Premier équipement » (réfrigérateur, cuisinière, machine à laver) avec prix global et facilités.",
+      "services_associes": "Livraison et installation sous 48 h, extension de garantie, reprise de l'ancien appareil."
+    },
+    "p4_prix": {
+      "objectifs": "Rester compétitif sur les prix d'appel et gagner de la marge sur les services et le petit électroménager.",
+      "methode": "Par rapport à la concurrence",
+      "justification": "Les clients comparent en ligne : alignement sur le marché pour le gros électroménager, marge reconstituée par les services.",
+      "prix": [
+        { "offre": "Réfrigérateur 400 L", "prix": "98 000", "comparaison": "Aligné" },
+        { "offre": "Pack Premier équipement", "prix": "245 000", "comparaison": "Moins cher de 7 % qu'à l'unité" },
+        { "offre": "Extension de garantie 2 ans", "prix": "6 000", "comparaison": "Moins cher" }
+      ],
+      "conditions": "Comptant, CIB, Edahabia, facilités en 6 à 12 mois avec la banque partenaire ; paiement à la livraison pour la vente en ligne."
+    },
+    "p4_communication": {
+      "objectifs": "Faire connaître les packs « Premier équipement » et la future boutique en ligne auprès des jeunes ménages.",
+      "messages": ["Équipé sans souci", "Livré et installé en 48 heures"],
+      "actions": [
+        { "canal": "Digital", "action": "Publicités Instagram et TikTok ciblées par wilaya, vidéos de vendeurs-conseils", "periode": "Toute l'année", "budget": 4200000 },
+        { "canal": "Hors-média", "action": "Catalogue saisonnier et PLV en magasin", "periode": "Avant l'été et la rentrée", "budget": 1500000 },
+        { "canal": "Salons et événements", "action": "Stand au salon de l'habitat d'Alger", "periode": "Mai 2027", "budget": 1300000 },
+        { "canal": "Autre", "action": "Partenariat avec des promoteurs immobiliers pour les remises de clés", "periode": "Second semestre 2027", "budget": 800000 }
+      ]
+    },
+    "p4_distribution": {
+      "canaux": "Trois magasins, boutique en ligne avec paiement à la livraison (ouverture prévue en avril 2027), vente aux entreprises.",
+      "intermediaires": "Banque partenaire pour les facilités ; prestataire de livraison pour les wilayas non couvertes.",
+      "couverture": "Alger, Blida, Tizi Ouzou ; livraison étendue à Boumerdès et Tipaza avec la vente en ligne.",
+      "logistique": "Entrepôt central à Rouiba, réassort quotidien des magasins, stock suivi en temps réel à partir de 2027."
+    },
+    "p4_personnel": {
+      "competences": "Vendeurs formés aux caractéristiques techniques et à l'étiquette énergie ; techniciens installateurs certifiés par les marques.",
+      "accueil": "Accueil en magasin sous 2 minutes, conseil sans pression, suivi téléphonique après l'installation.",
+      "formation": "Formation trimestrielle avec les fournisseurs, prime sur la satisfaction client."
+    },
+    "p4_processus": {
+      "parcours": "Recherche en ligne → visite ou commande en ligne → conseil et devis → paiement ou dossier de facilités → livraison et installation → appel de satisfaction.",
+      "delais": "Dossier de facilités validé sous 72 h, livraison et installation sous 48 h, intervention SAV sous 5 jours.",
+      "qualite": "Appel de satisfaction systématique, suivi des retours et pannes par marque."
+    },
+    "p5_smart": {
+      "objectifs": [
+        { "objectif": "Réaliser 10 % du chiffre d'affaires en ligne", "mesure": "Chiffre d'affaires de la boutique en ligne", "realisme": "Ouverture en avril, trafic Instagram déjà important", "echeance": "31 décembre 2027" },
+        { "objectif": "Vendre 400 packs « Premier équipement »", "mesure": "Packs facturés", "realisme": "Partenariats avec des promoteurs immobiliers", "echeance": "31 décembre 2027" },
+        { "objectif": "Porter le panier moyen de 62 000 à 70 000 DZD", "mesure": "Chiffre d'affaires divisé par le nombre de tickets", "realisme": "Effet des packs et des extensions de garantie", "echeance": "31 décembre 2027" }
+      ]
+    },
+    "p5_kpi": {
+      "kpi": [
+        { "indicateur": "Chiffre d'affaires par magasin", "cible": "+8 %", "frequence": "Mensuelle", "responsable": "Directeurs de magasin" },
+        { "indicateur": "Panier moyen", "cible": "70 000 DZD", "frequence": "Mensuelle", "responsable": "Directeur commercial" },
+        { "indicateur": "Nombre de ventes en ligne", "cible": "250 par mois en fin d'année", "frequence": "Hebdomadaire", "responsable": "Responsable e-commerce" },
+        { "indicateur": "Taux de transformation en magasin", "cible": "35 %", "frequence": "Mensuelle", "responsable": "Directeurs de magasin" }
+      ]
+    },
+    "p5_budget": {
+      "postes": [
+        { "poste": "Publicité digitale", "montant": 4200000, "commentaire": "Instagram, TikTok, Facebook" },
+        { "poste": "Boutique en ligne", "montant": 2500000, "commentaire": "Création et première année" },
+        { "poste": "Catalogues et PLV", "montant": 1500000, "commentaire": "" },
+        { "poste": "Salon de l'habitat", "montant": 1300000, "commentaire": "" },
+        { "poste": "Partenariats promoteurs", "montant": 800000, "commentaire": "" },
+        { "poste": "Réserve pour imprévus", "montant": 600000, "commentaire": "" }
+      ]
+    },
+    "p5_plan_action": {
+      "actions": [
+        { "action": "Choisir le prestataire et créer la boutique en ligne", "responsable": "Responsable e-commerce", "debut": "Janvier 2027", "echeance": "Avril 2027" },
+        { "action": "Composer et lancer les packs « Premier équipement »", "responsable": "Directeur commercial", "debut": "Février 2027", "echeance": "Mars 2027" },
+        { "action": "Mettre en place le suivi du stock en temps réel", "responsable": "Responsable logistique", "debut": "Janvier 2027", "echeance": "Juin 2027" },
+        { "action": "Signer avec trois promoteurs immobiliers", "responsable": "Gérant", "debut": "Mars 2027", "echeance": "Septembre 2027" },
+        { "action": "Préparer la campagne climatiseurs de l'été", "responsable": "Responsable marketing", "debut": "Avril 2027", "echeance": "Mai 2027" }
+      ]
+    },
+    "p5_correctifs": {
+      "correctifs": [
+        { "ecart": "Ventes en ligne inférieures à 100 par mois en septembre", "seuil": "30 septembre 2027", "action": "Offrir la livraison sur toutes les commandes en ligne et renforcer la publicité ciblée" },
+        { "ecart": "Rupture de stock d'un produit vedette", "seuil": "Plus de 3 jours", "action": "Transfert entre magasins et proposition d'un modèle équivalent au même prix" },
+        { "ecart": "Panier moyen qui stagne", "seuil": "Fin juin 2027", "action": "Formation des vendeurs à la vente des services associés" }
+      ]
+    }
+  }
+}

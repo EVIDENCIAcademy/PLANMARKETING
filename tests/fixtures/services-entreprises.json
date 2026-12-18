@@ -1,0 +1,1536 @@
+{
+    "projet": {
+        "nom": "Exemple — TransOran Logistique",
+        "entreprise": "TransOran Logistique SPA",
+        "secteur": "Transport et logistique",
+        "type_offre": "services",
+        "clientele": "b2b",
+        "mix": "7P",
+        "mention_evidencia": true,
+        "date": "2026-12-18",
+        "auteur": "Démo Services B2B"
+    },
+    "partie": null,
+    "logo": null,
+    "parties": [
+        {
+            "numero": 1,
+            "titre": "Identification de l'entreprise",
+            "sections": [
+                {
+                    "code": "p1_identification",
+                    "titre": "Identification de l'entreprise",
+                    "champs": [
+                        {
+                            "cle": "raison_sociale",
+                            "type": "texte",
+                            "libelle": "Raison sociale",
+                            "placeholder": "Nom officiel de l'entreprise ou de l'unité"
+                        },
+                        {
+                            "cle": "forme_juridique",
+                            "type": "choix",
+                            "libelle": "Forme juridique",
+                            "options": [
+                                "SARL",
+                                "EURL",
+                                "SPA",
+                                "SNC",
+                                "Entreprise individuelle",
+                                "EPIC",
+                                "EPE \/ filiale de groupe public",
+                                "Établissement public",
+                                "Association",
+                                "Autre"
+                            ]
+                        },
+                        {
+                            "cle": "statut",
+                            "type": "choix",
+                            "libelle": "Statut",
+                            "options": [
+                                "Privé",
+                                "Public",
+                                "Mixte"
+                            ]
+                        },
+                        {
+                            "cle": "annee_creation",
+                            "type": "nombre",
+                            "libelle": "Année de création",
+                            "min": 1900,
+                            "max": 2100
+                        },
+                        {
+                            "cle": "wilaya",
+                            "type": "texte",
+                            "libelle": "Wilaya",
+                            "placeholder": "Ex. Sétif"
+                        },
+                        {
+                            "cle": "ville",
+                            "type": "texte",
+                            "libelle": "Ville",
+                            "placeholder": "Ex. El Eulma"
+                        },
+                        {
+                            "cle": "site_web",
+                            "type": "texte",
+                            "libelle": "Site web",
+                            "requis": false,
+                            "placeholder": "https:\/\/…"
+                        },
+                        {
+                            "cle": "reseaux",
+                            "type": "texte",
+                            "libelle": "Réseaux sociaux",
+                            "requis": false,
+                            "placeholder": "Facebook, Instagram, LinkedIn…"
+                        },
+                        {
+                            "cle": "effectif_tranche",
+                            "type": "choix",
+                            "libelle": "Nombre de salariés",
+                            "options": [
+                                "1 à 9",
+                                "10 à 49",
+                                "50 à 249",
+                                "250 à 999",
+                                "1 000 et plus"
+                            ]
+                        },
+                        {
+                            "cle": "effectif_exact",
+                            "type": "nombre",
+                            "libelle": "Effectif exact (facultatif)",
+                            "requis": false,
+                            "min": 0
+                        },
+                        {
+                            "cle": "chiffre_affaires",
+                            "type": "nombre",
+                            "libelle": "Chiffre d'affaires annuel en DZD (facultatif)",
+                            "requis": false,
+                            "min": 0,
+                            "monnaie": true
+                        },
+                        {
+                            "cle": "offres",
+                            "type": "tableau",
+                            "libelle": "Vos offres de service",
+                            "min": 1,
+                            "max": 12,
+                            "affichage": "cartes",
+                            "colonnes": [
+                                {
+                                    "cle": "nom",
+                                    "type": "texte",
+                                    "libelle": "Nom",
+                                    "placeholder": "Ex. vos prestations aux entreprises"
+                                },
+                                {
+                                    "cle": "description",
+                                    "type": "zone",
+                                    "libelle": "Description"
+                                },
+                                {
+                                    "cle": "prix",
+                                    "type": "texte",
+                                    "libelle": "Prix indicatif",
+                                    "placeholder": "Ex. 120 DZD l'unité"
+                                },
+                                {
+                                    "cle": "cible",
+                                    "type": "texte",
+                                    "libelle": "Clientèle visée",
+                                    "placeholder": "Ex. PME, grandes entreprises, administrations"
+                                }
+                            ]
+                        },
+                        {
+                            "cle": "vision",
+                            "type": "zone",
+                            "libelle": "Vision",
+                            "placeholder": "Où voulez-vous que l'entreprise soit dans 5 à 10 ans ?"
+                        },
+                        {
+                            "cle": "mission",
+                            "type": "zone",
+                            "libelle": "Mission",
+                            "placeholder": "Pourquoi l'entreprise existe-t-elle, pour qui, et que leur apporte-t-elle chaque jour ?"
+                        },
+                        {
+                            "cle": "valeurs",
+                            "type": "liste",
+                            "libelle": "Valeurs (3 à 6)",
+                            "min": 3,
+                            "max": 6,
+                            "placeholder": "Ex. Fiabilité"
+                        }
+                    ],
+                    "donnees": {
+                        "raison_sociale": "TransOran Logistique SPA",
+                        "forme_juridique": "SPA",
+                        "statut": "Privé",
+                        "annee_creation": 2012,
+                        "wilaya": "Oran",
+                        "ville": "Es Senia",
+                        "site_web": "https:\/\/transoran-logistique.dz",
+                        "reseaux": "LinkedIn « TransOran Logistique »",
+                        "effectif_tranche": "50 à 249",
+                        "effectif_exact": 210,
+                        "chiffre_affaires": 980000000,
+                        "offres": [
+                            {
+                                "nom": "Transport routier de marchandises",
+                                "description": "Flotte de 85 camions, lots complets et groupage vers 30 wilayas",
+                                "prix": "Au trajet, selon tonnage et distance",
+                                "cible": "Industriels et distributeurs de l'Ouest"
+                            },
+                            {
+                                "nom": "Entreposage et préparation de commandes",
+                                "description": "Entrepôt de 12 000 m² à Es Senia, gestion informatisée des stocks",
+                                "prix": "Au m² et à la palette par mois",
+                                "cible": "Importateurs, distributeurs"
+                            },
+                            {
+                                "nom": "Logistique du dernier kilomètre",
+                                "description": "Livraison urbaine pour la vente en ligne, lancée en 2026",
+                                "prix": "Au colis",
+                                "cible": "Sites de vente en ligne, enseignes"
+                            },
+                            {
+                                "nom": "Conseil en organisation logistique",
+                                "description": "Diagnostic et optimisation des flux",
+                                "prix": "Forfait par mission",
+                                "cible": "PME industrielles"
+                            }
+                        ],
+                        "vision": "Être en 2030 le partenaire logistique de référence des entreprises de l'Ouest algérien, du port jusqu'au client final.",
+                        "mission": "Faire circuler les marchandises de nos clients à l'heure, en sécurité et à un coût maîtrisé, pour qu'ils se concentrent sur leur métier.",
+                        "valeurs": [
+                            "Ponctualité",
+                            "Transparence sur les coûts",
+                            "Sécurité des personnes et des marchandises",
+                            "Esprit de service"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "numero": 2,
+            "titre": "Analyse de l'activité marketing",
+            "sections": [
+                {
+                    "code": "p2_swot",
+                    "titre": "Matrice SWOT",
+                    "champs": [
+                        {
+                            "cle": "forces",
+                            "type": "liste",
+                            "libelle": "Forces (internes, positives)",
+                            "min": 3,
+                            "max": 6,
+                            "placeholder": "Qu'est-ce que vous faites mieux que vos concurrents ?"
+                        },
+                        {
+                            "cle": "faiblesses",
+                            "type": "liste",
+                            "libelle": "Faiblesses (internes, négatives)",
+                            "min": 3,
+                            "max": 6,
+                            "placeholder": "Qu'est-ce qui vous freine en interne ?"
+                        },
+                        {
+                            "cle": "opportunites",
+                            "type": "liste",
+                            "libelle": "Opportunités (externes, positives)",
+                            "min": 3,
+                            "max": 6,
+                            "placeholder": "Quelle évolution du marché pouvez-vous saisir ?"
+                        },
+                        {
+                            "cle": "menaces",
+                            "type": "liste",
+                            "libelle": "Menaces (externes, négatives)",
+                            "min": 3,
+                            "max": 6,
+                            "placeholder": "Quelle évolution extérieure peut vous nuire ?"
+                        }
+                    ],
+                    "donnees": {
+                        "forces": [
+                            "Entrepôt moderne de 12 000 m² à 15 minutes du port d'Oran",
+                            "Suivi GPS de toute la flotte et portail client en ligne",
+                            "Taux de livraison à l'heure de 94 %",
+                            "Clients industriels fidèles depuis plus de 5 ans"
+                        ],
+                        "faiblesses": [
+                            "Flotte vieillissante : âge moyen de 9 ans",
+                            "Dépendance à trois clients qui font 45 % du chiffre d'affaires",
+                            "Faible notoriété en dehors de l'Ouest",
+                            "Pas d'équipe commerciale dédiée"
+                        ],
+                        "opportunites": [
+                            "Essor de la vente en ligne et besoin de livraison urbaine",
+                            "Externalisation croissante de la logistique par les industriels",
+                            "Nouvelles zones industrielles dans l'Ouest",
+                            "Numérisation des procédures douanières"
+                        ],
+                        "menaces": [
+                            "Hausse du prix des pièces détachées et des pneumatiques",
+                            "Arrivée de transporteurs à bas prix souvent informels",
+                            "Pénurie de chauffeurs qualifiés",
+                            "Saturation routière autour d'Oran"
+                        ]
+                    }
+                },
+                {
+                    "code": "p2_cycle_vie",
+                    "titre": "Cycle de vie des offres de service",
+                    "champs": [
+                        {
+                            "cle": "offres",
+                            "type": "tableau",
+                            "libelle": "Position de chaque offre de service",
+                            "min": 1,
+                            "max": 12,
+                            "reprise": "offres",
+                            "colonnes": [
+                                {
+                                    "cle": "offre",
+                                    "type": "texte",
+                                    "libelle": "Offre de service"
+                                },
+                                {
+                                    "cle": "phase",
+                                    "type": "choix",
+                                    "libelle": "Phase",
+                                    "options": [
+                                        "Lancement",
+                                        "Croissance",
+                                        "Maturité",
+                                        "Déclin"
+                                    ]
+                                },
+                                {
+                                    "cle": "justification",
+                                    "type": "zone",
+                                    "libelle": "Pourquoi cette phase ?",
+                                    "placeholder": "Évolution des ventes, nombre de concurrents, notoriété…"
+                                },
+                                {
+                                    "cle": "implications",
+                                    "type": "zone",
+                                    "libelle": "Implications marketing",
+                                    "placeholder": "Que faut-il faire maintenant : faire connaître, fidéliser, relancer, arrêter ?"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "offres": [
+                            {
+                                "offre": "Transport routier",
+                                "phase": "Maturité",
+                                "justification": "Marché saturé, prix tirés vers le bas, volumes stables.",
+                                "implications": "Fidéliser par la qualité de service, optimiser les coûts, contrats annuels."
+                            },
+                            {
+                                "offre": "Entreposage",
+                                "phase": "Croissance",
+                                "justification": "Taux d'occupation passé de 60 % à 85 % en deux ans.",
+                                "implications": "Étendre la capacité, vendre des services à valeur ajoutée (étiquetage, kitting)."
+                            },
+                            {
+                                "offre": "Dernier kilomètre",
+                                "phase": "Lancement",
+                                "justification": "Lancé en 2026, 4 clients, marché naissant.",
+                                "implications": "Gagner des références, communiquer sur la fiabilité, ajuster les prix."
+                            },
+                            {
+                                "offre": "Conseil logistique",
+                                "phase": "Lancement",
+                                "justification": "Offre récente, 3 missions réalisées.",
+                                "implications": "S'en servir comme porte d'entrée vers les contrats de transport et d'entreposage."
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p2_porter",
+                    "titre": "Les 5 forces de Porter",
+                    "champs": [
+                        {
+                            "cle": "forces",
+                            "type": "tableau",
+                            "libelle": "Intensité de chaque force",
+                            "min": 5,
+                            "max": 5,
+                            "lignes_fixes": [
+                                "Rivalité entre concurrents actuels",
+                                "Menace de nouveaux entrants",
+                                "Menace des produits ou services de substitution",
+                                "Pouvoir de négociation des clients",
+                                "Pouvoir de négociation des fournisseurs"
+                            ],
+                            "colonnes": [
+                                {
+                                    "cle": "force",
+                                    "type": "fixe",
+                                    "libelle": "Force"
+                                },
+                                {
+                                    "cle": "intensite",
+                                    "type": "choix",
+                                    "libelle": "Intensité",
+                                    "options": [
+                                        "Faible",
+                                        "Moyenne",
+                                        "Forte"
+                                    ]
+                                },
+                                {
+                                    "cle": "commentaire",
+                                    "type": "zone",
+                                    "libelle": "Commentaire",
+                                    "placeholder": "Sur quels faits vous appuyez-vous ? Pensez à les cabinets concurrents, les solutions internes des clients, les acteurs étrangers."
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "forces": [
+                            {
+                                "force": "Rivalité entre concurrents actuels",
+                                "intensite": "Forte",
+                                "commentaire": "Nombreux transporteurs, guerre des prix sur les lots complets."
+                            },
+                            {
+                                "force": "Menace de nouveaux entrants",
+                                "intensite": "Forte",
+                                "commentaire": "Il suffit de quelques camions pour faire du transport ; plus difficile pour l'entreposage."
+                            },
+                            {
+                                "force": "Menace des produits ou services de substitution",
+                                "intensite": "Moyenne",
+                                "commentaire": "Flottes internes des grands industriels, transport ferroviaire sur certains axes."
+                            },
+                            {
+                                "force": "Pouvoir de négociation des clients",
+                                "intensite": "Forte",
+                                "commentaire": "Appels d'offres annuels, comparaison systématique des prix."
+                            },
+                            {
+                                "force": "Pouvoir de négociation des fournisseurs",
+                                "intensite": "Moyenne",
+                                "commentaire": "Pièces détachées et pneus importés, carburant à prix réglementé."
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p2_pestel",
+                    "titre": "Analyse PESTEL",
+                    "champs": [
+                        {
+                            "cle": "facteurs",
+                            "type": "tableau",
+                            "libelle": "Facteurs de l'environnement",
+                            "min": 6,
+                            "max": 30,
+                            "colonnes": [
+                                {
+                                    "cle": "dimension",
+                                    "type": "choix",
+                                    "libelle": "Dimension",
+                                    "options": [
+                                        "Politique",
+                                        "Économique",
+                                        "Socioculturel",
+                                        "Technologique",
+                                        "Écologique",
+                                        "Légal"
+                                    ]
+                                },
+                                {
+                                    "cle": "facteur",
+                                    "type": "zone",
+                                    "libelle": "Facteur",
+                                    "placeholder": "Un fait précis et daté, par exemple une loi, un prix, une habitude de consommation"
+                                },
+                                {
+                                    "cle": "impact",
+                                    "type": "choix",
+                                    "libelle": "Impact",
+                                    "options": [
+                                        "+",
+                                        "−"
+                                    ]
+                                },
+                                {
+                                    "cle": "importance",
+                                    "type": "choix",
+                                    "libelle": "Importance",
+                                    "options": [
+                                        "Faible",
+                                        "Moyenne",
+                                        "Forte"
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "facteurs": [
+                            {
+                                "dimension": "Politique",
+                                "facteur": "Développement des ports secs et des zones logistiques",
+                                "impact": "+",
+                                "importance": "Moyenne"
+                            },
+                            {
+                                "dimension": "Économique",
+                                "facteur": "Hausse des coûts de maintenance des véhicules",
+                                "impact": "−",
+                                "importance": "Forte"
+                            },
+                            {
+                                "dimension": "Socioculturel",
+                                "facteur": "Les consommateurs achètent de plus en plus en ligne",
+                                "impact": "+",
+                                "importance": "Forte"
+                            },
+                            {
+                                "dimension": "Technologique",
+                                "facteur": "Généralisation du suivi GPS et des portails clients",
+                                "impact": "+",
+                                "importance": "Moyenne"
+                            },
+                            {
+                                "dimension": "Écologique",
+                                "facteur": "Attentes croissantes sur les émissions des flottes",
+                                "impact": "−",
+                                "importance": "Faible"
+                            },
+                            {
+                                "dimension": "Légal",
+                                "facteur": "Numérisation des procédures douanières et de la facturation",
+                                "impact": "+",
+                                "importance": "Moyenne"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "numero": 3,
+            "titre": "Stratégie marketing",
+            "sections": [
+                {
+                    "code": "p3_personas",
+                    "titre": "Personas",
+                    "champs": [
+                        {
+                            "cle": "personas_b2b",
+                            "type": "tableau",
+                            "libelle": "Acheteurs professionnels types (1 à 4)",
+                            "min": 1,
+                            "max": 4,
+                            "affichage": "cartes",
+                            "si": [
+                                "b2b",
+                                "les_deux"
+                            ],
+                            "colonnes": [
+                                {
+                                    "cle": "prenom",
+                                    "type": "texte",
+                                    "libelle": "Prénom (fictif)"
+                                },
+                                {
+                                    "cle": "fonction",
+                                    "type": "texte",
+                                    "libelle": "Fonction",
+                                    "placeholder": "Ex. Directeur des achats"
+                                },
+                                {
+                                    "cle": "taille_entreprise",
+                                    "type": "texte",
+                                    "libelle": "Type et taille de son entreprise"
+                                },
+                                {
+                                    "cle": "role",
+                                    "type": "choix",
+                                    "libelle": "Rôle dans la décision d'achat",
+                                    "options": [
+                                        "Décideur",
+                                        "Prescripteur",
+                                        "Acheteur",
+                                        "Utilisateur",
+                                        "Influenceur"
+                                    ]
+                                },
+                                {
+                                    "cle": "enjeux",
+                                    "type": "zone",
+                                    "libelle": "Enjeux et objectifs"
+                                },
+                                {
+                                    "cle": "criteres",
+                                    "type": "zone",
+                                    "libelle": "Critères de choix"
+                                },
+                                {
+                                    "cle": "objections",
+                                    "type": "zone",
+                                    "libelle": "Objections fréquentes"
+                                },
+                                {
+                                    "cle": "citation",
+                                    "type": "texte",
+                                    "libelle": "Citation type"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "personas_b2c": [],
+                        "personas_b2b": [
+                            {
+                                "prenom": "Samir",
+                                "fonction": "Directeur supply chain",
+                                "taille_entreprise": "Industriel agroalimentaire, 600 salariés",
+                                "role": "Décideur",
+                                "enjeux": "Réduire les ruptures chez les distributeurs, maîtriser le coût logistique",
+                                "criteres": "Fiabilité, suivi en temps réel, capacité d'entreposage",
+                                "objections": "« Vous êtes plus chers que les petits transporteurs. »",
+                                "citation": "Un camion en retard, c'est un rayon vide chez mon client."
+                            },
+                            {
+                                "prenom": "Nadia",
+                                "fonction": "Responsable des achats",
+                                "taille_entreprise": "Distributeur de produits d'hygiène, 120 salariés",
+                                "role": "Acheteur",
+                                "enjeux": "Obtenir le meilleur prix sans risque de litige",
+                                "criteres": "Prix, conditions de paiement, assurance des marchandises",
+                                "objections": "« Votre délai de paiement est trop court. »",
+                                "citation": "Je dois justifier chaque dinar devant ma direction."
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p3_segmentation",
+                    "titre": "Segmentation",
+                    "champs": [
+                        {
+                            "cle": "criteres",
+                            "type": "liste",
+                            "libelle": "Critères de segmentation retenus",
+                            "min": 2,
+                            "max": 6,
+                            "suggestions": [
+                                "Secteur d'activité du client",
+                                "Taille de l'entreprise (effectif, chiffre d'affaires)",
+                                "Statut public ou privé",
+                                "Localisation",
+                                "Volume d'achat",
+                                "Processus d'achat (appel d'offres, achat direct)"
+                            ]
+                        },
+                        {
+                            "cle": "segments",
+                            "type": "tableau",
+                            "libelle": "Segments obtenus",
+                            "min": 2,
+                            "max": 8,
+                            "colonnes": [
+                                {
+                                    "cle": "nom",
+                                    "type": "texte",
+                                    "libelle": "Nom du segment"
+                                },
+                                {
+                                    "cle": "description",
+                                    "type": "zone",
+                                    "libelle": "Description"
+                                },
+                                {
+                                    "cle": "taille",
+                                    "type": "texte",
+                                    "libelle": "Taille estimée",
+                                    "placeholder": "Nombre de clients ou part du chiffre d'affaires"
+                                },
+                                {
+                                    "cle": "attractivite",
+                                    "type": "choix",
+                                    "libelle": "Attractivité",
+                                    "options": [
+                                        "Faible",
+                                        "Moyenne",
+                                        "Forte"
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "criteres": [
+                            "Secteur d'activité du client",
+                            "Taille de l'entreprise (effectif, chiffre d'affaires)",
+                            "Volume d'achat",
+                            "Processus d'achat (appel d'offres, achat direct)"
+                        ],
+                        "segments": [
+                            {
+                                "nom": "Grands industriels de l'Ouest",
+                                "description": "Flux réguliers, contrats annuels, appels d'offres",
+                                "taille": "≈ 40 entreprises",
+                                "attractivite": "Forte"
+                            },
+                            {
+                                "nom": "Importateurs et distributeurs",
+                                "description": "Besoin d'entreposage près du port",
+                                "taille": "≈ 150 entreprises",
+                                "attractivite": "Forte"
+                            },
+                            {
+                                "nom": "Sites de vente en ligne",
+                                "description": "Petits colis, livraison urbaine rapide",
+                                "taille": "≈ 60 acteurs, en forte croissance",
+                                "attractivite": "Moyenne"
+                            },
+                            {
+                                "nom": "PME occasionnelles",
+                                "description": "Transports ponctuels, prix avant tout",
+                                "taille": "Plusieurs centaines",
+                                "attractivite": "Faible"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p3_ciblage",
+                    "titre": "Ciblage",
+                    "champs": [
+                        {
+                            "cle": "segments_retenus",
+                            "type": "liste",
+                            "libelle": "Segments retenus",
+                            "min": 1,
+                            "max": 4,
+                            "placeholder": "Reprenez le nom d'un segment"
+                        },
+                        {
+                            "cle": "strategie",
+                            "type": "choix",
+                            "libelle": "Stratégie de ciblage",
+                            "options": [
+                                "Indifférenciée (une seule offre pour tous)",
+                                "Différenciée (une offre adaptée à chaque segment)",
+                                "Concentrée (un seul segment, en profondeur)"
+                            ]
+                        },
+                        {
+                            "cle": "justification",
+                            "type": "zone",
+                            "libelle": "Justification",
+                            "placeholder": "Pourquoi ces segments et pas les autres ? Taille, rentabilité, adéquation avec vos forces…"
+                        }
+                    ],
+                    "donnees": {
+                        "segments_retenus": [
+                            "Grands industriels de l'Ouest",
+                            "Importateurs et distributeurs"
+                        ],
+                        "strategie": "Différenciée (une offre adaptée à chaque segment)",
+                        "justification": "Ces deux segments valorisent notre entrepôt et notre fiabilité, acceptent des contrats pluriannuels et réduisent notre dépendance aux trois clients historiques."
+                    }
+                },
+                {
+                    "code": "p3_positionnement",
+                    "titre": "Positionnement",
+                    "champs": [
+                        {
+                            "cle": "cible",
+                            "type": "texte",
+                            "libelle": "Pour [cible]",
+                            "placeholder": "Ex. PME, grandes entreprises, administrations"
+                        },
+                        {
+                            "cle": "marque",
+                            "type": "texte",
+                            "libelle": "[marque]",
+                            "placeholder": "Votre marque ou votre offre de service"
+                        },
+                        {
+                            "cle": "categorie",
+                            "type": "texte",
+                            "libelle": "est [catégorie]",
+                            "placeholder": "Ex. la marque de…"
+                        },
+                        {
+                            "cle": "benefice",
+                            "type": "texte",
+                            "libelle": "qui [bénéfice]",
+                            "placeholder": "Le bénéfice principal pour le client"
+                        },
+                        {
+                            "cle": "preuve",
+                            "type": "texte",
+                            "libelle": "car [preuve]",
+                            "placeholder": "Ce qui rend le bénéfice crédible"
+                        },
+                        {
+                            "cle": "axe_x",
+                            "type": "texte",
+                            "libelle": "Axe horizontal de la carte",
+                            "placeholder": "Ex. Prix (bas → élevé)"
+                        },
+                        {
+                            "cle": "axe_y",
+                            "type": "texte",
+                            "libelle": "Axe vertical de la carte",
+                            "placeholder": "Ex. Qualité perçue (faible → forte)"
+                        },
+                        {
+                            "cle": "marques",
+                            "type": "tableau",
+                            "libelle": "Votre marque et vos concurrents sur la carte (notes de 1 à 10)",
+                            "min": 3,
+                            "max": 8,
+                            "carte": true,
+                            "colonnes": [
+                                {
+                                    "cle": "nom",
+                                    "type": "texte",
+                                    "libelle": "Marque"
+                                },
+                                {
+                                    "cle": "x",
+                                    "type": "nombre",
+                                    "libelle": "Axe horizontal (1-10)",
+                                    "min": 1,
+                                    "max": 10
+                                },
+                                {
+                                    "cle": "y",
+                                    "type": "nombre",
+                                    "libelle": "Axe vertical (1-10)",
+                                    "min": 1,
+                                    "max": 10
+                                },
+                                {
+                                    "cle": "nous",
+                                    "type": "choix",
+                                    "libelle": "C'est nous ?",
+                                    "options": [
+                                        "Non",
+                                        "Oui"
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "cible": "les industriels et importateurs de l'Ouest algérien",
+                        "marque": "TransOran Logistique",
+                        "categorie": "le partenaire logistique intégré",
+                        "benefice": "livre à l'heure et rend chaque flux visible en temps réel",
+                        "preuve": "94 % de livraisons à l'heure et un portail de suivi ouvert à chaque client",
+                        "axe_x": "Prix (bas → élevé)",
+                        "axe_y": "Étendue des services (transport seul → logistique intégrée)",
+                        "marques": [
+                            {
+                                "nom": "TransOran Logistique",
+                                "x": 6,
+                                "y": 8,
+                                "nous": "Oui"
+                            },
+                            {
+                                "nom": "Transporteurs indépendants",
+                                "x": 2,
+                                "y": 2,
+                                "nous": "Non"
+                            },
+                            {
+                                "nom": "Groupe logistique national",
+                                "x": 8,
+                                "y": 9,
+                                "nous": "Non"
+                            },
+                            {
+                                "nom": "Transporteur régional X",
+                                "x": 4,
+                                "y": 4,
+                                "nous": "Non"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "numero": 4,
+            "titre": "Mix marketing",
+            "sections": [
+                {
+                    "code": "p4_produit",
+                    "titre": "Offre de service",
+                    "champs": [
+                        {
+                            "cle": "gamme",
+                            "type": "zone",
+                            "libelle": "{Gamme}",
+                            "placeholder": "Quelles lignes et quelles références proposez-vous ? Lesquelles développer ou arrêter ?"
+                        },
+                        {
+                            "cle": "caracteristiques",
+                            "type": "zone",
+                            "libelle": "Caractéristiques clés",
+                            "placeholder": "Ce qui distingue vos prestations aux entreprises aux yeux du client"
+                        },
+                        {
+                            "cle": "marque",
+                            "type": "zone",
+                            "libelle": "Marque",
+                            "placeholder": "Nom, logo, promesse, notoriété actuelle"
+                        },
+                        {
+                            "cle": "packaging",
+                            "type": "zone",
+                            "libelle": "Mise en forme de l'offre"
+                        },
+                        {
+                            "cle": "services_associes",
+                            "type": "zone",
+                            "libelle": "Services associés",
+                            "placeholder": "Garantie, livraison, installation, conseil, expérience client…"
+                        }
+                    ],
+                    "donnees": {
+                        "gamme": "Quatre prestations : transport routier, entreposage, dernier kilomètre, conseil. Création en 2027 de formules « Transport + Entrepôt » sur contrat annuel.",
+                        "caracteristiques": "Suivi GPS en temps réel, entrepôt sécurisé sous vidéosurveillance, assurance des marchandises incluse.",
+                        "marque": "TransOran Logistique : notoriété correcte chez les industriels d'Oran, faible ailleurs. Nouvelle signature : « Vos flux, en temps réel ».",
+                        "packaging": "Offres présentées en trois formules (Essentiel, Pro, Intégrée) avec engagements de délai écrits.",
+                        "services_associes": "Portail client, rapport mensuel de performance, interlocuteur unique par client."
+                    }
+                },
+                {
+                    "code": "p4_prix",
+                    "titre": "Prix",
+                    "champs": [
+                        {
+                            "cle": "objectifs",
+                            "type": "zone",
+                            "libelle": "Objectifs de prix",
+                            "placeholder": "Gagner des parts de marché, maximiser la marge, rester accessible…"
+                        },
+                        {
+                            "cle": "methode",
+                            "type": "choix",
+                            "libelle": "Méthode de fixation",
+                            "options": [
+                                "À partir des coûts",
+                                "Par rapport à la concurrence",
+                                "Selon la valeur perçue par le client",
+                                "Combinaison des trois"
+                            ]
+                        },
+                        {
+                            "cle": "justification",
+                            "type": "zone",
+                            "libelle": "Justification de la méthode"
+                        },
+                        {
+                            "cle": "prix",
+                            "type": "tableau",
+                            "libelle": "Prix pratiqués",
+                            "min": 1,
+                            "max": 15,
+                            "reprise": "offres",
+                            "colonnes": [
+                                {
+                                    "cle": "offre",
+                                    "type": "texte",
+                                    "libelle": "Offre de service"
+                                },
+                                {
+                                    "cle": "prix",
+                                    "type": "texte",
+                                    "libelle": "Prix (DZD)"
+                                },
+                                {
+                                    "cle": "comparaison",
+                                    "type": "texte",
+                                    "libelle": "Par rapport aux concurrents",
+                                    "placeholder": "Moins cher, aligné, plus cher"
+                                }
+                            ]
+                        },
+                        {
+                            "cle": "conditions",
+                            "type": "zone",
+                            "libelle": "Conditions de paiement",
+                            "placeholder": "Comptant, à 30 jours, par facilité, remises de volume, paiement électronique (CIB, Edahabia)…"
+                        }
+                    ],
+                    "donnees": {
+                        "objectifs": "Sortir de la guerre des prix en valorisant le service, tout en restant compétitif sur les lots complets.",
+                        "methode": "Selon la valeur perçue par le client",
+                        "justification": "Les clients cibles paient pour la fiabilité et la visibilité : le prix est fixé selon la valeur de ces engagements, au-dessus des transporteurs indépendants.",
+                        "prix": [
+                            {
+                                "offre": "Lot complet Oran – Alger",
+                                "prix": "95 000 par trajet",
+                                "comparaison": "Plus cher de 10 %"
+                            },
+                            {
+                                "offre": "Entreposage",
+                                "prix": "1 800 par palette et par mois",
+                                "comparaison": "Aligné"
+                            },
+                            {
+                                "offre": "Dernier kilomètre",
+                                "prix": "450 par colis",
+                                "comparaison": "Aligné"
+                            }
+                        ],
+                        "conditions": "Contrats annuels : paiement à 45 jours ; clients ponctuels : 50 % à la commande. Remise de 5 % sur la formule Intégrée."
+                    }
+                },
+                {
+                    "code": "p4_communication",
+                    "titre": "Communication",
+                    "champs": [
+                        {
+                            "cle": "objectifs",
+                            "type": "zone",
+                            "libelle": "Objectifs de communication",
+                            "placeholder": "Faire connaître, faire aimer, faire agir : quel est le vôtre, et auprès de qui ?"
+                        },
+                        {
+                            "cle": "messages",
+                            "type": "liste",
+                            "libelle": "Messages clés",
+                            "min": 1,
+                            "max": 5
+                        },
+                        {
+                            "cle": "actions",
+                            "type": "tableau",
+                            "libelle": "Canaux et actions",
+                            "min": 2,
+                            "max": 20,
+                            "colonnes": [
+                                {
+                                    "cle": "canal",
+                                    "type": "choix",
+                                    "libelle": "Canal",
+                                    "options": [
+                                        "Digital",
+                                        "Médias (TV, radio, presse)",
+                                        "Hors-média",
+                                        "Salons et événements",
+                                        "Force de vente",
+                                        "Relations presse",
+                                        "Autre"
+                                    ]
+                                },
+                                {
+                                    "cle": "action",
+                                    "type": "zone",
+                                    "libelle": "Action"
+                                },
+                                {
+                                    "cle": "periode",
+                                    "type": "texte",
+                                    "libelle": "Période",
+                                    "placeholder": "Ex. Mars 2027, Ramadan"
+                                },
+                                {
+                                    "cle": "budget",
+                                    "type": "nombre",
+                                    "libelle": "Budget (DZD)",
+                                    "min": 0,
+                                    "monnaie": true
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "objectifs": "Faire connaître l'offre intégrée auprès de 150 décideurs logistiques de l'Ouest et obtenir 30 rendez-vous qualifiés.",
+                        "messages": [
+                            "Vos flux, en temps réel",
+                            "Du port à votre client, un seul interlocuteur"
+                        ],
+                        "actions": [
+                            {
+                                "canal": "Digital",
+                                "action": "Page LinkedIn active et publications de cas clients",
+                                "periode": "Toute l'année",
+                                "budget": 900000
+                            },
+                            {
+                                "canal": "Salons et événements",
+                                "action": "Stand au salon régional de la logistique et petit-déjeuner clients à Oran",
+                                "periode": "Mai 2027",
+                                "budget": 2200000
+                            },
+                            {
+                                "canal": "Force de vente",
+                                "action": "Recrutement de deux chargés d'affaires et outil CRM",
+                                "periode": "Janvier 2027",
+                                "budget": 3600000
+                            },
+                            {
+                                "canal": "Hors-média",
+                                "action": "Brochure et vidéo de présentation de l'entrepôt",
+                                "periode": "Mars 2027",
+                                "budget": 700000
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p4_distribution",
+                    "titre": "Distribution",
+                    "champs": [
+                        {
+                            "cle": "canaux",
+                            "type": "zone",
+                            "libelle": "Canaux de distribution",
+                            "placeholder": "Ex. prospection directe, appels d'offres, recommandations, salons professionnels"
+                        },
+                        {
+                            "cle": "intermediaires",
+                            "type": "zone",
+                            "libelle": "Intermédiaires",
+                            "placeholder": "Grossistes, agents, revendeurs, plateformes : qui, et à quelles conditions ?"
+                        },
+                        {
+                            "cle": "couverture",
+                            "type": "zone",
+                            "libelle": "Couverture géographique",
+                            "placeholder": "Quelles wilayas couvrez-vous aujourd'hui ? Lesquelles demain ?"
+                        },
+                        {
+                            "cle": "logistique",
+                            "type": "zone",
+                            "libelle": "Logistique et capacité d'accueil"
+                        }
+                    ],
+                    "donnees": {
+                        "canaux": "Vente directe par la direction et les futurs chargés d'affaires ; réponses aux appels d'offres.",
+                        "intermediaires": "Partenariat avec deux transitaires du port d'Oran qui recommandent nos services.",
+                        "couverture": "Ouest algérien en priorité ; liaisons régulières vers Alger, Sétif et Hassi Messaoud.",
+                        "logistique": "Entrepôt de 12 000 m², extension de 4 000 m² étudiée ; capacité d'accueil de 9 000 palettes."
+                    }
+                },
+                {
+                    "code": "p4_personnel",
+                    "titre": "Personnel",
+                    "champs": [
+                        {
+                            "cle": "competences",
+                            "type": "zone",
+                            "libelle": "Compétences clés du personnel en contact"
+                        },
+                        {
+                            "cle": "accueil",
+                            "type": "zone",
+                            "libelle": "Accueil et relation client"
+                        },
+                        {
+                            "cle": "formation",
+                            "type": "zone",
+                            "libelle": "Formation et motivation"
+                        }
+                    ],
+                    "donnees": {
+                        "competences": "Chauffeurs formés à la conduite préventive, magasiniers certifiés cariste, exploitants maîtrisant l'outil de suivi.",
+                        "accueil": "Interlocuteur unique joignable de 7 h à 19 h, réponse aux demandes de devis sous 24 h.",
+                        "formation": "Plan de formation annuel, prime de ponctualité pour les chauffeurs, parcours d'intégration de 2 semaines."
+                    }
+                },
+                {
+                    "code": "p4_processus",
+                    "titre": "Processus",
+                    "champs": [
+                        {
+                            "cle": "parcours",
+                            "type": "zone",
+                            "libelle": "Parcours client, étape par étape"
+                        },
+                        {
+                            "cle": "delais",
+                            "type": "zone",
+                            "libelle": "Délais promis et tenus"
+                        },
+                        {
+                            "cle": "qualite",
+                            "type": "zone",
+                            "libelle": "Contrôle de la qualité"
+                        }
+                    ],
+                    "donnees": {
+                        "parcours": "Demande de devis → visite du site client → proposition sous 48 h → contrat → démarrage → rapport mensuel → revue trimestrielle.",
+                        "delais": "Devis sous 48 h, enlèvement sous 24 h, livraison Oran – Alger en 24 h.",
+                        "qualite": "Indicateurs suivis chaque semaine : ponctualité, casse, litiges ; enquête de satisfaction semestrielle."
+                    }
+                },
+                {
+                    "code": "p4_preuve",
+                    "titre": "Preuve physique",
+                    "champs": [
+                        {
+                            "cle": "locaux",
+                            "type": "zone",
+                            "libelle": "Locaux et cadre",
+                            "placeholder": "Ce que le client voit dans vos bureaux et les sites de vos clients"
+                        },
+                        {
+                            "cle": "supports",
+                            "type": "zone",
+                            "libelle": "Supports remis au client",
+                            "placeholder": "Devis, rapports, cartes, tenues, site web…"
+                        },
+                        {
+                            "cle": "signes",
+                            "type": "zone",
+                            "libelle": "Signes tangibles de qualité",
+                            "placeholder": "Certifications, témoignages, références, agréments"
+                        }
+                    ],
+                    "donnees": {
+                        "locaux": "Entrepôt propre et sécurisé, ouvert aux visites des clients prospects.",
+                        "supports": "Rapports mensuels de performance, portail en ligne, bons de livraison électroniques.",
+                        "signes": "Références de grands industriels, taux de ponctualité affiché, assurance tous risques."
+                    }
+                }
+            ]
+        },
+        {
+            "numero": 5,
+            "titre": "Analyse et contrôle",
+            "sections": [
+                {
+                    "code": "p5_smart",
+                    "titre": "Objectifs SMART",
+                    "champs": [
+                        {
+                            "cle": "objectifs",
+                            "type": "tableau",
+                            "libelle": "Objectifs",
+                            "min": 1,
+                            "max": 6,
+                            "colonnes": [
+                                {
+                                    "cle": "objectif",
+                                    "type": "zone",
+                                    "libelle": "Objectif (spécifique)",
+                                    "placeholder": "Ex. Porter la part de marché de 8 % à 12 % dans les wilayas de l'Est"
+                                },
+                                {
+                                    "cle": "mesure",
+                                    "type": "texte",
+                                    "libelle": "Comment le mesurer ?"
+                                },
+                                {
+                                    "cle": "realisme",
+                                    "type": "texte",
+                                    "libelle": "Pourquoi est-il atteignable ?"
+                                },
+                                {
+                                    "cle": "echeance",
+                                    "type": "texte",
+                                    "libelle": "Échéance",
+                                    "placeholder": "Ex. 31 décembre 2027"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "objectifs": [
+                            {
+                                "objectif": "Signer 6 nouveaux contrats annuels avec des industriels ou importateurs",
+                                "mesure": "Contrats signés",
+                                "realisme": "30 rendez-vous visés, taux de transformation habituel de 20 %",
+                                "echeance": "31 décembre 2027"
+                            },
+                            {
+                                "objectif": "Ramener la part des trois premiers clients sous 35 % du chiffre d'affaires",
+                                "mesure": "Répartition du chiffre d'affaires",
+                                "realisme": "Effet mécanique des nouveaux contrats",
+                                "echeance": "31 décembre 2027"
+                            },
+                            {
+                                "objectif": "Atteindre 92 % d'occupation de l'entrepôt",
+                                "mesure": "Taux d'occupation mensuel",
+                                "realisme": "85 % aujourd'hui, demande soutenue",
+                                "echeance": "30 juin 2027"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p5_kpi",
+                    "titre": "Tableau de bord des KPI",
+                    "champs": [
+                        {
+                            "cle": "kpi",
+                            "type": "tableau",
+                            "libelle": "Indicateurs",
+                            "min": 3,
+                            "max": 15,
+                            "suggestions_kpi": true,
+                            "colonnes": [
+                                {
+                                    "cle": "indicateur",
+                                    "type": "texte",
+                                    "libelle": "Indicateur"
+                                },
+                                {
+                                    "cle": "cible",
+                                    "type": "texte",
+                                    "libelle": "Valeur cible"
+                                },
+                                {
+                                    "cle": "frequence",
+                                    "type": "choix",
+                                    "libelle": "Fréquence",
+                                    "options": [
+                                        "Hebdomadaire",
+                                        "Mensuelle",
+                                        "Trimestrielle",
+                                        "Semestrielle",
+                                        "Annuelle"
+                                    ]
+                                },
+                                {
+                                    "cle": "responsable",
+                                    "type": "texte",
+                                    "libelle": "Responsable"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "kpi": [
+                            {
+                                "indicateur": "Nombre de nouveaux clients",
+                                "cible": "6 contrats annuels",
+                                "frequence": "Trimestrielle",
+                                "responsable": "Directeur commercial"
+                            },
+                            {
+                                "indicateur": "Taux de transformation des devis",
+                                "cible": "25 %",
+                                "frequence": "Mensuelle",
+                                "responsable": "Chargés d'affaires"
+                            },
+                            {
+                                "indicateur": "Taux de livraison à l'heure",
+                                "cible": "≥ 95 %",
+                                "frequence": "Hebdomadaire",
+                                "responsable": "Chef d'exploitation"
+                            },
+                            {
+                                "indicateur": "Taux d'occupation de l'entrepôt",
+                                "cible": "92 %",
+                                "frequence": "Mensuelle",
+                                "responsable": "Responsable entrepôt"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p5_budget",
+                    "titre": "Budget marketing",
+                    "champs": [
+                        {
+                            "cle": "postes",
+                            "type": "tableau",
+                            "libelle": "Postes budgétaires (DZD)",
+                            "min": 2,
+                            "max": 20,
+                            "total": "montant",
+                            "colonnes": [
+                                {
+                                    "cle": "poste",
+                                    "type": "texte",
+                                    "libelle": "Poste"
+                                },
+                                {
+                                    "cle": "montant",
+                                    "type": "nombre",
+                                    "libelle": "Montant (DZD)",
+                                    "min": 0,
+                                    "monnaie": true
+                                },
+                                {
+                                    "cle": "commentaire",
+                                    "type": "texte",
+                                    "libelle": "Commentaire",
+                                    "requis": false
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "postes": [
+                            {
+                                "poste": "Force de vente (2 recrutements, CRM)",
+                                "montant": 3600000,
+                                "commentaire": "Coût sur 12 mois"
+                            },
+                            {
+                                "poste": "Salon et petit-déjeuner clients",
+                                "montant": 2200000,
+                                "commentaire": ""
+                            },
+                            {
+                                "poste": "LinkedIn et contenus",
+                                "montant": 900000,
+                                "commentaire": ""
+                            },
+                            {
+                                "poste": "Brochure et vidéo",
+                                "montant": 700000,
+                                "commentaire": ""
+                            },
+                            {
+                                "poste": "Réserve pour imprévus",
+                                "montant": 400000,
+                                "commentaire": ""
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p5_plan_action",
+                    "titre": "Plan d'action",
+                    "champs": [
+                        {
+                            "cle": "actions",
+                            "type": "tableau",
+                            "libelle": "Actions",
+                            "min": 3,
+                            "max": 30,
+                            "colonnes": [
+                                {
+                                    "cle": "action",
+                                    "type": "zone",
+                                    "libelle": "Action"
+                                },
+                                {
+                                    "cle": "responsable",
+                                    "type": "texte",
+                                    "libelle": "Responsable"
+                                },
+                                {
+                                    "cle": "debut",
+                                    "type": "texte",
+                                    "libelle": "Début",
+                                    "placeholder": "Ex. Janvier 2027"
+                                },
+                                {
+                                    "cle": "echeance",
+                                    "type": "texte",
+                                    "libelle": "Échéance"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "actions": [
+                            {
+                                "action": "Recruter deux chargés d'affaires",
+                                "responsable": "Directeur général",
+                                "debut": "Janvier 2027",
+                                "echeance": "Mars 2027"
+                            },
+                            {
+                                "action": "Mettre en place le CRM et la liste des 150 décideurs cibles",
+                                "responsable": "Directeur commercial",
+                                "debut": "Février 2027",
+                                "echeance": "Mars 2027"
+                            },
+                            {
+                                "action": "Produire la brochure et la vidéo de l'entrepôt",
+                                "responsable": "Assistante marketing",
+                                "debut": "Février 2027",
+                                "echeance": "Avril 2027"
+                            },
+                            {
+                                "action": "Participer au salon régional de la logistique",
+                                "responsable": "Directeur commercial",
+                                "debut": "Avril 2027",
+                                "echeance": "Mai 2027"
+                            },
+                            {
+                                "action": "Lancer les formules Essentiel, Pro et Intégrée",
+                                "responsable": "Direction des opérations",
+                                "debut": "Mars 2027",
+                                "echeance": "Juin 2027"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p5_correctifs",
+                    "titre": "Actions correctives",
+                    "champs": [
+                        {
+                            "cle": "correctifs",
+                            "type": "tableau",
+                            "libelle": "Si l'écart apparaît…",
+                            "min": 2,
+                            "max": 10,
+                            "colonnes": [
+                                {
+                                    "cle": "ecart",
+                                    "type": "zone",
+                                    "libelle": "Écart constaté",
+                                    "placeholder": "Ex. Ventes inférieures de 15 % à l'objectif à fin juin"
+                                },
+                                {
+                                    "cle": "seuil",
+                                    "type": "texte",
+                                    "libelle": "Seuil de déclenchement"
+                                },
+                                {
+                                    "cle": "action",
+                                    "type": "zone",
+                                    "libelle": "Action corrective prévue"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "correctifs": [
+                            {
+                                "ecart": "Moins de 15 rendez-vous qualifiés à fin juin",
+                                "seuil": "30 juin 2027",
+                                "action": "Campagne d'appels ciblée et offre de diagnostic logistique gratuit"
+                            },
+                            {
+                                "ecart": "Ponctualité inférieure à 92 %",
+                                "seuil": "Deux semaines consécutives",
+                                "action": "Revue des tournées et renfort ponctuel de chauffeurs"
+                            },
+                            {
+                                "ecart": "Perte d'un des trois clients historiques",
+                                "seuil": "Préavis reçu",
+                                "action": "Plan de reconquête et accélération de la prospection importateurs"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

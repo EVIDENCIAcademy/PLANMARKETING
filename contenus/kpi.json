@@ -1,0 +1,9 @@
+{
+  "_aide": "Bibliothèque de KPI suggérés par famille de secteur. Le manager peut les ajouter d'un clic dans son tableau de KPI.",
+  "familles": {
+    "industrie": ["Volume vendu par mois (tonnes ou unités)", "Nombre de points de vente actifs", "Part de marché en valeur", "Taux de rupture en magasin", "Marge brute par produit", "Taux de réclamation", "Notoriété de la marque"],
+    "services-entreprises": ["Nombre de nouveaux clients", "Taux de transformation des devis", "Taux de renouvellement des contrats", "Chiffre d'affaires par client", "Satisfaction client en fin de mission", "Délai moyen de réponse aux demandes", "Nombre de recommandations reçues"],
+    "services-particuliers": ["Nombre de nouveaux clients par mois", "Taux de retour des clients", "Note moyenne de satisfaction", "Temps d'attente moyen", "Taux d'occupation", "Avis Google ou Facebook", "Coût d'acquisition d'un client"],
+    "commerce": ["Chiffre d'affaires par magasin", "Panier moyen", "Taux de transformation en magasin", "Nombre de ventes en ligne", "Rotation des stocks", "Taux de clients fidèles", "Nombre d'abonnés et d'interactions sur les réseaux sociaux"]
+  }
+}

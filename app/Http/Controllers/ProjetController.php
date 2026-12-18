@@ -35,7 +35,23 @@ class ProjetController extends Controller
     {
         Gate::authorize('voir', $projet);
         $projet->load('sections', 'user');
-        return view('projets.show', ['projet' => $projet, 'secteur' => Contenus::secteur($projet->secteur)]);
+        return view('projets.show', [
+            'projet' => $projet,
+            'secteur' => Contenus::secteur($projet->secteur),
+            'secteurs' => Contenus::secteurs(),
+            'navigation' => SectionController::navigation($projet),
+            'lectureSeule' => ! Gate::allows('modifier', $projet),
+        ]);
+    }
+
+    public function update(Request $request, Projet $projet)
+    {
+        Gate::authorize('modifier', $projet);
+        $donnees = $this->valider($request);
+        $donnees['mention_evidencia'] = $request->boolean('mention_evidencia');
+        $projet->update($donnees);
+        Journal::noter('projet_modifie', '#'.$projet->id);
+        return back()->with('succes', 'Réglages du projet enregistrés. Les exemples, le vocabulaire et le mix sont adaptés.');
     }
 
     public function dupliquer(Request $request, Projet $projet)

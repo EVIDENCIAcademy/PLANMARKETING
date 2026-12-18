@@ -1,0 +1,14 @@
+{
+  "_aide": "Mots remplacés dans les libellés et les questions selon le type d'offre ({produit}, {produits}, {Produit}…) et selon la famille d'exemple ({clients_ex}, {concurrents_ex}…). Modifiez librement les textes, gardez les clés entre accolades.",
+  "type_offre": {
+    "produits": { "produit": "produit", "produits": "produits", "Produit": "Produit", "Produits": "Produits", "gamme": "gamme", "packaging": "packaging", "Packaging": "Packaging", "stock": "stock", "experience": "service après-vente" },
+    "services": { "produit": "offre de service", "produits": "offres de service", "Produit": "Offre de service", "Produits": "Offres de service", "gamme": "gamme de prestations", "packaging": "mise en forme de l'offre", "Packaging": "Mise en forme de l'offre", "stock": "capacité d'accueil", "experience": "expérience client" },
+    "mixte": { "produit": "produit ou service", "produits": "produits et services", "Produit": "Produit ou service", "Produits": "Produits et services", "gamme": "gamme", "packaging": "packaging ou mise en forme de l'offre", "Packaging": "Packaging ou mise en forme de l'offre", "stock": "stock et capacité", "experience": "expérience client" }
+  },
+  "famille": {
+    "industrie": { "clients_ex": "distributeurs, grossistes, supérettes, consommateurs", "concurrents_ex": "les grandes marques nationales, les importations, les petits producteurs locaux", "canaux_ex": "grossistes, supérettes, grandes surfaces, vente directe", "offre_ex": "vos produits fabriqués", "lieu_ex": "l'usine et les points de vente" },
+    "services-entreprises": { "clients_ex": "PME, grandes entreprises, administrations", "concurrents_ex": "les cabinets concurrents, les solutions internes des clients, les acteurs étrangers", "canaux_ex": "prospection directe, appels d'offres, recommandations, salons professionnels", "offre_ex": "vos prestations aux entreprises", "lieu_ex": "vos bureaux et les sites de vos clients" },
+    "services-particuliers": { "clients_ex": "familles, patients, élèves, voyageurs", "concurrents_ex": "les établissements voisins, le secteur public, les offres en ligne", "canaux_ex": "accueil sur place, téléphone, réseaux sociaux, bouche-à-oreille", "offre_ex": "vos prestations aux particuliers", "lieu_ex": "votre établissement" },
+    "commerce": { "clients_ex": "ménages, jeunes couples, entreprises qui équipent leurs locaux", "concurrents_ex": "les autres enseignes, les vendeurs informels, les sites de vente en ligne", "canaux_ex": "magasins, page Facebook, vente en ligne avec livraison, vente aux entreprises", "offre_ex": "les produits que vous revendez et vos services associés", "lieu_ex": "vos magasins" }
+  }
+}

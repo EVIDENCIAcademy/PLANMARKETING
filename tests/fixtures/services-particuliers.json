@@ -1,0 +1,1533 @@
+{
+    "projet": {
+        "nom": "Exemple — Clinique Ennour",
+        "entreprise": "Clinique Ennour SARL",
+        "secteur": "Santé",
+        "type_offre": "services",
+        "clientele": "b2c",
+        "mix": "7P",
+        "mention_evidencia": true,
+        "date": "2026-12-18",
+        "auteur": "Démo Services aux particuliers"
+    },
+    "partie": null,
+    "logo": null,
+    "parties": [
+        {
+            "numero": 1,
+            "titre": "Identification de l'entreprise",
+            "sections": [
+                {
+                    "code": "p1_identification",
+                    "titre": "Identification de l'entreprise",
+                    "champs": [
+                        {
+                            "cle": "raison_sociale",
+                            "type": "texte",
+                            "libelle": "Raison sociale",
+                            "placeholder": "Nom officiel de l'entreprise ou de l'unité"
+                        },
+                        {
+                            "cle": "forme_juridique",
+                            "type": "choix",
+                            "libelle": "Forme juridique",
+                            "options": [
+                                "SARL",
+                                "EURL",
+                                "SPA",
+                                "SNC",
+                                "Entreprise individuelle",
+                                "EPIC",
+                                "EPE \/ filiale de groupe public",
+                                "Établissement public",
+                                "Association",
+                                "Autre"
+                            ]
+                        },
+                        {
+                            "cle": "statut",
+                            "type": "choix",
+                            "libelle": "Statut",
+                            "options": [
+                                "Privé",
+                                "Public",
+                                "Mixte"
+                            ]
+                        },
+                        {
+                            "cle": "annee_creation",
+                            "type": "nombre",
+                            "libelle": "Année de création",
+                            "min": 1900,
+                            "max": 2100
+                        },
+                        {
+                            "cle": "wilaya",
+                            "type": "texte",
+                            "libelle": "Wilaya",
+                            "placeholder": "Ex. Sétif"
+                        },
+                        {
+                            "cle": "ville",
+                            "type": "texte",
+                            "libelle": "Ville",
+                            "placeholder": "Ex. El Eulma"
+                        },
+                        {
+                            "cle": "site_web",
+                            "type": "texte",
+                            "libelle": "Site web",
+                            "requis": false,
+                            "placeholder": "https:\/\/…"
+                        },
+                        {
+                            "cle": "reseaux",
+                            "type": "texte",
+                            "libelle": "Réseaux sociaux",
+                            "requis": false,
+                            "placeholder": "Facebook, Instagram, LinkedIn…"
+                        },
+                        {
+                            "cle": "effectif_tranche",
+                            "type": "choix",
+                            "libelle": "Nombre de salariés",
+                            "options": [
+                                "1 à 9",
+                                "10 à 49",
+                                "50 à 249",
+                                "250 à 999",
+                                "1 000 et plus"
+                            ]
+                        },
+                        {
+                            "cle": "effectif_exact",
+                            "type": "nombre",
+                            "libelle": "Effectif exact (facultatif)",
+                            "requis": false,
+                            "min": 0
+                        },
+                        {
+                            "cle": "chiffre_affaires",
+                            "type": "nombre",
+                            "libelle": "Chiffre d'affaires annuel en DZD (facultatif)",
+                            "requis": false,
+                            "min": 0,
+                            "monnaie": true
+                        },
+                        {
+                            "cle": "offres",
+                            "type": "tableau",
+                            "libelle": "Vos offres de service",
+                            "min": 1,
+                            "max": 12,
+                            "affichage": "cartes",
+                            "colonnes": [
+                                {
+                                    "cle": "nom",
+                                    "type": "texte",
+                                    "libelle": "Nom",
+                                    "placeholder": "Ex. vos prestations aux particuliers"
+                                },
+                                {
+                                    "cle": "description",
+                                    "type": "zone",
+                                    "libelle": "Description"
+                                },
+                                {
+                                    "cle": "prix",
+                                    "type": "texte",
+                                    "libelle": "Prix indicatif",
+                                    "placeholder": "Ex. 120 DZD l'unité"
+                                },
+                                {
+                                    "cle": "cible",
+                                    "type": "texte",
+                                    "libelle": "Clientèle visée",
+                                    "placeholder": "Ex. familles, patients, élèves, voyageurs"
+                                }
+                            ]
+                        },
+                        {
+                            "cle": "vision",
+                            "type": "zone",
+                            "libelle": "Vision",
+                            "placeholder": "Où voulez-vous que l'entreprise soit dans 5 à 10 ans ?"
+                        },
+                        {
+                            "cle": "mission",
+                            "type": "zone",
+                            "libelle": "Mission",
+                            "placeholder": "Pourquoi l'entreprise existe-t-elle, pour qui, et que leur apporte-t-elle chaque jour ?"
+                        },
+                        {
+                            "cle": "valeurs",
+                            "type": "liste",
+                            "libelle": "Valeurs (3 à 6)",
+                            "min": 3,
+                            "max": 6,
+                            "placeholder": "Ex. Fiabilité"
+                        }
+                    ],
+                    "donnees": {
+                        "raison_sociale": "Clinique Ennour SARL",
+                        "forme_juridique": "SARL",
+                        "statut": "Privé",
+                        "annee_creation": 2015,
+                        "wilaya": "Constantine",
+                        "ville": "Nouvelle ville Ali Mendjeli",
+                        "site_web": "https:\/\/clinique-ennour.dz",
+                        "reseaux": "Facebook, Instagram, Google Maps",
+                        "effectif_tranche": "50 à 249",
+                        "effectif_exact": 95,
+                        "chiffre_affaires": 620000000,
+                        "offres": [
+                            {
+                                "nom": "Consultations spécialisées",
+                                "description": "Cardiologie, gynécologie, pédiatrie, ORL",
+                                "prix": "3 000 à 4 000 DZD",
+                                "cible": "Familles de Constantine et des wilayas voisines"
+                            },
+                            {
+                                "nom": "Imagerie médicale",
+                                "description": "Échographie, radiologie, scanner",
+                                "prix": "4 000 à 18 000 DZD",
+                                "cible": "Patients orientés par leur médecin"
+                            },
+                            {
+                                "nom": "Chirurgie ambulatoire",
+                                "description": "Interventions sans nuit d'hospitalisation",
+                                "prix": "Forfait selon l'acte",
+                                "cible": "Adultes actifs"
+                            },
+                            {
+                                "nom": "Bilan de santé entreprise",
+                                "description": "Bilans annuels pour salariés, sur convention",
+                                "prix": "Forfait par salarié",
+                                "cible": "Entreprises de la région"
+                            }
+                        ],
+                        "vision": "Être en 2030 la clinique de proximité préférée des familles de l'Est, pour la qualité des soins et de l'accueil.",
+                        "mission": "Offrir à chaque patient des soins spécialisés rapides et sûrs, dans un cadre humain et transparent sur les tarifs.",
+                        "valeurs": [
+                            "Bienveillance",
+                            "Rigueur médicale",
+                            "Transparence des tarifs",
+                            "Rapidité de prise en charge"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "numero": 2,
+            "titre": "Analyse de l'activité marketing",
+            "sections": [
+                {
+                    "code": "p2_swot",
+                    "titre": "Matrice SWOT",
+                    "champs": [
+                        {
+                            "cle": "forces",
+                            "type": "liste",
+                            "libelle": "Forces (internes, positives)",
+                            "min": 3,
+                            "max": 6,
+                            "placeholder": "Qu'est-ce que vous faites mieux que vos concurrents ?"
+                        },
+                        {
+                            "cle": "faiblesses",
+                            "type": "liste",
+                            "libelle": "Faiblesses (internes, négatives)",
+                            "min": 3,
+                            "max": 6,
+                            "placeholder": "Qu'est-ce qui vous freine en interne ?"
+                        },
+                        {
+                            "cle": "opportunites",
+                            "type": "liste",
+                            "libelle": "Opportunités (externes, positives)",
+                            "min": 3,
+                            "max": 6,
+                            "placeholder": "Quelle évolution du marché pouvez-vous saisir ?"
+                        },
+                        {
+                            "cle": "menaces",
+                            "type": "liste",
+                            "libelle": "Menaces (externes, négatives)",
+                            "min": 3,
+                            "max": 6,
+                            "placeholder": "Quelle évolution extérieure peut vous nuire ?"
+                        }
+                    ],
+                    "donnees": {
+                        "forces": [
+                            "Équipe de 18 médecins spécialistes reconnus",
+                            "Scanner récent, délai d'examen inférieur à 48 h",
+                            "Tarifs affichés et devis remis avant chaque acte",
+                            "Note moyenne de 4,6 sur 5 sur Google Maps"
+                        ],
+                        "faiblesses": [
+                            "Parking insuffisant",
+                            "Standard téléphonique saturé aux heures de pointe",
+                            "Pas de prise de rendez-vous en ligne",
+                            "Peu de conventions avec les entreprises et les mutuelles"
+                        ],
+                        "opportunites": [
+                            "Croissance démographique de la nouvelle ville",
+                            "Attente de rendez-vous rapides face à l'engorgement des hôpitaux",
+                            "Développement de la prise de rendez-vous en ligne",
+                            "Entreprises qui cherchent des bilans de santé pour leurs salariés"
+                        ],
+                        "menaces": [
+                            "Ouverture de deux nouvelles cliniques à moins de 10 km",
+                            "Départ de spécialistes vers d'autres structures ou l'étranger",
+                            "Hausse du coût des consommables médicaux importés",
+                            "Avis négatifs en ligne qui circulent vite"
+                        ]
+                    }
+                },
+                {
+                    "code": "p2_cycle_vie",
+                    "titre": "Cycle de vie des offres de service",
+                    "champs": [
+                        {
+                            "cle": "offres",
+                            "type": "tableau",
+                            "libelle": "Position de chaque offre de service",
+                            "min": 1,
+                            "max": 12,
+                            "reprise": "offres",
+                            "colonnes": [
+                                {
+                                    "cle": "offre",
+                                    "type": "texte",
+                                    "libelle": "Offre de service"
+                                },
+                                {
+                                    "cle": "phase",
+                                    "type": "choix",
+                                    "libelle": "Phase",
+                                    "options": [
+                                        "Lancement",
+                                        "Croissance",
+                                        "Maturité",
+                                        "Déclin"
+                                    ]
+                                },
+                                {
+                                    "cle": "justification",
+                                    "type": "zone",
+                                    "libelle": "Pourquoi cette phase ?",
+                                    "placeholder": "Évolution des ventes, nombre de concurrents, notoriété…"
+                                },
+                                {
+                                    "cle": "implications",
+                                    "type": "zone",
+                                    "libelle": "Implications marketing",
+                                    "placeholder": "Que faut-il faire maintenant : faire connaître, fidéliser, relancer, arrêter ?"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "offres": [
+                            {
+                                "offre": "Consultations spécialisées",
+                                "phase": "Maturité",
+                                "justification": "Fréquentation stable, forte concurrence des cabinets privés.",
+                                "implications": "Fidéliser, réduire l'attente, développer le suivi des patients chroniques."
+                            },
+                            {
+                                "offre": "Imagerie médicale",
+                                "phase": "Croissance",
+                                "justification": "+25 % d'examens depuis l'arrivée du scanner.",
+                                "implications": "Faire connaître le délai court aux médecins prescripteurs."
+                            },
+                            {
+                                "offre": "Chirurgie ambulatoire",
+                                "phase": "Croissance",
+                                "justification": "Demande en hausse, patients rassurés par le retour à domicile le jour même.",
+                                "implications": "Expliquer le parcours, publier des témoignages."
+                            },
+                            {
+                                "offre": "Bilan de santé entreprise",
+                                "phase": "Lancement",
+                                "justification": "Deux conventions signées en 2026.",
+                                "implications": "Prospecter les entreprises de la zone industrielle, formules claires."
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p2_porter",
+                    "titre": "Les 5 forces de Porter",
+                    "champs": [
+                        {
+                            "cle": "forces",
+                            "type": "tableau",
+                            "libelle": "Intensité de chaque force",
+                            "min": 5,
+                            "max": 5,
+                            "lignes_fixes": [
+                                "Rivalité entre concurrents actuels",
+                                "Menace de nouveaux entrants",
+                                "Menace des produits ou services de substitution",
+                                "Pouvoir de négociation des clients",
+                                "Pouvoir de négociation des fournisseurs"
+                            ],
+                            "colonnes": [
+                                {
+                                    "cle": "force",
+                                    "type": "fixe",
+                                    "libelle": "Force"
+                                },
+                                {
+                                    "cle": "intensite",
+                                    "type": "choix",
+                                    "libelle": "Intensité",
+                                    "options": [
+                                        "Faible",
+                                        "Moyenne",
+                                        "Forte"
+                                    ]
+                                },
+                                {
+                                    "cle": "commentaire",
+                                    "type": "zone",
+                                    "libelle": "Commentaire",
+                                    "placeholder": "Sur quels faits vous appuyez-vous ? Pensez à les établissements voisins, le secteur public, les offres en ligne."
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "forces": [
+                            {
+                                "force": "Rivalité entre concurrents actuels",
+                                "intensite": "Forte",
+                                "commentaire": "Cinq cliniques privées et de nombreux cabinets dans un rayon de 15 km."
+                            },
+                            {
+                                "force": "Menace de nouveaux entrants",
+                                "intensite": "Moyenne",
+                                "commentaire": "Investissement et agréments lourds, mais deux ouvertures annoncées."
+                            },
+                            {
+                                "force": "Menace des produits ou services de substitution",
+                                "intensite": "Moyenne",
+                                "commentaire": "Hôpital public gratuit mais saturé ; téléconsultation naissante."
+                            },
+                            {
+                                "force": "Pouvoir de négociation des clients",
+                                "intensite": "Moyenne",
+                                "commentaire": "Les patients comparent les prix des examens, moins ceux des spécialistes."
+                            },
+                            {
+                                "force": "Pouvoir de négociation des fournisseurs",
+                                "intensite": "Forte",
+                                "commentaire": "Spécialistes très sollicités ; consommables importés."
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p2_pestel",
+                    "titre": "Analyse PESTEL",
+                    "champs": [
+                        {
+                            "cle": "facteurs",
+                            "type": "tableau",
+                            "libelle": "Facteurs de l'environnement",
+                            "min": 6,
+                            "max": 30,
+                            "colonnes": [
+                                {
+                                    "cle": "dimension",
+                                    "type": "choix",
+                                    "libelle": "Dimension",
+                                    "options": [
+                                        "Politique",
+                                        "Économique",
+                                        "Socioculturel",
+                                        "Technologique",
+                                        "Écologique",
+                                        "Légal"
+                                    ]
+                                },
+                                {
+                                    "cle": "facteur",
+                                    "type": "zone",
+                                    "libelle": "Facteur",
+                                    "placeholder": "Un fait précis et daté, par exemple une loi, un prix, une habitude de consommation"
+                                },
+                                {
+                                    "cle": "impact",
+                                    "type": "choix",
+                                    "libelle": "Impact",
+                                    "options": [
+                                        "+",
+                                        "−"
+                                    ]
+                                },
+                                {
+                                    "cle": "importance",
+                                    "type": "choix",
+                                    "libelle": "Importance",
+                                    "options": [
+                                        "Faible",
+                                        "Moyenne",
+                                        "Forte"
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "facteurs": [
+                            {
+                                "dimension": "Politique",
+                                "facteur": "Encouragement de l'offre de soins privée en complément du public",
+                                "impact": "+",
+                                "importance": "Moyenne"
+                            },
+                            {
+                                "dimension": "Économique",
+                                "facteur": "Pouvoir d'achat des ménages sous pression",
+                                "impact": "−",
+                                "importance": "Forte"
+                            },
+                            {
+                                "dimension": "Socioculturel",
+                                "facteur": "Les patients s'informent et choisissent sur les réseaux sociaux et Google Maps",
+                                "impact": "+",
+                                "importance": "Forte"
+                            },
+                            {
+                                "dimension": "Technologique",
+                                "facteur": "Dossier médical informatisé et rendez-vous en ligne",
+                                "impact": "+",
+                                "importance": "Moyenne"
+                            },
+                            {
+                                "dimension": "Écologique",
+                                "facteur": "Gestion réglementée des déchets d'activités de soins",
+                                "impact": "−",
+                                "importance": "Faible"
+                            },
+                            {
+                                "dimension": "Légal",
+                                "facteur": "Encadrement de la publicité des établissements de santé",
+                                "impact": "−",
+                                "importance": "Forte"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "numero": 3,
+            "titre": "Stratégie marketing",
+            "sections": [
+                {
+                    "code": "p3_personas",
+                    "titre": "Personas",
+                    "champs": [
+                        {
+                            "cle": "personas_b2c",
+                            "type": "tableau",
+                            "libelle": "Clients particuliers types (1 à 4)",
+                            "min": 1,
+                            "max": 4,
+                            "affichage": "cartes",
+                            "si": [
+                                "b2c",
+                                "les_deux"
+                            ],
+                            "colonnes": [
+                                {
+                                    "cle": "prenom",
+                                    "type": "texte",
+                                    "libelle": "Prénom"
+                                },
+                                {
+                                    "cle": "age",
+                                    "type": "nombre",
+                                    "libelle": "Âge",
+                                    "min": 0,
+                                    "max": 120
+                                },
+                                {
+                                    "cle": "profession",
+                                    "type": "texte",
+                                    "libelle": "Profession"
+                                },
+                                {
+                                    "cle": "situation",
+                                    "type": "texte",
+                                    "libelle": "Situation familiale et lieu de vie"
+                                },
+                                {
+                                    "cle": "objectifs",
+                                    "type": "zone",
+                                    "libelle": "Objectifs et attentes"
+                                },
+                                {
+                                    "cle": "freins",
+                                    "type": "zone",
+                                    "libelle": "Freins à l'achat"
+                                },
+                                {
+                                    "cle": "canaux",
+                                    "type": "texte",
+                                    "libelle": "Canaux préférés",
+                                    "placeholder": "Facebook, radio, bouche-à-oreille…"
+                                },
+                                {
+                                    "cle": "citation",
+                                    "type": "texte",
+                                    "libelle": "Citation type",
+                                    "placeholder": "Une phrase qu'il ou elle pourrait dire"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "personas_b2c": [
+                            {
+                                "prenom": "Amina",
+                                "age": 34,
+                                "profession": "Comptable",
+                                "situation": "Mariée, 2 jeunes enfants, Ali Mendjeli",
+                                "objectifs": "Un pédiatre disponible rapidement, sans perdre une demi-journée",
+                                "freins": "Attente au téléphone, crainte des dépassements de prix",
+                                "canaux": "Facebook, groupes de mamans, Google Maps",
+                                "citation": "Je veux un rendez-vous dans la semaine et savoir combien je vais payer."
+                            },
+                            {
+                                "prenom": "Rachid",
+                                "age": 61,
+                                "profession": "Retraité de l'enseignement",
+                                "situation": "Marié, El Khroub, diabétique",
+                                "objectifs": "Un suivi cardiologique régulier par le même médecin",
+                                "freins": "Difficulté à se garer, peu à l'aise avec Internet",
+                                "canaux": "Recommandation de son généraliste, téléphone, radio locale",
+                                "citation": "Ce qui compte, c'est que le docteur me connaisse."
+                            }
+                        ],
+                        "personas_b2b": []
+                    }
+                },
+                {
+                    "code": "p3_segmentation",
+                    "titre": "Segmentation",
+                    "champs": [
+                        {
+                            "cle": "criteres",
+                            "type": "liste",
+                            "libelle": "Critères de segmentation retenus",
+                            "min": 2,
+                            "max": 6,
+                            "suggestions": [
+                                "Âge",
+                                "Revenu du foyer",
+                                "Lieu de résidence (wilaya, urbain ou rural)",
+                                "Taille du foyer",
+                                "Style de vie",
+                                "Fréquence d'achat",
+                                "Sensibilité au prix"
+                            ]
+                        },
+                        {
+                            "cle": "segments",
+                            "type": "tableau",
+                            "libelle": "Segments obtenus",
+                            "min": 2,
+                            "max": 8,
+                            "colonnes": [
+                                {
+                                    "cle": "nom",
+                                    "type": "texte",
+                                    "libelle": "Nom du segment"
+                                },
+                                {
+                                    "cle": "description",
+                                    "type": "zone",
+                                    "libelle": "Description"
+                                },
+                                {
+                                    "cle": "taille",
+                                    "type": "texte",
+                                    "libelle": "Taille estimée",
+                                    "placeholder": "Nombre de clients ou part du chiffre d'affaires"
+                                },
+                                {
+                                    "cle": "attractivite",
+                                    "type": "choix",
+                                    "libelle": "Attractivité",
+                                    "options": [
+                                        "Faible",
+                                        "Moyenne",
+                                        "Forte"
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "criteres": [
+                            "Âge",
+                            "Lieu de résidence (wilaya, urbain ou rural)",
+                            "Revenu du foyer",
+                            "Fréquence d'achat"
+                        ],
+                        "segments": [
+                            {
+                                "nom": "Jeunes familles de la nouvelle ville",
+                                "description": "Pédiatrie, gynécologie, urgences légères",
+                                "taille": "≈ 40 % des consultations",
+                                "attractivite": "Forte"
+                            },
+                            {
+                                "nom": "Patients chroniques de plus de 55 ans",
+                                "description": "Suivi cardiologique et diabète, visites régulières",
+                                "taille": "≈ 30 % des consultations",
+                                "attractivite": "Forte"
+                            },
+                            {
+                                "nom": "Patients des wilayas voisines",
+                                "description": "Viennent pour l'imagerie et la chirurgie",
+                                "taille": "≈ 20 % du chiffre d'affaires",
+                                "attractivite": "Moyenne"
+                            },
+                            {
+                                "nom": "Salariés d'entreprises conventionnées",
+                                "description": "Bilans annuels",
+                                "taille": "≈ 300 salariés aujourd'hui",
+                                "attractivite": "Moyenne"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p3_ciblage",
+                    "titre": "Ciblage",
+                    "champs": [
+                        {
+                            "cle": "segments_retenus",
+                            "type": "liste",
+                            "libelle": "Segments retenus",
+                            "min": 1,
+                            "max": 4,
+                            "placeholder": "Reprenez le nom d'un segment"
+                        },
+                        {
+                            "cle": "strategie",
+                            "type": "choix",
+                            "libelle": "Stratégie de ciblage",
+                            "options": [
+                                "Indifférenciée (une seule offre pour tous)",
+                                "Différenciée (une offre adaptée à chaque segment)",
+                                "Concentrée (un seul segment, en profondeur)"
+                            ]
+                        },
+                        {
+                            "cle": "justification",
+                            "type": "zone",
+                            "libelle": "Justification",
+                            "placeholder": "Pourquoi ces segments et pas les autres ? Taille, rentabilité, adéquation avec vos forces…"
+                        }
+                    ],
+                    "donnees": {
+                        "segments_retenus": [
+                            "Jeunes familles de la nouvelle ville",
+                            "Patients chroniques de plus de 55 ans"
+                        ],
+                        "strategie": "Différenciée (une offre adaptée à chaque segment)",
+                        "justification": "Ce sont les patients les plus nombreux et les plus fidèles ; leurs attentes (rapidité pour les uns, suivi pour les autres) correspondent à nos forces."
+                    }
+                },
+                {
+                    "code": "p3_positionnement",
+                    "titre": "Positionnement",
+                    "champs": [
+                        {
+                            "cle": "cible",
+                            "type": "texte",
+                            "libelle": "Pour [cible]",
+                            "placeholder": "Ex. familles, patients, élèves, voyageurs"
+                        },
+                        {
+                            "cle": "marque",
+                            "type": "texte",
+                            "libelle": "[marque]",
+                            "placeholder": "Votre marque ou votre offre de service"
+                        },
+                        {
+                            "cle": "categorie",
+                            "type": "texte",
+                            "libelle": "est [catégorie]",
+                            "placeholder": "Ex. la marque de…"
+                        },
+                        {
+                            "cle": "benefice",
+                            "type": "texte",
+                            "libelle": "qui [bénéfice]",
+                            "placeholder": "Le bénéfice principal pour le client"
+                        },
+                        {
+                            "cle": "preuve",
+                            "type": "texte",
+                            "libelle": "car [preuve]",
+                            "placeholder": "Ce qui rend le bénéfice crédible"
+                        },
+                        {
+                            "cle": "axe_x",
+                            "type": "texte",
+                            "libelle": "Axe horizontal de la carte",
+                            "placeholder": "Ex. Prix (bas → élevé)"
+                        },
+                        {
+                            "cle": "axe_y",
+                            "type": "texte",
+                            "libelle": "Axe vertical de la carte",
+                            "placeholder": "Ex. Qualité perçue (faible → forte)"
+                        },
+                        {
+                            "cle": "marques",
+                            "type": "tableau",
+                            "libelle": "Votre marque et vos concurrents sur la carte (notes de 1 à 10)",
+                            "min": 3,
+                            "max": 8,
+                            "carte": true,
+                            "colonnes": [
+                                {
+                                    "cle": "nom",
+                                    "type": "texte",
+                                    "libelle": "Marque"
+                                },
+                                {
+                                    "cle": "x",
+                                    "type": "nombre",
+                                    "libelle": "Axe horizontal (1-10)",
+                                    "min": 1,
+                                    "max": 10
+                                },
+                                {
+                                    "cle": "y",
+                                    "type": "nombre",
+                                    "libelle": "Axe vertical (1-10)",
+                                    "min": 1,
+                                    "max": 10
+                                },
+                                {
+                                    "cle": "nous",
+                                    "type": "choix",
+                                    "libelle": "C'est nous ?",
+                                    "options": [
+                                        "Non",
+                                        "Oui"
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "cible": "les familles de Constantine",
+                        "marque": "Clinique Ennour",
+                        "categorie": "la clinique de proximité",
+                        "benefice": "vous soigne vite, avec des tarifs connus à l'avance",
+                        "preuve": "rendez-vous sous 48 h et devis remis avant chaque acte",
+                        "axe_x": "Prix (bas → élevé)",
+                        "axe_y": "Rapidité de prise en charge (lente → rapide)",
+                        "marques": [
+                            {
+                                "nom": "Clinique Ennour",
+                                "x": 5,
+                                "y": 8,
+                                "nous": "Oui"
+                            },
+                            {
+                                "nom": "Hôpital public",
+                                "x": 1,
+                                "y": 2,
+                                "nous": "Non"
+                            },
+                            {
+                                "nom": "Clinique haut de gamme du centre-ville",
+                                "x": 9,
+                                "y": 7,
+                                "nous": "Non"
+                            },
+                            {
+                                "nom": "Cabinets de quartier",
+                                "x": 4,
+                                "y": 5,
+                                "nous": "Non"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "numero": 4,
+            "titre": "Mix marketing",
+            "sections": [
+                {
+                    "code": "p4_produit",
+                    "titre": "Offre de service",
+                    "champs": [
+                        {
+                            "cle": "gamme",
+                            "type": "zone",
+                            "libelle": "{Gamme}",
+                            "placeholder": "Quelles lignes et quelles références proposez-vous ? Lesquelles développer ou arrêter ?"
+                        },
+                        {
+                            "cle": "caracteristiques",
+                            "type": "zone",
+                            "libelle": "Caractéristiques clés",
+                            "placeholder": "Ce qui distingue vos prestations aux particuliers aux yeux du client"
+                        },
+                        {
+                            "cle": "marque",
+                            "type": "zone",
+                            "libelle": "Marque",
+                            "placeholder": "Nom, logo, promesse, notoriété actuelle"
+                        },
+                        {
+                            "cle": "packaging",
+                            "type": "zone",
+                            "libelle": "Mise en forme de l'offre"
+                        },
+                        {
+                            "cle": "services_associes",
+                            "type": "zone",
+                            "libelle": "Services associés",
+                            "placeholder": "Garantie, livraison, installation, conseil, expérience client…"
+                        }
+                    ],
+                    "donnees": {
+                        "gamme": "Consultations dans 6 spécialités, imagerie, chirurgie ambulatoire, bilans entreprise. Ouverture d'une consultation de diabétologie en 2027.",
+                        "caracteristiques": "Rendez-vous sous 48 h, résultats d'imagerie le jour même, compte rendu remis au patient.",
+                        "marque": "Ennour (« la lumière ») : image rassurante, notoriété forte dans la nouvelle ville.",
+                        "packaging": "Prestations présentées en parcours lisibles (« Bilan cardiaque complet », « Suivi grossesse ») avec prix forfaitaire.",
+                        "services_associes": "Rappel de rendez-vous par SMS, résultats envoyés par messagerie sécurisée, accompagnement des patients âgés."
+                    }
+                },
+                {
+                    "code": "p4_prix",
+                    "titre": "Prix",
+                    "champs": [
+                        {
+                            "cle": "objectifs",
+                            "type": "zone",
+                            "libelle": "Objectifs de prix",
+                            "placeholder": "Gagner des parts de marché, maximiser la marge, rester accessible…"
+                        },
+                        {
+                            "cle": "methode",
+                            "type": "choix",
+                            "libelle": "Méthode de fixation",
+                            "options": [
+                                "À partir des coûts",
+                                "Par rapport à la concurrence",
+                                "Selon la valeur perçue par le client",
+                                "Combinaison des trois"
+                            ]
+                        },
+                        {
+                            "cle": "justification",
+                            "type": "zone",
+                            "libelle": "Justification de la méthode"
+                        },
+                        {
+                            "cle": "prix",
+                            "type": "tableau",
+                            "libelle": "Prix pratiqués",
+                            "min": 1,
+                            "max": 15,
+                            "reprise": "offres",
+                            "colonnes": [
+                                {
+                                    "cle": "offre",
+                                    "type": "texte",
+                                    "libelle": "Offre de service"
+                                },
+                                {
+                                    "cle": "prix",
+                                    "type": "texte",
+                                    "libelle": "Prix (DZD)"
+                                },
+                                {
+                                    "cle": "comparaison",
+                                    "type": "texte",
+                                    "libelle": "Par rapport aux concurrents",
+                                    "placeholder": "Moins cher, aligné, plus cher"
+                                }
+                            ]
+                        },
+                        {
+                            "cle": "conditions",
+                            "type": "zone",
+                            "libelle": "Conditions de paiement",
+                            "placeholder": "Comptant, à 30 jours, par facilité, remises de volume, paiement électronique (CIB, Edahabia)…"
+                        }
+                    ],
+                    "donnees": {
+                        "objectifs": "Rester accessible aux familles tout en finançant l'investissement dans l'imagerie.",
+                        "methode": "Par rapport à la concurrence",
+                        "justification": "Les patients comparent les tarifs d'examens : nous nous alignons sur la moyenne des cliniques et compensons par la rapidité.",
+                        "prix": [
+                            {
+                                "offre": "Consultation spécialisée",
+                                "prix": "3 500",
+                                "comparaison": "Aligné"
+                            },
+                            {
+                                "offre": "Échographie",
+                                "prix": "4 000",
+                                "comparaison": "Moins cher de 10 %"
+                            },
+                            {
+                                "offre": "Scanner",
+                                "prix": "15 000 à 18 000",
+                                "comparaison": "Aligné"
+                            }
+                        ],
+                        "conditions": "Paiement comptant ou par carte CIB et Edahabia ; conventions entreprises facturées mensuellement."
+                    }
+                },
+                {
+                    "code": "p4_communication",
+                    "titre": "Communication",
+                    "champs": [
+                        {
+                            "cle": "objectifs",
+                            "type": "zone",
+                            "libelle": "Objectifs de communication",
+                            "placeholder": "Faire connaître, faire aimer, faire agir : quel est le vôtre, et auprès de qui ?"
+                        },
+                        {
+                            "cle": "messages",
+                            "type": "liste",
+                            "libelle": "Messages clés",
+                            "min": 1,
+                            "max": 5
+                        },
+                        {
+                            "cle": "actions",
+                            "type": "tableau",
+                            "libelle": "Canaux et actions",
+                            "min": 2,
+                            "max": 20,
+                            "colonnes": [
+                                {
+                                    "cle": "canal",
+                                    "type": "choix",
+                                    "libelle": "Canal",
+                                    "options": [
+                                        "Digital",
+                                        "Médias (TV, radio, presse)",
+                                        "Hors-média",
+                                        "Salons et événements",
+                                        "Force de vente",
+                                        "Relations presse",
+                                        "Autre"
+                                    ]
+                                },
+                                {
+                                    "cle": "action",
+                                    "type": "zone",
+                                    "libelle": "Action"
+                                },
+                                {
+                                    "cle": "periode",
+                                    "type": "texte",
+                                    "libelle": "Période",
+                                    "placeholder": "Ex. Mars 2027, Ramadan"
+                                },
+                                {
+                                    "cle": "budget",
+                                    "type": "nombre",
+                                    "libelle": "Budget (DZD)",
+                                    "min": 0,
+                                    "monnaie": true
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "objectifs": "Faire connaître les rendez-vous rapides auprès des jeunes familles et des médecins généralistes prescripteurs.",
+                        "messages": [
+                            "Un rendez-vous sous 48 heures",
+                            "Vos tarifs connus à l'avance"
+                        ],
+                        "actions": [
+                            {
+                                "canal": "Digital",
+                                "action": "Prise de rendez-vous en ligne, fiche Google Maps soignée, contenus de prévention sur Facebook",
+                                "periode": "À partir de février 2027",
+                                "budget": 1600000
+                            },
+                            {
+                                "canal": "Force de vente",
+                                "action": "Visites de présentation aux 80 médecins généralistes de la zone",
+                                "periode": "Mars à juin 2027",
+                                "budget": 500000
+                            },
+                            {
+                                "canal": "Salons et événements",
+                                "action": "Journées de dépistage gratuit du diabète",
+                                "periode": "Novembre 2027",
+                                "budget": 700000
+                            },
+                            {
+                                "canal": "Médias (TV, radio, presse)",
+                                "action": "Émissions santé sur la radio locale",
+                                "periode": "Trimestrielle",
+                                "budget": 400000
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p4_distribution",
+                    "titre": "Distribution",
+                    "champs": [
+                        {
+                            "cle": "canaux",
+                            "type": "zone",
+                            "libelle": "Canaux de distribution",
+                            "placeholder": "Ex. accueil sur place, téléphone, réseaux sociaux, bouche-à-oreille"
+                        },
+                        {
+                            "cle": "intermediaires",
+                            "type": "zone",
+                            "libelle": "Intermédiaires",
+                            "placeholder": "Grossistes, agents, revendeurs, plateformes : qui, et à quelles conditions ?"
+                        },
+                        {
+                            "cle": "couverture",
+                            "type": "zone",
+                            "libelle": "Couverture géographique",
+                            "placeholder": "Quelles wilayas couvrez-vous aujourd'hui ? Lesquelles demain ?"
+                        },
+                        {
+                            "cle": "logistique",
+                            "type": "zone",
+                            "libelle": "Logistique et capacité d'accueil"
+                        }
+                    ],
+                    "donnees": {
+                        "canaux": "Accueil sur place, téléphone, futur module de rendez-vous en ligne.",
+                        "intermediaires": "Médecins généralistes prescripteurs, entreprises conventionnées.",
+                        "couverture": "Constantine, Mila, Oum El Bouaghi ; patients ponctuels de Jijel et Skikda.",
+                        "logistique": "Capacité d'accueil : 120 consultations et 40 examens d'imagerie par jour ; ouverture de 8 h à 20 h, 6 jours sur 7."
+                    }
+                },
+                {
+                    "code": "p4_personnel",
+                    "titre": "Personnel",
+                    "champs": [
+                        {
+                            "cle": "competences",
+                            "type": "zone",
+                            "libelle": "Compétences clés du personnel en contact"
+                        },
+                        {
+                            "cle": "accueil",
+                            "type": "zone",
+                            "libelle": "Accueil et relation client"
+                        },
+                        {
+                            "cle": "formation",
+                            "type": "zone",
+                            "libelle": "Formation et motivation"
+                        }
+                    ],
+                    "donnees": {
+                        "competences": "Spécialistes expérimentés, infirmiers formés à l'éducation thérapeutique, secrétaires médicales bilingues.",
+                        "accueil": "Accueil par un agent dédié dès l'entrée, prise en charge prioritaire des personnes âgées.",
+                        "formation": "Formation annuelle à l'accueil et à la gestion des patients inquiets ; entretien de satisfaction des équipes."
+                    }
+                },
+                {
+                    "code": "p4_processus",
+                    "titre": "Processus",
+                    "champs": [
+                        {
+                            "cle": "parcours",
+                            "type": "zone",
+                            "libelle": "Parcours client, étape par étape"
+                        },
+                        {
+                            "cle": "delais",
+                            "type": "zone",
+                            "libelle": "Délais promis et tenus"
+                        },
+                        {
+                            "cle": "qualite",
+                            "type": "zone",
+                            "libelle": "Contrôle de la qualité"
+                        }
+                    ],
+                    "donnees": {
+                        "parcours": "Appel ou réservation en ligne → SMS de rappel → accueil et devis → consultation ou examen → résultats → rappel pour le suivi.",
+                        "delais": "Rendez-vous sous 48 h, attente sur place inférieure à 20 minutes, résultats d'imagerie le jour même.",
+                        "qualite": "Questionnaire de satisfaction remis à chaque patient, revue mensuelle des réclamations."
+                    }
+                },
+                {
+                    "code": "p4_preuve",
+                    "titre": "Preuve physique",
+                    "champs": [
+                        {
+                            "cle": "locaux",
+                            "type": "zone",
+                            "libelle": "Locaux et cadre",
+                            "placeholder": "Ce que le client voit dans votre établissement"
+                        },
+                        {
+                            "cle": "supports",
+                            "type": "zone",
+                            "libelle": "Supports remis au client",
+                            "placeholder": "Devis, rapports, cartes, tenues, site web…"
+                        },
+                        {
+                            "cle": "signes",
+                            "type": "zone",
+                            "libelle": "Signes tangibles de qualité",
+                            "placeholder": "Certifications, témoignages, références, agréments"
+                        }
+                    ],
+                    "donnees": {
+                        "locaux": "Salle d'attente lumineuse, espace enfants, signalétique claire, propreté contrôlée chaque heure.",
+                        "supports": "Devis écrit, compte rendu imprimé, carnet de suivi pour les patients chroniques.",
+                        "signes": "Diplômes des médecins affichés, équipement récent, avis Google à 4,6 sur 5."
+                    }
+                }
+            ]
+        },
+        {
+            "numero": 5,
+            "titre": "Analyse et contrôle",
+            "sections": [
+                {
+                    "code": "p5_smart",
+                    "titre": "Objectifs SMART",
+                    "champs": [
+                        {
+                            "cle": "objectifs",
+                            "type": "tableau",
+                            "libelle": "Objectifs",
+                            "min": 1,
+                            "max": 6,
+                            "colonnes": [
+                                {
+                                    "cle": "objectif",
+                                    "type": "zone",
+                                    "libelle": "Objectif (spécifique)",
+                                    "placeholder": "Ex. Porter la part de marché de 8 % à 12 % dans les wilayas de l'Est"
+                                },
+                                {
+                                    "cle": "mesure",
+                                    "type": "texte",
+                                    "libelle": "Comment le mesurer ?"
+                                },
+                                {
+                                    "cle": "realisme",
+                                    "type": "texte",
+                                    "libelle": "Pourquoi est-il atteignable ?"
+                                },
+                                {
+                                    "cle": "echeance",
+                                    "type": "texte",
+                                    "libelle": "Échéance",
+                                    "placeholder": "Ex. 31 décembre 2027"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "objectifs": [
+                            {
+                                "objectif": "Atteindre 30 % des rendez-vous pris en ligne",
+                                "mesure": "Part des rendez-vous du module en ligne",
+                                "realisme": "Patients jeunes et connectés",
+                                "echeance": "31 décembre 2027"
+                            },
+                            {
+                                "objectif": "Augmenter de 20 % le nombre d'examens d'imagerie",
+                                "mesure": "Examens réalisés par mois",
+                                "realisme": "Capacité disponible, effet des visites aux généralistes",
+                                "echeance": "31 décembre 2027"
+                            },
+                            {
+                                "objectif": "Signer 8 conventions de bilans avec des entreprises",
+                                "mesure": "Conventions signées",
+                                "realisme": "Deux déjà signées, zone industrielle proche",
+                                "echeance": "31 décembre 2027"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p5_kpi",
+                    "titre": "Tableau de bord des KPI",
+                    "champs": [
+                        {
+                            "cle": "kpi",
+                            "type": "tableau",
+                            "libelle": "Indicateurs",
+                            "min": 3,
+                            "max": 15,
+                            "suggestions_kpi": true,
+                            "colonnes": [
+                                {
+                                    "cle": "indicateur",
+                                    "type": "texte",
+                                    "libelle": "Indicateur"
+                                },
+                                {
+                                    "cle": "cible",
+                                    "type": "texte",
+                                    "libelle": "Valeur cible"
+                                },
+                                {
+                                    "cle": "frequence",
+                                    "type": "choix",
+                                    "libelle": "Fréquence",
+                                    "options": [
+                                        "Hebdomadaire",
+                                        "Mensuelle",
+                                        "Trimestrielle",
+                                        "Semestrielle",
+                                        "Annuelle"
+                                    ]
+                                },
+                                {
+                                    "cle": "responsable",
+                                    "type": "texte",
+                                    "libelle": "Responsable"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "kpi": [
+                            {
+                                "indicateur": "Nombre de nouveaux clients par mois",
+                                "cible": "+15 %",
+                                "frequence": "Mensuelle",
+                                "responsable": "Directrice administrative"
+                            },
+                            {
+                                "indicateur": "Temps d'attente moyen",
+                                "cible": "< 20 minutes",
+                                "frequence": "Hebdomadaire",
+                                "responsable": "Responsable accueil"
+                            },
+                            {
+                                "indicateur": "Note moyenne de satisfaction",
+                                "cible": "≥ 4,6 \/ 5",
+                                "frequence": "Mensuelle",
+                                "responsable": "Directeur médical"
+                            },
+                            {
+                                "indicateur": "Taux de retour des clients",
+                                "cible": "70 %",
+                                "frequence": "Trimestrielle",
+                                "responsable": "Directrice administrative"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p5_budget",
+                    "titre": "Budget marketing",
+                    "champs": [
+                        {
+                            "cle": "postes",
+                            "type": "tableau",
+                            "libelle": "Postes budgétaires (DZD)",
+                            "min": 2,
+                            "max": 20,
+                            "total": "montant",
+                            "colonnes": [
+                                {
+                                    "cle": "poste",
+                                    "type": "texte",
+                                    "libelle": "Poste"
+                                },
+                                {
+                                    "cle": "montant",
+                                    "type": "nombre",
+                                    "libelle": "Montant (DZD)",
+                                    "min": 0,
+                                    "monnaie": true
+                                },
+                                {
+                                    "cle": "commentaire",
+                                    "type": "texte",
+                                    "libelle": "Commentaire",
+                                    "requis": false
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "postes": [
+                            {
+                                "poste": "Rendez-vous en ligne et digital",
+                                "montant": 1600000,
+                                "commentaire": "Logiciel et contenus"
+                            },
+                            {
+                                "poste": "Relations avec les médecins prescripteurs",
+                                "montant": 500000,
+                                "commentaire": ""
+                            },
+                            {
+                                "poste": "Journées de dépistage",
+                                "montant": 700000,
+                                "commentaire": ""
+                            },
+                            {
+                                "poste": "Radio locale",
+                                "montant": 400000,
+                                "commentaire": ""
+                            },
+                            {
+                                "poste": "Formation accueil",
+                                "montant": 450000,
+                                "commentaire": ""
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p5_plan_action",
+                    "titre": "Plan d'action",
+                    "champs": [
+                        {
+                            "cle": "actions",
+                            "type": "tableau",
+                            "libelle": "Actions",
+                            "min": 3,
+                            "max": 30,
+                            "colonnes": [
+                                {
+                                    "cle": "action",
+                                    "type": "zone",
+                                    "libelle": "Action"
+                                },
+                                {
+                                    "cle": "responsable",
+                                    "type": "texte",
+                                    "libelle": "Responsable"
+                                },
+                                {
+                                    "cle": "debut",
+                                    "type": "texte",
+                                    "libelle": "Début",
+                                    "placeholder": "Ex. Janvier 2027"
+                                },
+                                {
+                                    "cle": "echeance",
+                                    "type": "texte",
+                                    "libelle": "Échéance"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "actions": [
+                            {
+                                "action": "Choisir et installer le module de rendez-vous en ligne",
+                                "responsable": "Directrice administrative",
+                                "debut": "Janvier 2027",
+                                "echeance": "Février 2027"
+                            },
+                            {
+                                "action": "Former les secrétaires et agents d'accueil",
+                                "responsable": "Responsable RH",
+                                "debut": "Février 2027",
+                                "echeance": "Mars 2027"
+                            },
+                            {
+                                "action": "Visiter les médecins généralistes de la zone",
+                                "responsable": "Directeur médical",
+                                "debut": "Mars 2027",
+                                "echeance": "Juin 2027"
+                            },
+                            {
+                                "action": "Prospecter les entreprises de la zone industrielle",
+                                "responsable": "Directrice administrative",
+                                "debut": "Avril 2027",
+                                "echeance": "Décembre 2027"
+                            },
+                            {
+                                "action": "Organiser les journées de dépistage du diabète",
+                                "responsable": "Chef du service de médecine",
+                                "debut": "Septembre 2027",
+                                "echeance": "Novembre 2027"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "code": "p5_correctifs",
+                    "titre": "Actions correctives",
+                    "champs": [
+                        {
+                            "cle": "correctifs",
+                            "type": "tableau",
+                            "libelle": "Si l'écart apparaît…",
+                            "min": 2,
+                            "max": 10,
+                            "colonnes": [
+                                {
+                                    "cle": "ecart",
+                                    "type": "zone",
+                                    "libelle": "Écart constaté",
+                                    "placeholder": "Ex. Ventes inférieures de 15 % à l'objectif à fin juin"
+                                },
+                                {
+                                    "cle": "seuil",
+                                    "type": "texte",
+                                    "libelle": "Seuil de déclenchement"
+                                },
+                                {
+                                    "cle": "action",
+                                    "type": "zone",
+                                    "libelle": "Action corrective prévue"
+                                }
+                            ]
+                        }
+                    ],
+                    "donnees": {
+                        "correctifs": [
+                            {
+                                "ecart": "Moins de 15 % de rendez-vous en ligne à fin juin",
+                                "seuil": "30 juin 2027",
+                                "action": "Affichage en salle d'attente et aide à l'inscription par l'accueil"
+                            },
+                            {
+                                "ecart": "Note de satisfaction inférieure à 4,3",
+                                "seuil": "Un mois",
+                                "action": "Analyse des avis, entretien avec les équipes concernées, renfort à l'accueil"
+                            },
+                            {
+                                "ecart": "Départ d'un spécialiste clé",
+                                "seuil": "Annonce du départ",
+                                "action": "Activation du réseau de remplaçants et information des patients suivis"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -2,6 +2,9 @@
 
 use App\Http\Controllers\Admin;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\ExportController;
+use App\Http\Controllers\LogoController;
+use App\Http\Controllers\SectionController;
 use App\Http\Controllers\MotDePasseController;
 use App\Http\Controllers\ProjetController;
 use Illuminate\Support\Facades\Route;
@@ -20,6 +23,13 @@ Route::middleware(['auth', 'compte'])->group(function () {
         Route::get('/', [ProjetController::class, 'accueil'])->name('accueil');
         Route::post('/projets', [ProjetController::class, 'store'])->name('projets.store');
         Route::get('/projets/{projet}', [ProjetController::class, 'show'])->name('projets.show');
+        Route::put('/projets/{projet}', [ProjetController::class, 'update'])->name('projets.update');
+        Route::get('/projets/{projet}/sections/{code}', [SectionController::class, 'show'])->name('sections.show')->where('code', 'p[1-5]_[a-z0-9_]+');
+        Route::put('/projets/{projet}/sections/{code}', [SectionController::class, 'save'])->name('sections.save')->where('code', 'p[1-5]_[a-z0-9_]+')->middleware('throttle:120,1');
+        Route::post('/projets/{projet}/logo', [LogoController::class, 'store'])->name('logo.store');
+        Route::get('/projets/{projet}/logo', [LogoController::class, 'show'])->name('logo.show');
+        Route::delete('/projets/{projet}/logo', [LogoController::class, 'destroy'])->name('logo.destroy');
+        Route::get('/projets/{projet}/export', [ExportController::class, 'donnees'])->name('export.donnees');
         Route::post('/projets/{projet}/dupliquer', [ProjetController::class, 'dupliquer'])->name('projets.dupliquer');
         Route::delete('/projets/{projet}', [ProjetController::class, 'destroy'])->name('projets.destroy');
 

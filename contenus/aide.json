@@ -1,0 +1,257 @@
+{
+  "_aide": "Aide pédagogique de chaque section : définition sans jargon, utilité pour un manager, erreurs fréquentes, questions-guides par famille de secteur, et rappels des éléments déjà saisis ailleurs (section + champ).",
+  "sections": {
+    "p1_identification": {
+      "definition": "La carte d'identité de l'entreprise : qui elle est, ce qu'elle vend, à qui, et ce qui la guide (vision, mission, valeurs).",
+      "utilite": "Elle cadre tout le plan : un comité de direction doit comprendre en une slide de quelle entreprise et de quelle offre on parle.",
+      "erreurs": ["Confondre vision (où l'on veut aller) et mission (ce que l'on fait chaque jour).", "Lister des valeurs génériques (« qualité », « excellence ») sans dire comment elles se voient au quotidien.", "Oublier des offres : le cycle de vie et les prix s'appuient sur cette liste."],
+      "questions": {
+        "industrie": ["Quelles sont vos principales familles de produits et laquelle pèse le plus dans le chiffre d'affaires ?", "Vendez-vous surtout à des distributeurs ou directement aux consommateurs ?"],
+        "services-entreprises": ["Quelles prestations vendez-vous, et lesquelles sont récurrentes (contrats annuels) ?", "Vos clients sont-ils plutôt publics ou privés ?"],
+        "services-particuliers": ["Quelles prestations vos clients viennent-ils chercher en premier ?", "D'où viennent vos clients : quartier, ville, wilaya, ailleurs ?"],
+        "commerce": ["Quelles catégories de produits et quels services (livraison, installation, crédit) proposez-vous ?", "Combien de points de vente, et dans quelles villes ?"]
+      },
+      "rappels": []
+    },
+    "p2_swot": {
+      "definition": "La SWOT croise ce qui dépend de vous (forces et faiblesses, en interne) et ce qui n'en dépend pas (opportunités et menaces, dans l'environnement).",
+      "utilite": "Elle donne au manager une photographie honnête de la situation, base de toutes les décisions qui suivent : sur quoi s'appuyer, que corriger, que saisir, de quoi se protéger.",
+      "erreurs": ["Confondre une force avec une opportunité : une force est à vous (une équipe, un savoir-faire), une opportunité est extérieure (un marché qui grandit).", "Écrire des généralités (« bonne qualité ») au lieu de faits vérifiables (« taux de retour client inférieur à 1 % »).", "Oublier les faiblesses gênantes : la direction les connaît, autant les traiter."],
+      "questions": {
+        "industrie": ["Votre outil de production, vos certifications ou vos coûts vous donnent-ils un avantage ?", "Quelles évolutions (prix des matières premières, politique d'importation, consommation) vous concernent ?"],
+        "services-entreprises": ["Qu'est-ce que vos clients citent quand ils vous recommandent ?", "Quels changements réglementaires ou numériques transforment les besoins de vos clients ?"],
+        "services-particuliers": ["Qu'est-ce que vos clients apprécient le plus : compétence, accueil, délai, prix ?", "Quelles évolutions démographiques ou d'habitudes de vos clients vous concernent ?"],
+        "commerce": ["Votre emplacement, vos marques, votre service après-vente sont-ils des atouts ?", "Comment évoluent le pouvoir d'achat, la vente en ligne et l'informel ?"]
+      },
+      "rappels": []
+    },
+    "p2_cycle_vie": {
+      "definition": "Comme un être vivant, chaque {produit} naît (lancement), grandit (croissance), plafonne (maturité) puis décline. Chaque phase appelle des actions marketing différentes.",
+      "utilite": "Situer chaque offre évite d'appliquer la même recette partout : on ne communique pas de la même façon sur une nouveauté et sur un produit installé depuis dix ans.",
+      "erreurs": ["Placer toutes les offres en croissance par optimisme : appuyez-vous sur l'évolution réelle des ventes.", "Confondre le cycle de vie du {produit} et celui de l'entreprise.", "Oublier d'en tirer une action concrète pour chaque offre."],
+      "questions": {
+        "industrie": ["Les ventes de chaque produit augmentent-elles, stagnent-elles ou baissent-elles depuis trois ans ?", "Les concurrents sont-ils de plus en plus nombreux sur ce produit ?"],
+        "services-entreprises": ["Vos clients découvrent-ils encore cette prestation ou la connaissent-ils tous ?", "Les prix de cette prestation baissent-ils sous la pression concurrentielle ?"],
+        "services-particuliers": ["La demande pour cette prestation progresse-t-elle chaque année ?", "Faut-il encore expliquer cette prestation aux clients ?"],
+        "commerce": ["Cette catégorie est-elle nouvelle pour vos clients ou déjà banalisée ?", "Les marges sur cette catégorie se réduisent-elles ?"]
+      },
+      "rappels": [{ "section": "p1_identification", "champ": "offres", "libelle": "Vos offres (partie 1)" }]
+    },
+    "p2_porter": {
+      "definition": "Les 5 forces de Porter mesurent la pression qui s'exerce sur votre rentabilité : concurrents actuels, nouveaux venus, produits de substitution, clients et fournisseurs.",
+      "utilite": "Elles expliquent pourquoi un marché est plus ou moins rentable et où se trouvent les rapports de force à rééquilibrer.",
+      "erreurs": ["Ne regarder que les concurrents directs et oublier les substituts (une autre façon de satisfaire le même besoin).", "Noter toutes les forces « fortes » sans les justifier par des faits.", "Oublier le pouvoir des fournisseurs quand une matière première est importée ou rare."],
+      "questions": {
+        "industrie": ["Combien de fabricants proposent un produit équivalent, et vos fournisseurs de matières premières sont-ils nombreux ?", "Les grands distributeurs peuvent-ils vous imposer leurs prix ?"],
+        "services-entreprises": ["Vos clients peuvent-ils faire le travail en interne (substitut) ?", "Est-il facile pour un nouveau cabinet de s'installer sur votre marché ?"],
+        "services-particuliers": ["Le secteur public ou des offres en ligne remplacent-ils votre prestation ?", "Les patients, élèves ou voyageurs comparent-ils facilement les prix ?"],
+        "commerce": ["Les fabricants et importateurs vous imposent-ils leurs conditions ?", "La vente en ligne et l'informel facilitent-ils l'arrivée de nouveaux vendeurs ?"]
+      },
+      "rappels": [{ "section": "p2_swot", "champ": "menaces", "libelle": "Vos menaces (SWOT)" }]
+    },
+    "p2_pestel": {
+      "definition": "La PESTEL passe en revue l'environnement général : politique, économique, socioculturel, technologique, écologique et légal. Elle repère les tendances de fond qui touchent tout votre secteur.",
+      "utilite": "Elle permet d'anticiper au lieu de subir : une loi, une évolution du pouvoir d'achat ou une nouvelle technologie peuvent changer la donne en quelques mois.",
+      "erreurs": ["Lister des facteurs sans dire s'ils sont positifs ou négatifs pour vous.", "Rester trop vague (« la crise ») au lieu de citer un fait précis.", "Ne pas reporter les facteurs importants dans les opportunités et menaces de la SWOT."],
+      "questions": {
+        "industrie": ["Quelles mesures sur l'importation, les subventions ou la production locale vous concernent ?", "Quelles normes (hygiène, étiquetage, environnement) devez-vous respecter ?"],
+        "services-entreprises": ["La numérisation des administrations et le paiement électronique changent-ils vos prestations ?", "Quelles règles encadrent les marchés publics auxquels vous répondez ?"],
+        "services-particuliers": ["Comment évoluent la démographie et les habitudes de vos clients ?", "Quels agréments ou réglementations encadrent votre activité ?"],
+        "commerce": ["Comment évoluent le pouvoir d'achat et le crédit à la consommation ?", "Quelles règles sur l'importation et la garantie des produits vous concernent ?"]
+      },
+      "rappels": [{ "section": "p2_swot", "champ": "opportunites", "libelle": "Vos opportunités (SWOT)" }, { "section": "p2_swot", "champ": "menaces", "libelle": "Vos menaces (SWOT)" }]
+    },
+    "p3_personas": {
+      "definition": "Un persona est le portrait d'un client type, avec un prénom, une situation, des attentes et des freins. Il est fictif mais construit à partir de clients réels.",
+      "utilite": "Il donne un visage au client : l'équipe décide plus juste quand elle se demande « qu'en penserait Karima ? » plutôt que « qu'en penserait le marché ? ».",
+      "erreurs": ["Décrire un client idéal au lieu d'un client réel.", "Multiplier les personas : deux ou trois bien construits suffisent.", "En B2B, oublier que plusieurs personnes décident (acheteur, utilisateur, décideur)."],
+      "questions": {
+        "industrie": ["Qui achète vraiment votre produit : le gérant de supérette, le grossiste ou la mère de famille ?", "Qu'est-ce qui le fait changer de marque ?"],
+        "services-entreprises": ["Qui signe le bon de commande, et qui utilise votre prestation au quotidien ?", "Quelle objection entendez-vous le plus souvent en rendez-vous ?"],
+        "services-particuliers": ["Qui choisit l'établissement : le patient, un parent, un proche ?", "Qu'est-ce qui l'inquiète avant de vous faire confiance ?"],
+        "commerce": ["Qui entre dans vos magasins, et pour quel achat ?", "Qu'est-ce qui le fait acheter ailleurs ?"]
+      },
+      "rappels": [{ "section": "p1_identification", "champ": "offres", "libelle": "Vos offres et leur clientèle (partie 1)" }]
+    },
+    "p3_segmentation": {
+      "definition": "Segmenter, c'est découper le marché en groupes de clients qui ont des besoins et des comportements proches.",
+      "utilite": "On ne peut pas convaincre tout le monde avec le même message : la segmentation montre où sont les groupes les plus intéressants pour l'entreprise.",
+      "erreurs": ["Choisir des critères que l'on ne peut pas mesurer.", "Créer des segments qui se recouvrent.", "Oublier d'estimer la taille de chaque segment."],
+      "questions": {
+        "industrie": ["Vos clients se distinguent-ils par leur canal d'achat, leur région, leur revenu ?", "Quel segment achète le plus souvent ?"],
+        "services-entreprises": ["Vos clients se distinguent-ils par leur secteur, leur taille, leur statut public ou privé ?", "Quel segment rapporte le plus par contrat ?"],
+        "services-particuliers": ["Vos clients se distinguent-ils par leur âge, leur revenu, leur prise en charge (assurance, convention) ?", "Quel segment revient le plus souvent ?"],
+        "commerce": ["Vos clients se distinguent-ils par leur projet (premier équipement, remplacement), leur budget ?", "Quel segment achète à crédit ?"]
+      },
+      "rappels": [{ "section": "p3_personas", "champ": "personas_b2c", "libelle": "Vos personas particuliers" }, { "section": "p3_personas", "champ": "personas_b2b", "libelle": "Vos personas professionnels" }]
+    },
+    "p3_ciblage": {
+      "definition": "Cibler, c'est choisir parmi les segments ceux sur lesquels l'entreprise va concentrer ses efforts, et décider si elle leur parle d'une seule voix ou différemment.",
+      "utilite": "C'est un choix de direction : il oriente le budget, l'offre et la communication. Ne pas choisir revient à disperser ses moyens.",
+      "erreurs": ["Retenir tous les segments, ce qui revient à ne pas cibler.", "Choisir un segment attractif mais où l'entreprise n'a aucune force.", "Ne pas justifier le choix devant la direction."],
+      "questions": {
+        "industrie": ["Quel segment vous offre le meilleur couple volume et marge ?", "Avez-vous les moyens de distribution pour atteindre ce segment ?"],
+        "services-entreprises": ["Sur quel segment avez-vous déjà des références solides ?", "Quel segment peut générer des contrats récurrents ?"],
+        "services-particuliers": ["Quel segment correspond le mieux à vos compétences et à vos équipements ?", "Ce segment est-il solvable ?"],
+        "commerce": ["Quel segment fréquente déjà vos magasins ?", "Lequel est le plus fidèle au service après-vente ?"]
+      },
+      "rappels": [{ "section": "p3_segmentation", "champ": "segments", "libelle": "Vos segments" }, { "section": "p3_personas", "champ": "personas_b2c", "libelle": "Vos personas particuliers" }, { "section": "p3_personas", "champ": "personas_b2b", "libelle": "Vos personas professionnels" }, { "section": "p2_swot", "champ": "forces", "libelle": "Vos forces (SWOT)" }]
+    },
+    "p3_positionnement": {
+      "definition": "Le positionnement est la place que vous voulez occuper dans l'esprit de vos clients cibles par rapport aux concurrents. Il tient en une phrase.",
+      "utilite": "Cette phrase sert de boussole à toute l'équipe : chaque décision de produit, de prix ou de communication doit la renforcer. La carte perceptuelle montre où se trouve l'espace libre.",
+      "erreurs": ["Promettre tout à la fois (le moins cher et le plus haut de gamme).", "Choisir un bénéfice que les concurrents revendiquent déjà.", "Avancer une preuve invérifiable."],
+      "questions": {
+        "industrie": ["Que voulez-vous que le consommateur pense en voyant votre marque en rayon ?", "Quelle preuve concrète pouvez-vous avancer : origine, recette, certification ?"],
+        "services-entreprises": ["Pourquoi un directeur vous choisirait-il plutôt qu'un concurrent ?", "Quelles références clients prouvent votre promesse ?"],
+        "services-particuliers": ["Quelle phrase voulez-vous que vos clients répètent à leurs proches ?", "Quels équipements, diplômes ou résultats le prouvent ?"],
+        "commerce": ["Êtes-vous l'enseigne du prix, du conseil, du choix ou du service ?", "Qu'est-ce qui le prouve en magasin ?"]
+      },
+      "rappels": [{ "section": "p3_ciblage", "champ": "segments_retenus", "libelle": "Vos segments retenus" }, { "section": "p2_swot", "champ": "forces", "libelle": "Vos forces (SWOT)" }]
+    },
+    "p4_produit": {
+      "definition": "Le premier P décrit ce que vous vendez : la {gamme}, ses caractéristiques, la marque, le {packaging} et les services qui l'accompagnent.",
+      "utilite": "C'est la traduction concrète du positionnement : le client juge d'abord ce qu'il reçoit.",
+      "erreurs": ["Décrire le {produit} du point de vue technique et non du bénéfice client.", "Oublier les services associés, souvent décisifs.", "Ne pas tirer les conséquences du cycle de vie (offres à relancer ou à arrêter)."],
+      "questions": {
+        "industrie": ["Quelles références développer, lesquelles arrêter ?", "Votre emballage protège-t-il, informe-t-il et fait-il vendre ?"],
+        "services-entreprises": ["Votre offre est-elle présentée en formules claires (packages) ?", "Quels livrables le client reçoit-il ?"],
+        "services-particuliers": ["Vos prestations sont-elles présentées clairement, avec leur contenu et leur durée ?", "Que reçoit le client avant, pendant et après la prestation ?"],
+        "commerce": ["Quelles marques et quelles gammes de prix proposez-vous dans chaque catégorie ?", "Quels services ajoutez-vous : livraison, installation, extension de garantie ?"]
+      },
+      "rappels": [{ "section": "p3_positionnement", "champ": "benefice", "libelle": "Votre bénéfice promis (positionnement)" }, { "section": "p2_cycle_vie", "champ": "offres", "libelle": "Phases du cycle de vie" }]
+    },
+    "p4_prix": {
+      "definition": "Le prix est le seul P qui rapporte de l'argent ; les autres en coûtent. On le fixe à partir des coûts, de la concurrence ou de la valeur perçue par le client.",
+      "utilite": "Le prix doit être cohérent avec le positionnement et couvrir les coûts : c'est souvent là que se joue la rentabilité du plan.",
+      "erreurs": ["Fixer le prix uniquement sur les coûts sans regarder ce que le client est prêt à payer.", "Un prix bas pour une marque positionnée « haut de gamme ».", "Oublier les conditions de paiement, décisives en B2B."],
+      "questions": {
+        "industrie": ["Quel prix de vente conseillé au consommateur, et quelle marge laissez-vous aux distributeurs ?", "Quelles remises de volume accordez-vous ?"],
+        "services-entreprises": ["Facturez-vous au jour, au forfait ou au résultat ?", "Quels délais de paiement les clients publics imposent-ils ?"],
+        "services-particuliers": ["Vos tarifs sont-ils affichés et faciles à comprendre ?", "Proposez-vous des formules, des abonnements ou des facilités ?"],
+        "commerce": ["Comment vous situez-vous face aux prix en ligne et à l'informel ?", "Proposez-vous la vente par facilités ?"]
+      },
+      "rappels": [{ "section": "p1_identification", "champ": "offres", "libelle": "Vos offres et prix indicatifs (partie 1)" }, { "section": "p3_positionnement", "champ": "categorie", "libelle": "Votre catégorie (positionnement)" }]
+    },
+    "p4_communication": {
+      "definition": "La communication fait connaître l'offre, la fait aimer et pousse à l'achat. Elle combine des messages, des canaux et un calendrier.",
+      "utilite": "Elle concentre souvent la plus grosse part du budget : il faut savoir quoi dire, à qui, où et quand, et combien cela coûte.",
+      "erreurs": ["Choisir les canaux avant d'avoir défini la cible et le message.", "Trop de messages : un ou deux, répétés, valent mieux que cinq.", "Oublier de chiffrer chaque action."],
+      "questions": {
+        "industrie": ["Faut-il viser le consommateur (publicité) ou le distributeur (promotions, force de vente) ?", "Quels temps forts : Ramadan, rentrée, été ?"],
+        "services-entreprises": ["Quels salons, quels réseaux professionnels (LinkedIn) fréquentent vos décideurs ?", "Avez-vous des cas clients à mettre en avant ?"],
+        "services-particuliers": ["Vos clients vous trouvent-ils sur Facebook, Google Maps, par le bouche-à-oreille ?", "Quels contenus utiles pouvez-vous publier ?"],
+        "commerce": ["Quels temps forts : soldes, Ramadan, saison de l'été pour la climatisation ?", "Utilisez-vous la publicité Facebook ciblée par wilaya ?"]
+      },
+      "rappels": [{ "section": "p3_positionnement", "champ": "benefice", "libelle": "Votre bénéfice promis (positionnement)" }, { "section": "p3_personas", "champ": "personas_b2c", "libelle": "Canaux préférés de vos personas" }]
+    },
+    "p4_distribution": {
+      "definition": "La distribution organise le chemin du {produit} jusqu'au client : où, par qui et comment il est mis à disposition.",
+      "utilite": "Un bon produit introuvable ne se vend pas : la distribution conditionne la couverture du marché et une partie des coûts.",
+      "erreurs": ["Viser toutes les wilayas d'un coup sans moyens logistiques.", "Oublier le coût des intermédiaires dans le calcul du prix.", "Négliger les canaux numériques."],
+      "questions": {
+        "industrie": ["Combien de grossistes, et dans combien de wilayas êtes-vous présents ?", "Vos délais de livraison et vos ruptures de stock sont-ils maîtrisés ?"],
+        "services-entreprises": ["Vos prestations sont-elles réalisées chez le client, à distance ou dans vos locaux ?", "Avez-vous des partenaires ou des agents en région ?"],
+        "services-particuliers": ["Votre établissement est-il facile d'accès ? Proposez-vous des prestations à domicile ou en ligne ?", "Quels sont vos horaires d'ouverture ?"],
+        "commerce": ["Faut-il ouvrir un nouveau magasin, développer la vente en ligne ou la livraison ?", "Comment est organisé le stock entre les magasins ?"]
+      },
+      "rappels": [{ "section": "p3_ciblage", "champ": "segments_retenus", "libelle": "Vos segments retenus" }]
+    },
+    "p4_personnel": {
+      "definition": "Dans un service, le personnel fait partie du produit : le client juge la prestation à travers les personnes qui la délivrent.",
+      "utilite": "Recruter, former et motiver les équipes en contact est un levier marketing à part entière, pas seulement un sujet de ressources humaines.",
+      "erreurs": ["Ne parler que des compétences techniques et oublier l'accueil.", "Ne prévoir aucune formation à la relation client.", "Oublier le personnel d'accueil et de standard."],
+      "questions": {
+        "industrie": ["Vos commerciaux et livreurs représentent-ils bien la marque ?", "Votre service consommateurs est-il joignable ?"],
+        "services-entreprises": ["Vos consultants ou chauffeurs savent-ils gérer un client mécontent ?", "Comment transmettez-vous le savoir-faire aux nouveaux ?"],
+        "services-particuliers": ["Comment vos clients sont-ils accueillis, au téléphone comme sur place ?", "Quelle formation à l'écoute pour vos équipes ?"],
+        "commerce": ["Vos vendeurs conseillent-ils ou se contentent-ils d'encaisser ?", "Comment sont-ils formés aux nouveaux produits ?"]
+      },
+      "rappels": []
+    },
+    "p4_processus": {
+      "definition": "Le processus décrit le déroulement de la prestation, du premier contact au suivi après la vente.",
+      "utilite": "Un parcours simple et des délais tenus créent la confiance ; un parcours confus fait fuir les clients, même satisfaits du résultat.",
+      "erreurs": ["Décrire l'organisation interne au lieu du parcours vécu par le client.", "Promettre des délais impossibles à tenir.", "Oublier l'étape du suivi après la prestation."],
+      "questions": {
+        "industrie": ["Comment se passe une commande, de la prise d'ordre à la livraison ?", "Comment traitez-vous une réclamation ?"],
+        "services-entreprises": ["Quelles étapes entre la demande de devis et le démarrage de la mission ?", "Comment rendez-vous compte de l'avancement ?"],
+        "services-particuliers": ["Combien de temps entre la prise de rendez-vous et la prestation ? Et en salle d'attente ?", "Comment recueillez-vous l'avis du client ?"],
+        "commerce": ["Combien de temps pour être livré et installé ?", "Comment se passe un retour ou une réparation sous garantie ?"]
+      },
+      "rappels": []
+    },
+    "p4_preuve": {
+      "definition": "Un service ne se voit pas avant l'achat : la preuve physique regroupe tout ce qui rend la qualité visible et rassure le client.",
+      "utilite": "Les locaux, les documents, les tenues ou les certifications aident le client à choisir et justifient le prix.",
+      "erreurs": ["Négliger l'état des locaux ou du site web, premier contact du client.", "Ne pas mettre en avant les certifications et références.", "Des supports remis au client peu soignés."],
+      "questions": {
+        "industrie": ["Vos camions, votre site et vos fiches produits inspirent-ils confiance ?", "Quelles certifications pouvez-vous afficher ?"],
+        "services-entreprises": ["Vos propositions commerciales et rapports sont-ils à la hauteur de vos tarifs ?", "Quelles références clients pouvez-vous citer ?"],
+        "services-particuliers": ["Que voit le client en entrant : propreté, signalétique, équipements ?", "Affichez-vous vos agréments et diplômes ?"],
+        "commerce": ["Vos magasins sont-ils éclairés, rangés et bien balisés ?", "Remettez-vous un bon de garantie clair ?"]
+      },
+      "rappels": []
+    },
+    "p5_smart": {
+      "definition": "Un objectif SMART est Spécifique, Mesurable, Atteignable, Réaliste et Temporellement défini.",
+      "utilite": "Il transforme une intention (« vendre plus ») en engagement vérifiable, que la direction peut suivre et sur lequel l'équipe peut se mobiliser.",
+      "erreurs": ["Un objectif sans chiffre ni date.", "Un objectif irréaliste qui démotive l'équipe.", "Trop d'objectifs : trois ou quatre suffisent."],
+      "questions": {
+        "industrie": ["De combien voulez-vous augmenter les volumes ou le nombre de points de vente ?", "Pour quelle date ?"],
+        "services-entreprises": ["Combien de nouveaux clients ou de contrats renouvelés visez-vous ?", "Quel taux de fidélisation ?"],
+        "services-particuliers": ["Combien de clients ou de rendez-vous par mois visez-vous ?", "Quelle note de satisfaction ?"],
+        "commerce": ["Quel chiffre d'affaires par magasin, quel panier moyen ?", "Combien de ventes en ligne ?"]
+      },
+      "rappels": [{ "section": "p3_ciblage", "champ": "segments_retenus", "libelle": "Vos segments retenus" }]
+    },
+    "p5_kpi": {
+      "definition": "Un KPI (indicateur clé de performance) est un chiffre suivi régulièrement pour savoir si l'on avance vers l'objectif.",
+      "utilite": "Le tableau de bord permet au manager de réagir tôt, avant que l'écart ne devienne un problème.",
+      "erreurs": ["Suivre trop d'indicateurs.", "Un indicateur sans responsable ni fréquence de mesure.", "Des indicateurs sans lien avec les objectifs SMART."],
+      "questions": {
+        "industrie": ["Quels chiffres regardez-vous déjà chaque mois ?", "Qui collecte les données de vente des distributeurs ?"],
+        "services-entreprises": ["Suivez-vous le taux de transformation des devis ?", "Mesurez-vous la satisfaction en fin de mission ?"],
+        "services-particuliers": ["Suivez-vous le nombre de nouveaux clients et le taux de retour ?", "Mesurez-vous le temps d'attente ?"],
+        "commerce": ["Suivez-vous le panier moyen et le taux de transformation en magasin ?", "Combien de visiteurs entrent sans acheter ?"]
+      },
+      "rappels": [{ "section": "p5_smart", "champ": "objectifs", "libelle": "Vos objectifs SMART" }]
+    },
+    "p5_budget": {
+      "definition": "Le budget marketing chiffre toutes les actions prévues. Le total se calcule automatiquement.",
+      "utilite": "C'est ce que la direction va approuver ou arbitrer : un budget clair, détaillé par poste, se défend beaucoup mieux.",
+      "erreurs": ["Oublier les coûts internes (temps des équipes, échantillons, frais de déplacement).", "Un budget sans lien avec les objectifs.", "Ne prévoir aucune réserve pour les imprévus."],
+      "questions": {
+        "industrie": ["Combien pour la publicité, les promotions en magasin, la force de vente ?", "Quelle part pour le digital ?"],
+        "services-entreprises": ["Combien pour les salons, le site, les contenus, la prospection ?", "Quel budget par nouveau client gagné ?"],
+        "services-particuliers": ["Combien pour la publicité en ligne, la signalétique, les événements ?", "Quel budget pour la fidélisation ?"],
+        "commerce": ["Combien pour les campagnes saisonnières, les catalogues, la publicité Facebook ?", "Quel budget par magasin ?"]
+      },
+      "rappels": [{ "section": "p4_communication", "champ": "actions", "libelle": "Budget des actions de communication" }]
+    },
+    "p5_plan_action": {
+      "definition": "Le plan d'action, ou rétroplanning, liste les actions à mener, qui en est responsable et pour quand.",
+      "utilite": "Il transforme le plan marketing en feuille de route opérationnelle que chacun peut suivre.",
+      "erreurs": ["Des actions sans responsable nommé.", "Des échéances toutes groupées en fin d'année.", "Oublier les actions préparatoires (recrutement, achat, conception)."],
+      "questions": {
+        "industrie": ["Quelles actions avant le lancement : production, emballage, référencement ?", "Qui pilote chaque action ?"],
+        "services-entreprises": ["Quelles actions pour préparer la prospection : supports, liste de cibles, formation ?", "Qui est responsable de chaque action ?"],
+        "services-particuliers": ["Quelles actions pour améliorer l'accueil ou lancer une nouvelle prestation ?", "Dans quel ordre ?"],
+        "commerce": ["Quelles actions avant les temps forts de l'année ?", "Qui pilote chaque magasin ?"]
+      },
+      "rappels": [{ "section": "p4_communication", "champ": "actions", "libelle": "Vos actions de communication" }]
+    },
+    "p5_correctifs": {
+      "definition": "Les actions correctives sont prévues à l'avance : si un indicateur s'écarte de sa cible, on sait déjà quoi faire.",
+      "utilite": "Elles rassurent la direction : le plan a anticipé les difficultés au lieu de les découvrir.",
+      "erreurs": ["Ne prévoir aucun seuil de déclenchement.", "Des actions correctives vagues (« renforcer la communication »).", "Oublier de relier chaque correctif à un KPI."],
+      "questions": {
+        "industrie": ["Que faire si un distributeur clé arrête de commander ?", "Que faire si le prix d'une matière première augmente de 20 % ?"],
+        "services-entreprises": ["Que faire si le taux de transformation des devis baisse ?", "Que faire si un gros client part ?"],
+        "services-particuliers": ["Que faire si la satisfaction baisse ou si l'attente s'allonge ?", "Que faire si une nouvelle structure ouvre à proximité ?"],
+        "commerce": ["Que faire si les ventes d'un magasin chutent ?", "Que faire en cas de rupture d'approvisionnement ?"]
+      },
+      "rappels": [{ "section": "p5_kpi", "champ": "kpi", "libelle": "Vos KPI" }]
+    }
+  }
+}

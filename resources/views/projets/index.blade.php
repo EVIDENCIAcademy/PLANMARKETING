@@ -88,8 +88,16 @@
                     </div>
                     <div class="flex flex-wrap gap-2">
                         <a href="{{ route('projets.show', $p) }}" class="btn-primaire">Ouvrir</a>
-                        <button class="btn-secondaire" disabled title="Disponible à l'étape Export PowerPoint">Exporter tout</button>
-                        <button class="btn-secondaire" disabled title="Disponible à l'étape Export PowerPoint">Exporter une partie</button>
+                        <div class="relative flex flex-wrap gap-2" x-data="{ enCours: false, menu: false, message: '', async lancer(partie) { this.menu = false; this.enCours = true; this.message = ''; try { await window.exporterPptx(@js(route('export.donnees', $p)), partie); } catch (e) { this.message = 'Échec de l\'export : ' + e.message; } this.enCours = false; } }">
+                            <button type="button" class="btn-secondaire" :disabled="enCours" @click="lancer(null)"><span x-show="!enCours">Exporter tout</span><span x-show="enCours" x-cloak>Génération…</span></button>
+                            <button type="button" class="btn-secondaire" :disabled="enCours" @click="menu = !menu" :aria-expanded="menu">Exporter une partie ▾</button>
+                            <div x-show="menu" x-cloak @click.outside="menu = false" class="absolute right-0 top-full z-10 mt-1 w-72 rounded-xl border border-ciel bg-white p-1 shadow-lg">
+                                @foreach (\App\Support\Plan::PARTIES as $n => $partie)
+                                    <button type="button" class="block w-full rounded-lg px-3 py-2 text-left text-sm hover:bg-ciel-50" @click="lancer({{ $n }})">Partie {{ $n }} · {{ $partie['titre'] }}</button>
+                                @endforeach
+                            </div>
+                            <p x-show="message" x-text="message" class="w-full text-sm font-bold text-red-700" role="alert"></p>
+                        </div>
                         <form method="POST" action="{{ route('projets.dupliquer', $p) }}">@csrf<button class="btn-secondaire">Dupliquer</button></form>
                         <form method="POST" action="{{ route('projets.destroy', $p) }}" x-data @submit="if (!window.confirm('Supprimer définitivement ce projet ?')) $event.preventDefault()">@csrf @method('DELETE')<button class="btn-danger">Supprimer</button></form>
                     </div>
